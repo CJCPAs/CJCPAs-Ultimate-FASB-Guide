@@ -6,7 +6,7 @@
 
 ASC 932 provides industry-specific guidance for oil and gas producing companies, addressing the unique accounting challenges of exploration, development, and production activities. The standard allows two primary accounting methods: **full cost** and **successful efforts**.
 
-> **Core Principle:** Oil and gas companies must consistently apply either the full cost method or successful efforts method to account for costs associated with finding and developing oil and gas reserves.
+> **Core Principle (paraphrased):** Oil and gas companies must consistently apply either the full cost method or successful efforts method to account for costs associated with finding and developing oil and gas reserves.
 
 ---
 
@@ -67,8 +67,10 @@ ASC 932 provides industry-specific guidance for oil and gas producing companies,
 
 **Both methods:** Capitalize costs to acquire mineral interests in unproved properties:
 - Lease bonuses
-- Lease rentals (before drilling)
+- Recording and legal costs
 - Brokers' fees
+
+Delay rentals paid to keep an undrilled lease are a carrying cost: expensed under successful efforts, capitalized under full cost.
 
 **Journal Entry:**
 ```
@@ -146,14 +148,16 @@ Dr. Oil & Gas Properties—Development   $10,000,000
 
 ### Unit-of-Production Method
 
-**Formula:**
+**Formula (full cost method):**
 ```
 DD&A Rate = (Capitalized Costs + Future Development Costs) / (Proved Reserves)
 
 Period DD&A = DD&A Rate × Production
 ```
 
-### Example Calculation
+**Successful efforts is different:** do not add future development costs. Amortize proved property acquisition costs over **total proved** reserves, and well and equipment costs over **proved developed** reserves.
+
+### Example Calculation (Full Cost)
 
 | Item | Amount |
 |------|--------|
@@ -260,7 +264,7 @@ Dr. Accretion Expense                   $250,000
 
 | Type | Recognition |
 |------|-------------|
-| Oil and gas sales | When delivered and title transfers |
+| Oil and gas sales | When control transfers, usually at the delivery point |
 | Royalties | As underlying production occurs |
 | Gas imbalances | Various methods |
 
@@ -271,7 +275,9 @@ When partners take more/less than entitled share:
 | Method | Treatment |
 |--------|-----------|
 | **Sales method** | Revenue when sold |
-| **Entitlement method** | Revenue based on ownership interest |
+| **Entitlement method** | Revenue based on ownership interest (legacy) |
+
+> The SEC staff guidance that allowed either method was rescinded by ASU 2016-11. Under ASC 606, the sales method is generally viewed as the better fit ([RevenueHub](https://www.revenuehub.org/article/common-asc-606-issues-oil-and-gas-entities)).
 
 ---
 
@@ -302,6 +308,8 @@ Dr. Oil & Gas Properties               $1,000,000
 ---
 
 ## Disclosure Requirements
+
+> **Private companies:** items 2 to 6 below are supplementary information required of **publicly traded** companies with significant oil and gas producing activities. A nonpublic company discloses its method and how it disposes of capitalized costs, plus general GAAP disclosures.
 
 ### Required Disclosures
 
@@ -359,6 +367,12 @@ Dr. Dry Hole Expense                    $5,000,000
     Cr. Wells in Progress                     $15,000,000
 ```
 
+*Lease reclassified once proved reserves are found:*
+```
+Dr. Proved Properties                    $500,000
+    Cr. Unproved Properties                     $500,000
+```
+
 ---
 
 ## Common Audit Issues
@@ -390,11 +404,13 @@ Some guidance originates from SEC (Regulation S-X Rule 4-10) rather than FASB.
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 932](https://asc.fasb.org/)
-- [SEC Regulation S-X, Rule 4-10](https://www.sec.gov/)
+- [SEC](https://www.sec.gov/) — search for: Regulation S-X, Rule 4-10
 - [Society of Petroleum Engineers](https://www.spe.org/)
-- [AICPA Oil and Gas Entities Guide](https://www.aicpa.org/)
-- [KPMG: Oil and Gas Handbook](https://frv.kpmg.us/)
+- [AICPA](https://www.aicpa.org/) — search for: Oil and Gas Entities Guide
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Oil and Gas Handbook
 
 ---
 

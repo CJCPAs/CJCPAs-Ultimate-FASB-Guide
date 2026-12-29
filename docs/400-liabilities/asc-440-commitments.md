@@ -6,8 +6,8 @@
 
 ASC 440 addresses the disclosure of commitments—binding agreements that obligate an entity to future actions or expenditures. While commitments may not result in immediate liability recognition, they represent significant off-balance-sheet obligations that users of financial statements need to understand.
 
-**Core Principle:**
-> "Entities shall disclose the nature and extent of commitments, including unconditional purchase obligations and other significant contractual arrangements that may affect the entity's future cash flows."
+**Core Principle (paraphrased):**
+> Entities shall disclose the nature and extent of commitments, including unconditional purchase obligations and other significant contractual arrangements that may affect the entity's future cash flows.
 
 ---
 
@@ -53,15 +53,15 @@ An unconditional purchase obligation is a binding agreement to transfer a fixed 
 
 | Characteristic | Treatment |
 |----------------|-----------|
-| **Obligation is recorded** | Already a liability—no additional disclosure as commitment |
+| **Obligation is recorded** | Still disclose payments due in each of the next five years (ASC 440-10-50) |
 | **Obligation is NOT recorded** | Disclose as commitment if material |
 
 ### Disclosure Criteria
 
-Disclose unconditional purchase obligations if:
+The specific long-term disclosures for unrecorded obligations apply when **all** of these are met (material commitments that miss a criterion may still need disclosure under ASC 440-10-50-1):
 1. Obligation is noncancelable (or cancelable only with significant penalty)
-2. Obligation was negotiated as part of financing arrangement
-3. Term exceeds one year
+2. Obligation was negotiated as part of arranging financing for the facilities that will provide the goods or services
+3. Remaining term exceeds one year
 
 ---
 
@@ -79,8 +79,8 @@ Disclose unconditional purchase obligations if:
 **Disclosure:**
 ```
 The Company has a take-or-pay contract with a natural gas supplier
-requiring minimum annual payments of $1,000,000 through 20X5.
-Remaining committed payments total $5,000,000.
+requiring minimum annual payments of $1,000,000 through 20X6.
+At December 31, 20X1, remaining committed payments total $5,000,000.
 ```
 
 ---
@@ -248,6 +248,8 @@ financial performance, subject to Board approval.
 
 ### Example 4: Combined Commitments Disclosure
 
+This table format is optional. It follows the former SEC MD&A table, which is no longer required and never applied to private companies.
+
 ```
 NOTE X: COMMITMENTS AND CONTRACTUAL OBLIGATIONS
 
@@ -359,7 +361,7 @@ Consider:
 | Update | Topic | Impact |
 |--------|-------|--------|
 | **ASC 842** | Leases | Moved many commitments to balance sheet |
-| **SEC Disclosure** | Contractual Obligations | Enhanced MD&A requirements (public) |
+| **SEC Release 33-10890** (November 2020) | Contractual Obligations | [Eliminated the MD&A contractual obligations table](https://www.sec.gov/newsroom/press-releases/2020-290); registrants instead discuss material cash requirements |
 | **Pandemic Effects** | Contract Modifications | May affect commitment amounts |
 
 ---
@@ -381,12 +383,14 @@ Consider:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 440](https://asc.fasb.org/)
 - [FASB ASC 450 (Contingencies)](https://asc.fasb.org/)
-- [SEC Regulation S-K Item 303 (MD&A)](https://www.sec.gov/)
-- [AICPA Audit Guide—Contract Matters](https://www.aicpa.org/)
-- [KPMG: Handbook—Commitments and Contingencies](https://frv.kpmg.us/)
-- [PwC: Financial Statement Presentation Guide](https://viewpoint.pwc.com/)
+- [SEC](https://www.sec.gov/) — search for: Regulation S-K Item 303 (MD&A)
+- [AICPA](https://www.aicpa.org/) — search for: Audit Guide—Contract Matters
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Commitments and Contingencies
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation Guide
 
 ---
 

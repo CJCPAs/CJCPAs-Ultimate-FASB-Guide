@@ -6,8 +6,8 @@
 
 ASC 954 provides guidance on accounting and financial reporting specific to healthcare entities, including hospitals, nursing homes, continuing care retirement communities (CCRCs), managed care organizations, and other healthcare providers. The standard addresses unique aspects of healthcare operations including charity care, third-party payor settlements, and malpractice claims.
 
-**Core Principle:**
-> "Healthcare entities should present financial statements that reflect the unique nature of healthcare services and the various sources of payment for those services."
+**Core Principle (summary, not a quotation):**
+> Healthcare entities should present financial statements that reflect the unique nature of healthcare services and the various sources of payment for those services.
 
 ---
 
@@ -63,8 +63,9 @@ Healthcare revenue is highly variable due to:
 | Component | Treatment |
 |-----------|-----------|
 | Gross charges | Not presented separately |
-| Contractual adjustments | Implicit price concession |
-| Bad debt (implicit price concession) | Reduce revenue |
+| Contractual adjustments | Explicit price concession; reduces transaction price |
+| Amounts not expected to be collected from patients at the time of service (implicit price concession) | Reduce transaction price |
+| Later credit deterioration of an amount that was expected to be collected | Credit loss expense (ASC 326), not a revenue reduction |
 | **Net patient service revenue** | Report on statement of operations |
 
 **Example Revenue Calculation:**
@@ -198,6 +199,10 @@ Dr. Malpractice Expense                 $XXX
     Cr. Estimated Malpractice Liability       $XXX
 ```
 
+### Insurance Recoveries
+
+Present the claim liability **gross**. Record any expected insurance recovery as a separate asset; do not net it against the liability (ASU 2010-24).
+
 ### Discounting
 
 May discount to present value if:
@@ -306,6 +311,8 @@ Medical Loss Ratio = Medical Claims Expense ÷ Premium Revenue
 | **Unconditional** | Recognize when grant awarded |
 | **Cost-reimbursement** | Recognize as costs incurred |
 
+This table reflects ASC 958-605, which applies to **not-for-profit** health care entities. **For-profit** (business) entities are outside that guidance for government grants; they apply an accounting policy by analogy and disclose under ASC 832. ASU 2025-10 adds a recognition model for business entities, effective for annual periods beginning after December 15, 2028 (public business entities) or December 15, 2029 (all others), with early adoption permitted.
+
 ### Journal Entry—Conditional Grant
 
 **At Award (conditions not met):**
@@ -331,13 +338,14 @@ Apply ASC 958 contribution guidance for not-for-profit healthcare entities.
 ### Example 1: Hospital Revenue Recognition
 
 **Facts:**
-- Patient admitted for surgery
+- Patient has outpatient surgery covered by Medicare Part B
 - Gross charges: $75,000
 - Medicare patient
 - Medicare allowed amount: $45,000
 - Medicare pays 80%: $36,000
 - Patient responsible for 20%: $9,000
-- Patient qualifies for charity care on copay
+- Patient qualifies for charity care on the coinsurance
+- Hospital's cost-to-charge ratio: 50%
 
 **Analysis:**
 ```
@@ -414,8 +422,10 @@ If contract provides declining refund over 5 years:
 Monthly reduction: $320,000 ÷ 60 months = $5,333
 
 Dr. Refundable Entrance Fee Liability    $5,333
-    Cr. Entrance Fee Revenue                   $5,333
+    Cr. Deferred Revenue—Entrance Fee          $5,333
 ```
+
+The amount that stops being refundable becomes deferred revenue and is recognized over the resident's remaining expected stay. It is not revenue the moment the refund right lapses.
 
 ---
 
@@ -463,7 +473,8 @@ Dr. Net Patient Service Revenue          $50,000
 
 For not-for-profit healthcare entities, analogous to net income:
 - "Excess of revenues over expenses"
-- "Change in unrestricted net assets from operations"
+- Other clearly labeled terms, such as "revenues over expenses" or "performance indicator"
+- It covers net assets **without** donor restrictions only
 
 ### Required Disclosures
 
@@ -550,11 +561,13 @@ Private healthcare entities may:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 954](https://asc.fasb.org/)
-- [AICPA Health Care Entities Guide](https://www.aicpa.org/)
+- [AICPA](https://www.aicpa.org/) — search for: Health Care Entities Guide
 - [HFMA (Healthcare Financial Management Association)](https://www.hfma.org/)
 - [CMS Medicare Provider Reimbursement Manual](https://www.cms.gov/)
-- [Deloitte: Healthcare Industry Accounting Guide](https://www.iasplus.com/en-us)
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Healthcare Industry Accounting Guide
 
 ---
 

@@ -6,7 +6,7 @@
 
 ASC 920 provides industry-specific guidance for television and radio broadcasters, addressing unique accounting issues including program license agreements, barter transactions, and network affiliation agreements.
 
-> **Core Principle:** Broadcasters must properly account for the costs and revenues associated with program licensing, recognizing that programming rights represent valuable assets that are consumed over the license period.
+> **Core Principle (paraphrased):** Broadcasters must properly account for the costs and revenues associated with program licensing, recognizing that programming rights represent valuable assets that are consumed over the license period.
 
 ---
 
@@ -37,16 +37,18 @@ ASC 920 provides industry-specific guidance for television and radio broadcaster
 
 **Recognize program license asset when:**
 1. License period has begun
-2. Program is available for broadcast
-3. Cost is known or determinable
+2. Program is available for its first broadcast
+3. Cost is known or reasonably determinable
+4. Program material has been accepted
 
 ### Measurement
 
-**Initial recognition:** Present value of license payments
+**Initial recognition:** Either the present value of the license payments or the gross amount of the liability, applied consistently
 
 **Balance sheet classification:**
-- Current: Programs available for broadcast within one year
-- Noncurrent: Programs not yet available or beyond one year
+- ASU 2019-02 removed the old broadcaster rule that split the asset into current and noncurrent based on estimated time of usage. It is effective for all entities now ([Deloitte summary](https://www.iasplus.com/en/publications/us/eitf-snapshot/2019/january))
+- No specific rule replaced it. Choose a supportable classification under general balance sheet guidance and apply it consistently
+- Programs not yet available: no asset yet; disclose the commitment
 
 ### Journal Entry—License Agreement
 
@@ -58,7 +60,7 @@ Dr. Program License Rights              $1,200,000
     Cr. Program License Liability              $1,200,000
 ```
 
-**Note:** If significant financing component, record at present value
+**Note:** If the present value approach is used, record the discounted amount and accrete interest
 
 ---
 
@@ -108,27 +110,29 @@ Exchange of advertising time for programming, merchandise, or services.
 
 ### Accounting Treatment
 
-**General rule:** Record at fair value of advertising time surrendered
+**General rule (ASC 606-10-32-21 and 32-22):** Measure noncash consideration at the estimated fair value, at contract inception, of the programming, goods, or services **received**
 
-**When FV determinable:**
+**When FV of what is received can be estimated:**
 ```
 Dr. Program/Merchandise (at FV)          $50,000
-    Cr. Barter Revenue                         $50,000
+    Cr. Deferred Barter Revenue                $50,000
 ```
 
-**When FV not determinable:** Use fair value of item received
+**When it cannot be reasonably estimated:** Use the standalone selling price of the advertising time given up
+
+> The older broadcaster rule (value the airtime surrendered first) was superseded by ASC 606. Swapping airtime for network programming, and similar exchanges, can need separate analysis; some broadcasters record no barter revenue for them.
 
 ### Barter Revenue Recognition
 
 **Recognize when:**
 - Advertising is broadcast
-- Based on fair value of time given up
+- At the amount measured above
 
 ### Example—Program Barter
 
 **Terms:** Receive syndicated program in exchange for 30% of advertising time
 
-**If 30% of time worth $100,000:**
+**If the program received has a fair value of $100,000:**
 ```
 Receive program:
 Dr. Program Rights—Barter               $100,000
@@ -187,15 +191,12 @@ Dr. Accounts Receivable                 $100,000
 
 ### Agency Commissions
 
-**Gross vs. Net:**
-- Generally report gross revenue
-- Deduct agency commission as expense
+**Gross vs. Net:** When the agency acts for the advertiser and keeps its commission, the station is generally entitled only to the net amount, so revenue is commonly reported **net**. Analyze who the customer is and what the station is entitled to.
 
-**Or net if agency is principal:**
+**Example ($100,000 gross spot, 15% agency commission):**
 ```
-Dr. Accounts Receivable (net)            $85,000
-Dr. Agency Commission                    $15,000
-    Cr. Advertising Revenue                    $100,000
+Dr. Accounts Receivable                  $85,000
+    Cr. Advertising Revenue                     $85,000
 ```
 
 ### Make-Good Obligations
@@ -242,7 +243,7 @@ Test for impairment when indicators present:
 - Ratings significantly below expectations
 - Market conditions change
 
-**Impairment test:** Compare carrying amount to fair value
+**Impairment test:** Compare carrying amount to fair value, at the film-group level if the program is predominantly monetized with other programs (ASU 2019-02)
 
 **Journal Entry—Impairment:**
 ```
@@ -321,7 +322,7 @@ Dr. Retransmission Receivable           $100,000
 
 ### Example Disclosure
 
-> **Program Rights:** The Company records program rights when the license period begins and the programs are available for broadcast. Program costs are amortized based on the expected pattern of use, typically on a per-play or straight-line basis over the license period. Barter transactions are recorded at the fair value of advertising time exchanged. For the year ended December 31, 20XX, barter revenue and expense were each approximately $X million.
+> **Program Rights:** The Company records program rights when the license period begins and the programs are available for broadcast. Program costs are amortized based on the expected pattern of use, typically on a per-play or straight-line basis over the license period. Barter transactions are recorded at the estimated fair value of the programming, goods, or services received. For the year ended December 31, 20XX, barter revenue and expense were each approximately $X million.
 
 ---
 
@@ -356,9 +357,11 @@ Dr. Retransmission Receivable           $100,000
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 920](https://asc.fasb.org/)
 - [National Association of Broadcasters](https://www.nab.org/)
-- [AICPA Entertainment Industry Guide](https://www.aicpa.org/)
+- [AICPA](https://www.aicpa.org/) — search for: Entertainment Industry Guide
 
 ---
 

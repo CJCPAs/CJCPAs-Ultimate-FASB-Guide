@@ -6,8 +6,8 @@
 
 ASC 942 provides accounting guidance specific to depository and lending institutions including banks, savings institutions, credit unions, and other financial institutions. These entities have unique accounting considerations for loan portfolios, deposits, interest income, and regulatory capital requirements.
 
-**Core Principle:**
-> "Depository and lending institutions account for their primary activities—accepting deposits and making loans—with specialized guidance for interest recognition, credit losses, and regulatory compliance."
+**Core Principle (summary, not a quotation):**
+> Depository and lending institutions account for their primary activities—accepting deposits and making loans—with specialized guidance for interest recognition, credit losses, and regulatory compliance.
 
 ---
 
@@ -36,7 +36,7 @@ ASC 942 provides accounting guidance specific to depository and lending institut
 | **Depository Institution** | Entity that accepts deposits subject to withdrawal |
 | **Loan** | Contractual right to receive money from a borrower |
 | **Nonaccrual Loan** | Loan on which interest recognition is suspended |
-| **Troubled Debt Restructuring (TDR)** | Modification granted to borrower in financial difficulty (eliminated under ASU 2022-02 for CECL adopters) |
+| **Troubled Debt Restructuring (TDR)** | Modification granted to borrower in financial difficulty (TDR accounting was eliminated for **creditors** by ASU 2022-02; the borrower's TDR model in ASC 470-60 remains) |
 | **Regulatory Capital** | Capital as defined by banking regulators |
 | **Net Interest Margin** | Interest income less interest expense as % of earning assets |
 
@@ -151,7 +151,7 @@ Dr. Deferred Loan Fees                $50
 ### Nonaccrual Loans
 
 **When to Place on Nonaccrual:**
-- Principal or interest 90+ days past due
+- Principal or interest 90+ days past due (unless well secured and in the process of collection)
 - Full collection of principal/interest doubtful
 - Loan meets regulatory nonaccrual criteria
 
@@ -174,16 +174,16 @@ Dr. Interest Income                   $500
 
 ### Overview
 
-Under ASC 326 (CECL), institutions estimate lifetime expected credit losses at origination.
+Under ASC 326 (CECL), institutions estimate lifetime expected credit losses at origination and update the estimate at every reporting date.
 
 ### Allowance Calculation Components
 
 | Component | Description |
 |-----------|-------------|
 | **Collective assessment** | Pool loans with similar risk characteristics |
-| **Individual assessment** | Evaluate significant loans separately |
+| **Individual assessment** | Evaluate separately only loans that do not share risk characteristics with a pool |
 | **Qualitative factors** | Economic conditions, portfolio changes |
-| **Historical loss rates** | Adjusted for current conditions |
+| **Historical loss rates** | Adjusted for current conditions and reasonable and supportable forecasts |
 
 ### Methodology Options
 
@@ -192,7 +192,7 @@ Under ASC 326 (CECL), institutions estimate lifetime expected credit losses at o
 | **PD/LGD** | Probability of default × Loss given default |
 | **Migration analysis** | Movement between risk ratings |
 | **Vintage analysis** | Losses by origination year |
-| **Discounted cash flows** | For individually assessed loans |
+| **Discounted cash flows** | Pools or individual loans |
 
 ### Journal Entries
 
@@ -273,13 +273,13 @@ Dr. AFS Securities                   $100,000
 **Interest Accrual:**
 ```
 Dr. Interest Receivable               $2,500
-Dr. AFS Securities (premium amort.)     (200)
+    Cr. AFS Securities (premium amort.)          $200
     Cr. Interest Income                        $2,300
 ```
 
-**Fair Value Adjustment:**
+**Fair Value Adjustment (decline in value):**
 ```
-Dr. OCI—Unrealized Gain               $3,000
+Dr. OCI—Unrealized Loss               $3,000
     Cr. AFS Securities—FV Adjustment          $3,000
 ```
 
@@ -343,6 +343,8 @@ Dr. Derivative Asset                  $3,000
 | **Total Capital** | 8.0% | 10.0% |
 | **Leverage Ratio** | 4.0% | 5.0% |
 
+*Minimums exclude the 2.5% capital conservation buffer. Qualifying community banks may use the community bank leverage ratio instead. Confirm current thresholds with the bank's regulator.*
+
 ### AOCI Opt-Out
 
 Non-advanced approaches banks may elect to exclude AOCI from CET1:
@@ -366,18 +368,21 @@ Non-advanced approaches banks may elect to exclude AOCI from CET1:
 ```
 Dr. Loans Receivable                $1,000,000
 Dr. Deferred Loan Costs                $5,000
-    Cr. Cash                                $1,000,000
+    Cr. Cash                                  $985,000
     Cr. Deferred Loan Fees                     $20,000
+($1,000,000 funded − $20,000 fee received + $5,000 costs paid)
 ```
 
 **Interest and Fee Amortization (Year 1):**
 ```
-Effective yield calculation: ~6.3%
+Assumes annual interest payments and principal due at maturity.
+Net carrying amount: $985,000
+Effective yield: ~6.36%
+Year 1 interest income: $985,000 × 6.3596% = $62,642
 
 Dr. Cash                              $60,000
-Dr. Deferred Loan Fees                 $3,000
-    Cr. Deferred Loan Costs                    $1,000
-    Cr. Interest Income                       $62,000
+Dr. Deferred Loan Fees, net of costs   $2,642
+    Cr. Interest Income                       $62,642
 ```
 
 ---
@@ -537,7 +542,7 @@ Net income                                $14,625
 | **Allowance adequacy** | Methodology, assumptions |
 | **Loan classification** | Nonaccrual identification |
 | **Collateral values** | Appraisals, support |
-| **TDR identification** | Concession + difficulty (pre-ASU 2022-02) |
+| **Loan modifications** | Identify modifications to borrowers in financial difficulty for ASU 2022-02 disclosures (replaced TDR identification) |
 
 ### Securities
 
@@ -569,7 +574,7 @@ Net income                                $14,625
 | **Securities** | By type, maturity, fair value |
 | **Deposits** | By type, maturity schedule |
 | **Capital** | Regulatory ratios, requirements |
-| **Interest rate risk** | Sensitivity analysis |
+| **Interest rate risk** | Sensitivity analysis (mainly an SEC registrant requirement) |
 
 ---
 
@@ -577,8 +582,10 @@ Net income                                $14,625
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2022-02** | TDR Elimination/Vintage | Major change for loan modifications |
-| **ASU 2020-04** | Reference Rate Reform | LIBOR transition |
+| **ASU 2025-09** | Hedge accounting improvements | Annual periods beginning after December 15, 2026 (public business entities) or December 15, 2027 (all others); early adoption permitted |
+| **ASU 2025-08** | Purchased loans | Extends the gross-up method to "purchased seasoned loans"; annual periods beginning after December 15, 2026, all entities; early adoption permitted |
+| **ASU 2022-02** | TDR elimination (creditors) and vintage disclosures | Gross write-offs by vintage apply to public business entities only |
+| **ASU 2020-04 / 2022-06** | Reference Rate Reform | LIBOR transition relief; **expired December 31, 2024** |
 | **ASU 2019-04** | CECL Amendments | Clarifications |
 | **ASU 2016-13** | CECL | Current expected credit loss model |
 
@@ -586,16 +593,18 @@ Net income                                $14,625
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 942](https://asc.fasb.org/)
 - [FASB ASC 326 (Credit Losses)](https://asc.fasb.org/)
-- [Federal Reserve Supervision Manual](https://www.federalreserve.gov/)
-- [OCC Comptroller's Handbook](https://www.occ.gov/)
-- [FDIC Risk Management Manual](https://www.fdic.gov/)
-- [AICPA Audit and Accounting Guide—Depository and Lending](https://www.aicpa.org/)
-- [KPMG: Banking Accounting Guide](https://frv.kpmg.us/)
-- [PwC: Banking and Capital Markets Guide](https://viewpoint.pwc.com/)
+- [Federal Reserve](https://www.federalreserve.gov/) — search for: Supervision Manual
+- [OCC](https://www.occ.gov/) — search for: Comptroller's Handbook
+- [FDIC](https://www.fdic.gov/) — search for: Risk Management Manual
+- [AICPA](https://www.aicpa.org/) — search for: Audit and Accounting Guide—Depository and Lending
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Banking Accounting Guide
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Banking and Capital Markets Guide
 - [Deloitte: Banking Industry Updates](https://www.deloitte.com/)
-- [EY: Banking Accounting Developments](https://www.ey.com/)
+- [EY](https://www.ey.com/) — search for: Banking Accounting Developments
 
 ---
 

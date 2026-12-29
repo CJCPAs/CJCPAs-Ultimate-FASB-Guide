@@ -6,8 +6,10 @@
 
 ASC 220 establishes standards for reporting and presentation of comprehensive income and its components. Comprehensive income captures all changes in equity during a period except those resulting from investments by owners and distributions to owners, providing a more complete view of an entity's financial performance.
 
-**Core Principle:**
-> "Comprehensive income includes all changes in equity during a period except those resulting from investments by owners and distributions to owners."
+Topic 220 also now holds guidance that used to sit in Topic 225: unusual or infrequent items (220-20) and, for public business entities, expense disaggregation (220-40). See [ASC 225](asc-225-income-statement.md).
+
+**Core Principle (paraphrased):**
+> Comprehensive income includes all changes in equity during a period except those resulting from investments by owners and distributions to owners.
 
 ---
 
@@ -19,10 +21,8 @@ ASC 220 establishes standards for reporting and presentation of comprehensive in
 - Presentation of accumulated other comprehensive income (AOCI)
 
 ### Does NOT Apply To:
-- Not-for-profit organizations (follow ASC 958)
-- Investment companies reporting net assets (follow ASC 946)
-- Defined benefit pension plans (follow ASC 960)
-- Entities presenting only condensed financial information
+- Entities with no items of other comprehensive income in any period presented
+- Not-for-profit entities that follow ASC 958-205
 
 ---
 
@@ -45,10 +45,12 @@ ASC 220 establishes standards for reporting and presentation of comprehensive in
 | Component | Initial Recognition | Reclassification to Net Income |
 |-----------|--------------------|-----------------------------|
 | **Foreign currency translation adjustments** | OCI | Upon sale/liquidation of investment |
-| **Unrealized gains/losses on AFS debt securities** | OCI | When sold or impaired |
+| **Unrealized gains/losses on AFS debt securities** | OCI | When sold, or when written down because the entity intends (or will more likely than not be required) to sell before recovery |
 | **Cash flow hedge gains/losses** | OCI | When hedged transaction affects earnings |
 | **Pension/OPEB adjustments** | OCI | As amortized to pension expense |
-| **Revaluation surplus (rare in U.S. GAAP)** | OCI | Upon sale or use of asset |
+| **Own-credit-risk changes on liabilities under the fair value option** | OCI | When the liability is derecognized |
+
+**Note:** U.S. GAAP has no revaluation surplus. Upward revaluation of property is an IFRS option (IAS 16) and is not permitted under ASC 360.
 
 ---
 
@@ -79,7 +81,9 @@ Dr. Foreign Subsidiary Net Assets     $50,000
 
 **Reclassified to Net Income When:**
 - Security is sold
-- Security is impaired (credit loss portion to earnings)
+- The entity intends to sell, or will more likely than not be required to sell, before recovering amortized cost (write down to fair value through earnings)
+
+Credit losses go to earnings through an allowance (ASC 326-30), not through OCI.
 
 **Example:**
 ```
@@ -88,24 +92,24 @@ Dr. AFS Debt Securities              $10,000
 (To record unrealized gain on AFS securities)
 ```
 
-**Note:** Under ASC 321, equity securities are generally measured at fair value through net income (not OCI), except for the practicability exception.
+**Note:** Under ASC 321, equity securities are generally measured at fair value through net income (not OCI). The measurement alternative for securities without a readily determinable fair value also runs through net income.
 
 ---
 
 ### 3. Cash Flow Hedge Gains and Losses (ASC 815)
 
 **When Recognized in OCI:**
-- Effective portion of gains/losses on derivatives designated as cash flow hedges
+- The entire change in fair value of the hedging instrument that is included in the assessment of a highly effective cash flow hedge (since ASU 2017-12, ineffectiveness is no longer measured and reported separately)
 
 **Reclassified to Net Income When:**
 - Forecasted hedged transaction affects earnings
-- Hedge is discontinued and forecasted transaction is no longer probable
+- It becomes **probable that the forecasted transaction will not occur** (reclassify immediately). If the hedge is discontinued but the transaction may still occur, the amount stays in AOCI until the transaction affects earnings
 
 **Example:**
 ```
 Dr. Derivative Asset                 $25,000
     Cr. OCI—Cash Flow Hedge Gain              $25,000
-(To record effective portion of cash flow hedge)
+(To record gain on a highly effective cash flow hedge)
 ```
 
 ---
@@ -140,7 +144,7 @@ Entities must present comprehensive income using ONE of the following approaches
 
 | Option | Description | Preference |
 |--------|-------------|------------|
-| **Single continuous statement** | Combined statement of income and comprehensive income | FASB preferred |
+| **Single continuous statement** | Combined statement of income and comprehensive income | Acceptable |
 | **Two separate but consecutive statements** | Income statement immediately followed by statement of comprehensive income | Acceptable |
 
 **Not Permitted:**
@@ -238,7 +242,7 @@ Entities must display OCI components either:
 
 ### Allocation of Tax
 
-Tax effects should be allocated to each component of OCI:
+Tax effects should be allocated to each component of OCI. This example assumes a 20% rate on OCI items; the actual rate can differ by component (for example, no deferred tax on translation adjustments when the indefinite reinvestment exception applies):
 
 | Component | Pre-Tax | Tax Effect | Net of Tax |
 |-----------|---------|------------|------------|
@@ -284,9 +288,9 @@ comprehensive income to net income:
 
                                         Year Ended December 31
                                           20X1        20X0
-Realized gains on AFS securities         $3,000      $1,500
-  Income tax effect                        (750)       (375)
-  Net of tax                             $2,250      $1,125
+Realized gains on AFS securities         $3,750      $1,500
+  Income tax effect (20%)                  (750)       (300)
+  Net of tax                             $3,000      $1,200
 
 Affected income statement line: Investment gains (losses)
 ```
@@ -327,8 +331,8 @@ For the Year Ended December 31, 20X1
                     Currency   Securities Hedges      Adjust.   Total
 Balance, 1/1/X1     $33,000    $17,000   $(12,000)  $(88,000) $(50,000)
 OCI before
- reclassifications   15,000      8,000     (5,000)    10,000    28,000
-Reclassifications        -      (3,000)     2,000     (2,000)   (3,000)
+ reclassifications   12,000      8,000     (5,000)     6,000    21,000
+Reclassifications        -      (3,000)     2,000      2,000     1,000
                     -------    -------    -------    -------   -------
 Net OCI              12,000      5,000     (3,000)     8,000    22,000
 Balance, 12/31/X1   $45,000    $22,000   $(15,000)  $(80,000) $(28,000)
@@ -377,14 +381,12 @@ Dr. OCI—Tax Effect                   $5,000
     Cr. Deferred Tax Liability                 $5,000
 ```
 
-**Reclassification When AFS Security Sold:**
+**Reclassification When AFS Security Sold (amortized cost $100,000; carried at fair value of $108,000):**
 ```
 Dr. Cash                             $108,000
-    Cr. Investment in AFS Securities           $100,000
-    Cr. Realized Gain on Sale                   $8,000
-
 Dr. OCI—Reclassification             $8,000
-    Cr. OCI—Unrealized Gain                    $8,000
+    Cr. Investment in AFS Securities           $108,000
+    Cr. Realized Gain on Sale (Income)          $8,000
 
 Dr. Deferred Tax Liability           $2,000
     Cr. OCI—Tax Effect                         $2,000
@@ -420,8 +422,7 @@ Dr. OCI—Tax Effect                   $2,500
 
 Private companies follow the same OCI reporting requirements, but:
 - May have fewer OCI components (less complex financial instruments)
-- Pension alternatives under PCC may reduce OCI volatility
-- May use practical expedients that reduce OCI items
+- There is no Private Company Council (PCC) pension alternative; ASC 715 applies in full
 
 ### Common Private Company OCI Items
 
@@ -434,7 +435,7 @@ Private companies follow the same OCI reporting requirements, but:
 
 ### PCC Alternatives Affecting OCI
 
-**Pension Alternative:** Private companies can elect to measure pension obligations using practical expedients that may reduce actuarial volatility.
+**Simplified hedge accounting ([ASU 2014-03](https://storage.fasb.org/ASU%202014-03.pdf)):** A private company that elects this approach for a qualifying receive-variable, pay-fixed swap may measure the swap at settlement value instead of fair value, which changes the amount recorded in OCI. See [PCC Alternatives](../pcc-alternatives.md).
 
 ---
 
@@ -475,7 +476,7 @@ Private companies follow the same OCI reporting requirements, but:
 | Disclosure | Location |
 |------------|----------|
 | Total comprehensive income | Statement (face) |
-| Components of OCI | Statement (face) or notes |
+| Components of OCI | Statement (face); notes alone are not enough |
 | Tax effects | Statement or notes |
 | Reclassification adjustments | Statement or notes |
 | AOCI by component | Balance sheet or notes |
@@ -486,7 +487,8 @@ Private companies follow the same OCI reporting requirements, but:
 Must disclose for each component:
 - Amount reclassified to net income
 - Income statement line item affected
-- Whether reclassification relates to noncontrolling interest
+
+If there is a noncontrolling interest, also show comprehensive income attributable to the parent and to the noncontrolling interest.
 
 ---
 
@@ -494,26 +496,31 @@ Must disclose for each component:
 
 | ASU | Topic | Impact on OCI |
 |-----|-------|---------------|
-| **ASU 2023-01** | Leases—Common Control | May affect certain lease OCI items |
-| **ASU 2020-04** | Reference Rate Reform | Hedge accounting modifications |
+| **ASU 2025-09** | Hedge Accounting Improvements | Lets more cash flow hedges qualify. Annual periods beginning after 12/15/2026 (public business entities) or 12/15/2027 (others) |
+| **ASU 2024-03** | Expense Disaggregation (220-40) | Public business entities only: note disclosure for annual periods beginning after 12/15/2026. No effect on OCI |
+| **ASU 2020-04** | Reference Rate Reform | Hedge accounting relief; **expired December 31, 2024** (ASU 2022-06) |
 | **ASU 2018-02** | Stranded Tax Effects | One-time reclassification from AOCI for tax reform |
-| **ASU 2017-12** | Hedge Accounting | More items may qualify for OCI |
+| **ASU 2017-12** | Hedge Accounting | Ended separate reporting of hedge ineffectiveness; full change in highly effective cash flow hedges goes to OCI |
 | **ASU 2016-01** | Financial Instruments | Equity securities through net income (not OCI) |
+
+Dates: [FASB effective dates](https://www.fasb.org/standards/accounting-standard-updated-effective-date).
 
 ---
 
 ## External Resources
+
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
 
 - [FASB ASC 220](https://asc.fasb.org/)
 - [FASB ASC 320 (Investments—Debt Securities)](https://asc.fasb.org/)
 - [FASB ASC 715 (Pensions)](https://asc.fasb.org/)
 - [FASB ASC 815 (Derivatives and Hedging)](https://asc.fasb.org/)
 - [FASB ASC 830 (Foreign Currency)](https://asc.fasb.org/)
-- [SEC Regulation S-X](https://www.sec.gov/)
-- [KPMG: Handbook—Statement of Cash Flows and OCI](https://frv.kpmg.us/)
-- [PwC: Financial Statement Presentation Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Comprehensive Income](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—OCI](https://www.ey.com/)
+- [SEC](https://www.sec.gov/) — search for: Regulation S-X
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Statement of Cash Flows and OCI
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Comprehensive Income
+- [EY](https://www.ey.com/) — search for: OCI
 
 ---
 

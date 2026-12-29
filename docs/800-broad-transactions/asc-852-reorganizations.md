@@ -6,7 +6,7 @@
 
 ASC 852 provides guidance on financial reporting by entities that have filed a petition for relief under the Bankruptcy Code (Chapter 11) and for entities that emerge from Chapter 11 reorganization. The guidance includes fresh-start reporting requirements when applicable.
 
-> **Core Principle:** Entities emerging from bankruptcy may be required to adopt fresh-start reporting, which essentially creates a new reporting entity with assets and liabilities at fair value and no retained earnings.
+> **Core Principle (paraphrased):** Entities emerging from bankruptcy may be required to adopt fresh-start reporting, which essentially creates a new reporting entity with assets and liabilities at fair value and no retained earnings.
 
 ---
 
@@ -37,12 +37,12 @@ ASC 852 provides guidance on financial reporting by entities that have filed a p
 | Going concern | Evaluate and disclose |
 | Segregation | Separate pre-petition from post-petition |
 | Liabilities | Classify subject to compromise |
-| Professional fees | Expense as incurred |
-| Interest | Accrue only if payment is probable |
+| Professional fees | Expense as incurred, as reorganization items |
+| Interest on pre-petition debt | Accrue only to the extent it will be paid during the case or is probable of being an allowed claim; disclose the difference from contractual interest |
 
 ### Liabilities Subject to Compromise
 
-**Definition:** Pre-petition liabilities that may be impaired by the bankruptcy proceeding.
+**Definition:** Pre-petition liabilities that may be impaired by the bankruptcy proceeding: unsecured and undersecured claims. Fully secured claims that will not be impaired are excluded.
 
 **Presentation:**
 - Report separately on balance sheet
@@ -73,7 +73,7 @@ Income, expenses, gains, or losses directly related to the reorganization.
 
 ### Presentation
 
-Report **separately** in income statement, net of tax:
+Report **separately** in income statement (as a pretax line, not net of tax):
 - Within income from continuing operations
 - After income from operations
 
@@ -111,8 +111,8 @@ Fresh-start reporting is required when **BOTH** conditions are met:
 
 | Condition | Threshold |
 |-----------|-----------|
-| **Reorganization value test** | Reorganization value < Total post-petition liabilities + Pre-petition claims |
-| **Ownership change test** | Pre-petition owners receive < 50% of emerging entity's voting shares |
+| **Reorganization value test** | Reorganization value of the assets immediately before plan confirmation < Total post-petition liabilities + Allowed claims |
+| **Ownership change test** | Holders of voting shares immediately before confirmation receive < 50% of the emerging entity's voting shares |
 
 ### Plain English
 
@@ -121,7 +121,7 @@ Fresh-start reporting is required when **BOTH** conditions are met:
 
 ### Reorganization Value
 
-**Definition:** The value of the entity's assets without considering liabilities—essentially enterprise value as of emergence.
+**Definition:** The value of the entity's assets **before considering liabilities**. It is not equity value. It is usually built up from enterprise value plus excess cash and non-interest-bearing liabilities.
 
 **Determination methods:**
 - Discounted cash flow analysis
@@ -140,15 +140,15 @@ When fresh-start reporting applies:
 1. **New reporting entity** — Treat emergence as a new company
 2. **Fair value** — Measure all assets and liabilities at fair value
 3. **No retained earnings** — Emerge with zero retained earnings
-4. **Goodwill** — May arise from reorganization value exceeding net assets
+4. **Goodwill** — May arise from reorganization value exceeding the fair value of identifiable **assets** (liabilities are not deducted)
 
 ### Steps to Apply Fresh-Start
 
-**Step 1:** Determine reorganization value (enterprise value)
+**Step 1:** Determine reorganization value (value of the assets before considering liabilities)
 
-**Step 2:** Allocate to assets and liabilities at fair value (similar to business combination)
+**Step 2:** Allocate to identifiable assets at fair value (similar to business combination) and measure liabilities under ASC 805 principles; deferred taxes follow ASC 740
 
-**Step 3:** Record goodwill (or bargain purchase) if reorganization value differs from net assets
+**Step 3:** Record goodwill if reorganization value exceeds the fair value of identifiable assets
 
 **Step 4:** Eliminate predecessor retained earnings (deficit)
 
@@ -156,22 +156,43 @@ When fresh-start reporting applies:
 
 ### Fresh-Start Journal Entry
 
-**Scenario:**
-- Reorganization value: $10,000,000
-- Fair value of identifiable assets: $15,000,000
-- Fair value of liabilities: $8,000,000
-- Net identifiable assets: $7,000,000
-- Pre-petition equity (deficit): $(5,000,000)
+**Scenario (income taxes ignored):**
+- Reorganization value: $18,000,000
+- Identifiable assets: book $13,000,000; fair value $15,000,000
+- Post-petition liabilities (continue): $4,000,000
+- Liabilities subject to compromise (allowed claims): $16,000,000
+- Equity before emergence: old common stock $1,000,000; deficit $(8,000,000)
+- Plan: creditors receive new notes (fair value $4,000,000) and new common stock (fair value $9,000,000); old shareholders receive new common stock (fair value $1,000,000)
 
-**Goodwill:** $10,000,000 − $7,000,000 = $3,000,000
+**Fresh-start tests:** $18,000,000 < $4,000,000 + $16,000,000 ✓; old shareholders hold 10% (< 50%) ✓
 
+**Goodwill:** $18,000,000 − $15,000,000 = $3,000,000
+
+*1. Discharge the claims:*
 ```
-Dr. Identifiable Assets (FV adjustment)   $2,000,000
+Dr. Liabilities Subject to Compromise    $16,000,000
+    Cr. New Notes Payable                        $4,000,000
+    Cr. New Common Stock and APIC                $9,000,000
+    Cr. Gain on Debt Discharge                   $3,000,000
+```
+
+*2. Adjust assets to fair value and record goodwill:*
+```
+Dr. Identifiable Assets                   $2,000,000
 Dr. Goodwill                              $3,000,000
-Dr. Liabilities (reduction to FV)         $1,000,000
-    Cr. Retained Earnings (Deficit)              $5,000,000
-    Cr. Additional Paid-In Capital               $1,000,000
+    Cr. Gain on Fresh-Start Adjustments          $5,000,000
 ```
+
+*3. Eliminate old equity:*
+```
+Dr. Old Common Stock                      $1,000,000
+Dr. Gain on Debt Discharge                $3,000,000
+Dr. Gain on Fresh-Start Adjustments       $5,000,000
+    Cr. New Common Stock and APIC                $1,000,000
+    Cr. Accumulated Deficit                      $8,000,000
+```
+
+**Emerging balance sheet:** Assets $18,000,000 = liabilities $8,000,000 + new equity $10,000,000; retained earnings zero.
 
 ---
 
@@ -180,7 +201,7 @@ Dr. Liabilities (reduction to FV)         $1,000,000
 ### When Recognized
 
 Recognize gain when:
-- Plan of reorganization is confirmed
+- Plan of reorganization is confirmed and has become effective (material conditions resolved)
 - Debt is legally discharged or modified
 
 ### Measurement
@@ -234,16 +255,14 @@ Dr. Liabilities Subject to Compromise    $5,500,000
 **Emergence data:**
 | Item | Amount |
 |------|--------|
-| Reorganization value | $50M |
+| Reorganization value | $70M |
 | Identifiable assets (at FV) | $60M |
 | Liabilities (at FV) | $20M |
-| Net identifiable assets | $40M |
+| Emerging equity ($70M − $20M) | $50M |
 
-**Goodwill:** $50M − $40M = $10M
+**Goodwill:** $70M − $60M = $10M (reorganization value less identifiable **assets**; do not subtract liabilities)
 
-**Or Bargain Purchase if:**
-- Net identifiable assets > Reorganization value
-- Results in gain (unusual in bankruptcy)
+**If identifiable assets exceed reorganization value:** Reassess both valuations first. This is unusual and needs specialist input.
 
 ---
 
@@ -307,7 +326,7 @@ Dr. Liabilities Subject to Compromise    $5,500,000
 | Aspect | Fresh-Start | No Fresh-Start |
 |--------|-------------|----------------|
 | Assets | Fair value | Historical cost (adjusted) |
-| Liabilities | Fair value | Settlement amounts |
+| Liabilities | Fair value | Present value of amounts to be paid |
 | Retained earnings | Zero | Continues (adjusted for gains) |
 | Goodwill | May recognize | No new goodwill |
 | Comparability | New entity | Continues |
@@ -344,11 +363,13 @@ Dr. Liabilities Subject to Compromise    $5,500,000
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 852](https://asc.fasb.org/)
-- [AICPA Audit and Accounting Guide: Bankruptcy](https://www.aicpa.org/)
+- [AICPA](https://www.aicpa.org/) — search for: Audit and Accounting Guide: Bankruptcy
 - [American Bankruptcy Institute](https://www.abi.org/)
-- [KPMG: Handbook—Troubled Debt Restructuring](https://frv.kpmg.us/)
-- [PwC: Bankruptcy and Fresh-Start Reporting](https://viewpoint.pwc.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Troubled Debt Restructuring
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Bankruptcy and Fresh-Start Reporting
 
 ---
 

@@ -25,8 +25,8 @@ See detailed guide: [ASC 606: Revenue Recognition](asc-606-revenue-recognition.m
 
 ASC 606 provides a single, comprehensive revenue recognition model for recognizing revenue from contracts with customers across all industries.
 
-**Core Principle:**
-> "Recognize revenue to depict the transfer of promised goods or services to customers in an amount that reflects the consideration to which the entity expects to be entitled in exchange for those goods or services."
+**Core Principle (paraphrased):**
+> Recognize revenue so that it depicts the transfer of promised goods or services to customers, in the amount the entity expects to be entitled to in exchange for them (ASC 606-10-10-2).
 
 **The Five-Step Model:**
 
@@ -146,12 +146,23 @@ Revenue recognized before delivery if:
 
 ---
 
-## Recent Updates (2024-2025)
+## Recent Updates
 
-| ASU | Topic | Effective Date | Summary |
-|-----|-------|----------------|---------|
-| ASU 2021-02 | Franchisors | 2022 | Practical expedient for pre-opening services |
-| ASU 2016-10 | Principal vs. Agent | 2018 | Clarified indicators of control |
+All ASUs since 2022 are in the [ASU Effective Date Tracker](../asu-effective-dates.md).
+
+FYBA = fiscal years beginning after.
+
+| ASU | Topic | Public | Private | Summary |
+|-----|-------|--------|---------|---------|
+| [ASU 2025-07](https://www.fasb.org/standards/accounting-standard-updated-effective-date) | Share-Based Noncash Consideration from a Customer (606); Derivatives Scope (815) | FYBA 12/15/2026 | Same | Apply ASC 606 noncash consideration guidance to equity received from a customer until the right to it is unconditional |
+| [ASU 2025-04](https://storage.fasb.org/ASU%202025-04.pdf) | Share-Based Consideration Payable to a Customer (718/606) | FYBA 12/15/2026 | Same | Clarifies treatment of customer equity awards |
+| [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf) | Credit Losses on Current Receivables and Contract Assets (326) | FYBA 12/15/2025 | Same | Optional expedient to assume balance sheet date conditions do not change; further subsequent-collections election for entities that are not PBEs |
+| ASU 2021-08 | Acquired Contract Assets and Liabilities (805) | FYBA 12/15/2022 | FYBA 12/15/2023 | Acquirer applies ASC 606 instead of fair value |
+| ASU 2021-02 | Franchisors | N/A | FYBA 12/15/2020 if ASC 606 was already adopted; otherwise on adoption of ASC 606 | Practical expedient for pre-opening services; not available to public business entities |
+| ASU 2016-10 | Performance Obligations and Licensing | With ASC 606 | With ASC 606 | Shipping and handling election; license timing |
+| ASU 2016-08 | Principal vs. Agent | With ASC 606 | With ASC 606 | Clarified indicators of control |
+
+**Construction retainage:** An April 1, 2025 [FASB Staff Educational Paper](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf) explains presentation without changing GAAP. Retainage that depends on further performance or acceptance is part of the net contract asset or liability. Retainage due after only the passage of time is a receivable.
 
 ---
 
@@ -178,8 +189,8 @@ Dr. Accounts Receivable          $1,000
     Cr. Deferred Revenue—Support         $333
 
 Monthly over 2 years:
-Dr. Deferred Revenue             $13.88
-    Cr. Revenue—Support                  $13.88
+Dr. Deferred Revenue             $13.89
+    Cr. Revenue—Support                  $13.89
 ```
 
 ### Example 2: Construction Contract (Over Time)
@@ -190,12 +201,14 @@ Dr. Deferred Revenue             $13.88
 
 **Revenue Recognition:**
 ```
-Dr. Accounts Receivable          $1,000,000
+Dr. Contract Asset (or A/R as billed)  $1,000,000
     Cr. Revenue                          $1,000,000
 
 Dr. Cost of Construction         $800,000
     Cr. Inventory/Cash/Payables          $800,000
 ```
+
+If estimated total costs ever exceed the contract price, provide for the entire expected loss immediately (ASC 605-35-25-45).
 
 ---
 
@@ -222,6 +235,8 @@ Dr. Cost of Construction         $800,000
 
 ### Annual Disclosures
 
+Items 1, 2, 4, and 5 have relief for nonpublic entities, which may also omit remaining performance obligations entirely (ASC 606-10-50-7, 50-11, 50-16, 50-21; ASC 340-40-50-4). Nonpublic entities must still disaggregate revenue by timing of transfer and give opening and closing receivables, contract assets, and contract liabilities.
+
 1. **Disaggregation of revenue** — By type, timing, geography
 2. **Contract balances** — Receivables, contract assets, contract liabilities
 3. **Performance obligations** — Nature, timing, significant terms
@@ -230,7 +245,7 @@ Dr. Cost of Construction         $800,000
 
 ### Interim Disclosures
 
-Disaggregation of revenue required; other disclosures encouraged but not required.
+**Public entities** must provide disaggregated revenue, contract balances, remaining performance obligations, and certain related information in interim periods (ASC 270-10-50-1A). Nonpublic entities are not subject to that interim list.
 
 ---
 
@@ -246,13 +261,15 @@ Disaggregation of revenue required; other disclosures encouraged but not require
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 606](https://asc.fasb.org/)
-- [FASB Revenue Recognition TRG Memos](https://www.fasb.org/)
-- [AICPA Revenue Recognition Guide](https://www.aicpa.org/)
-- [KPMG: Handbook—Revenue Recognition](https://frv.kpmg.us/)
-- [PwC: Revenue from Contracts with Customers Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Applying the New Revenue Recognition Standard](https://www.iasplus.com/en-us)
-- [EY: Revenue from Contracts with Customers](https://www.ey.com/)
+- [FASB](https://www.fasb.org/) — search for: Revenue Recognition TRG Memos
+- [AICPA](https://www.aicpa.org/) — search for: Revenue Recognition Guide
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Revenue Recognition
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Revenue from Contracts with Customers Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Applying the New Revenue Recognition Standard
+- [EY](https://www.ey.com/) — search for: Revenue from Contracts with Customers
 
 ---
 

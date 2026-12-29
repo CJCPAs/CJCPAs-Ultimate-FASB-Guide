@@ -6,8 +6,8 @@
 
 ASC 230 establishes standards for the statement of cash flows, one of the primary financial statements. The statement reports cash receipts and payments during a period, classified by operating, investing, and financing activities.
 
-**Core Principle:**
-> "A statement of cash flows shall explain the change during the period in cash and cash equivalents, classifying cash flows by operating, investing, and financing activities."
+**Core Principle (paraphrased):**
+> A statement of cash flows shall explain the change during the period in cash and cash equivalents, classifying cash flows by operating, investing, and financing activities.
 
 ---
 
@@ -20,7 +20,7 @@ ASC 230 establishes standards for the statement of cash flows, one of the primar
 ### Exemptions:
 - Defined benefit pension plans (ASC 960)
 - Certain investment companies (ASC 946)
-- Highly liquid investment funds meeting specific criteria
+- Certain other investment funds (such as common trust funds) meeting specific criteria
 
 ---
 
@@ -33,7 +33,7 @@ ASC 230 establishes standards for the statement of cash flows, one of the primar
 **Cash Equivalents:** Short-term, highly liquid investments that are:
 - Readily convertible to known amounts of cash
 - So near maturity that they present insignificant risk of value change
-- Generally, original maturity of **three months or less**
+- Generally, original maturity **to the entity** of **three months or less** (a 10-year note bought three months before maturity qualifies; one bought three years ago does not become a cash equivalent when three months remain)
 
 ### Examples
 
@@ -49,7 +49,9 @@ ASC 230 establishes standards for the statement of cash flows, one of the primar
 **ASU 2016-18 Requirements:**
 - Include restricted cash/cash equivalents with cash in the reconciliation
 - Provide reconciliation if balance sheet presents restricted cash separately
-- Disclose nature and amount of restrictions
+- Disclose the nature of restrictions
+
+**Proposed, not GAAP:** The FASB proposed changes to the cash equivalents guidance on August 18, 2026 ([exposure documents](https://fasb.org/archive/exposure-documents)). Apply current rules until a final ASU is issued.
 
 ---
 
@@ -163,7 +165,7 @@ If using direct method, must also provide reconciliation of net income to operat
 | Amortization of bond premium | Reduces cash interest paid |
 | Equity in earnings of investee (undistributed) | Non-cash income |
 | Deferred tax benefit | Non-cash |
-| Increase in operating assets | Cash paid exceeded expense |
+| Increase in operating assets | Cash collected less than revenue, or cash paid exceeded expense |
 | Decrease in operating liabilities | Cash paid exceeded expense |
 
 ---
@@ -203,13 +205,12 @@ If using direct method, must also provide reconciliation of net income to operat
 | Interest paid | Operating |
 | Dividends paid | **Financing** |
 
-**Note:** Interest paid may be classified as financing under IFRS, but must be operating under U.S. GAAP.
+**Note:** Interest paid must be operating under U.S. GAAP (unless capitalized as part of an asset's cost, which is investing). IFRS has allowed other classifications; IFRS 18 changes those choices for periods beginning on or after January 1, 2027.
 
 ### Income Taxes
 
-- Classify based on predominant activity generating the tax
-- If impractical to allocate, classify as operating
-- Disclose total income taxes paid
+- **All income taxes paid are operating**, even tax on a gain from an investing or financing transaction. (Allocating taxes to investing or financing is IFRS, not U.S. GAAP. See [Deloitte's comparison](https://dart.deloitte.com/USDART/home/codification/presentation/asc230-10/roadmap-statement-cash-flow/appendix-e-differences-between-us-gaap/appendix-e-differences-between-us-gaap).)
+- Disclose income taxes paid. Under [ASU 2023-09](https://storage.fasb.org/ASU%202023-09.pdf), all entities split the annual amount (net of refunds) into federal, state, and foreign: annual periods beginning after December 15, 2024 (public business entities) or December 15, 2025 (all others)
 
 ### Non-Cash Investing and Financing
 
@@ -219,7 +220,7 @@ If using direct method, must also provide reconciliation of net income to operat
 |---------|---------------------|
 | Conversion of debt to equity | Yes |
 | Acquisition via stock issuance | Yes |
-| Capital lease asset/liability recognition | Yes |
+| Right-of-use assets obtained in exchange for finance and operating lease liabilities | Yes |
 | Exchange of non-cash assets | Yes |
 | Dividends declared but not paid | Yes |
 
@@ -229,7 +230,8 @@ If using direct method, must also provide reconciliation of net income to operat
 |-----------|----------------|
 | Cash paid for acquisition | Investing (net of cash acquired) |
 | Acquisition-related costs | Operating |
-| Contingent consideration paid | Financing (up to acquisition-date fair value), Operating (excess) |
+| Contingent consideration paid soon after the acquisition (about three months or less) | Investing |
+| Contingent consideration paid later | Financing (up to acquisition-date fair value), Operating (excess) |
 
 ### Debt
 
@@ -260,16 +262,18 @@ Present cash flows **gross** (not netted).
 
 ### Exceptions (May Net)
 
-Certain items may be presented net if:
+Certain items may be presented net only if **all** apply:
 - Turnover is quick
 - Amounts are large
-- Maturities are short
+- Maturities are short (original maturity of three months or less)
 
-| May Present Net |
+| May Present Net (if all conditions met) |
 |-----------------|
-| Investments in highly liquid securities |
-| Loans receivable (if demand deposits) |
-| Debt with maturities ≤3 months |
+| Investments other than cash equivalents |
+| Loans receivable |
+| Debt |
+
+A revolver with a term longer than three months is generally shown gross (borrowings and repayments separately), unless amounts are due on demand.
 
 ---
 
@@ -415,7 +419,7 @@ SUPPLEMENTAL NON-CASH ACTIVITIES:
 | **FCF to Firm** | Operating CF + Interest(1-t) − CapEx |
 | **FCF to Equity** | Operating CF − CapEx − Debt payments + Debt proceeds |
 
-**Note:** Free cash flow is a non-GAAP measure; if presented, must reconcile to GAAP.
+**Note:** Free cash flow is a non-GAAP measure. Keep it out of the GAAP financial statements. SEC registrants that present it elsewhere must reconcile it to the closest GAAP measure (Regulation G and Regulation S-K Item 10(e)).
 
 ---
 
@@ -427,7 +431,7 @@ SUPPLEMENTAL NON-CASH ACTIVITIES:
 |------------|-------------|
 | **Accounting policy** | Definition of cash equivalents |
 | **Interest paid** | Total cash paid for interest |
-| **Taxes paid** | Total cash paid for income taxes |
+| **Taxes paid** | Cash paid for income taxes, split federal, state, and foreign once ASU 2023-09 applies |
 | **Non-cash activities** | Investing and financing activities not involving cash |
 | **Restricted cash** | Reconciliation to balance sheet amounts |
 
@@ -485,7 +489,7 @@ Total cash, cash equivalents, and
 - [ ] Add stock-based compensation
 - [ ] Analyze all working capital accounts
 - [ ] Exclude non-cash working capital changes
-- [ ] Verify total equals change in cash
+- [ ] Verify that operating + investing + financing equals the change in cash
 
 ### Investing Activities
 
@@ -507,7 +511,7 @@ Total cash, cash equivalents, and
 ### Supplemental Disclosures
 
 - [ ] Interest paid
-- [ ] Taxes paid
+- [ ] Taxes paid (federal, state, foreign)
 - [ ] Non-cash investing and financing activities
 - [ ] Restricted cash reconciliation
 
@@ -515,11 +519,13 @@ Total cash, cash equivalents, and
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 230](https://asc.fasb.org/)
-- [KPMG: Handbook—Statement of Cash Flows](https://frv.kpmg.us/)
-- [PwC: Financial Statement Presentation Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to the Statement of Cash Flows](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Statement of Cash Flows](https://www.ey.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Statement of Cash Flows
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Statement of Cash Flows
+- [EY](https://www.ey.com/) — search for: Statement of Cash Flows
 
 ---
 

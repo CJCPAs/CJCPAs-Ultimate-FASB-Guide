@@ -6,8 +6,8 @@
 
 ASC 275 requires disclosure of risks and uncertainties that could significantly affect financial statements in the near term. This includes information about the nature of operations, use of estimates, and concentrations that could lead to severe impact if certain events occur.
 
-**Core Principle:**
-> "Entities shall provide disclosures about the nature of their operations, the use of estimates, and certain significant estimates and current vulnerability due to concentrations."
+**Core Principle (paraphrased):**
+> Entities shall provide disclosures about the nature of their operations, the use of estimates, and certain significant estimates and current vulnerability due to concentrations.
 
 ---
 
@@ -100,7 +100,7 @@ Disclose if **BOTH** conditions are met:
 |-----------|-------------|
 | **1. Reasonably possible** | At least reasonably possible the estimate will change |
 | **2. Material effect** | Change would be material to financial statements |
-| **Within near term** | Generally within one year |
+| **Within near term** | Both conditions look one year out from the date of the financial statements |
 
 ### Examples of Significant Estimates
 
@@ -129,8 +129,8 @@ SIGNIFICANT ESTIMATES
 
 Allowance for Credit Losses
 The allowance for credit losses is management's estimate of
-expected losses inherent in accounts receivable at the balance
-sheet date. The allowance is based on historical loss experience,
+credit losses expected over the remaining life of accounts
+receivable. The allowance is based on historical loss experience,
 current conditions, and reasonable and supportable forecasts.
 Actual losses could differ materially from the estimate. The
 allowance for credit losses was $2.5 million at December 31, 20X1.
@@ -167,21 +167,21 @@ additional inventory write-downs.
 
 ### Disclosure Criteria
 
-Disclose if **ALL** are met:
+Disclose if **ALL** are met (ASC 275-10-50-16):
 
 | Criterion | Description |
 |-----------|-------------|
 | **1. Concentration exists** | At date of financial statements |
-| **2. Entity is vulnerable** | Could suffer severe impact |
-| **3. Reasonably possible** | Event could occur in near term |
-| **4. Severe impact** | Significantly disruptive |
+| **2. Entity is vulnerable** | Concentration exposes it to a near-term severe impact (defined below) |
+| **3. Reasonably possible** | Events that could cause the severe impact could occur in the near term |
 
 ### "Severe Impact" Definition
 
-More than material—significantly financially disruptive:
-- Bankruptcy or financial distress
-- Loss of major operating capability
-- Significant loss of business
+A significant, financially disruptive effect on the normal functioning of the entity. It is a higher threshold than "material" but **lower than "catastrophic."** Do not wait until bankruptcy is likely. Examples:
+- Loss of a major operating capability
+- Loss of a customer or supplier the business depends on
+
+For concentrations in the volume of business with a customer, supplier, lender, grantor, or contributor, treat loss of the relationship as at least reasonably possible, no matter how good the relationship is.
 
 ---
 
@@ -226,12 +226,15 @@ facilities or disrupt operations.
 
 ### Labor Concentration
 
+If the criteria are met, disclose the percentage of the labor force covered by collective bargaining agreements **and** the percentage covered by agreements that expire within one year (ASC 275-10-50-20). For operations outside the home country, disclose the carrying amount of net assets and the geographic areas.
+
 ```
 LABOR CONCENTRATION
 
 Approximately 65% of the Company's employees are represented by
 labor unions. The collective bargaining agreement with the primary
-union expires in June 20X2. Management cannot predict the outcome
+union, which covers approximately 40% of the Company's employees,
+expires in June 20X2. Management cannot predict the outcome
 of contract negotiations. A prolonged work stoppage could
 significantly impact the Company's operations.
 ```
@@ -382,7 +385,8 @@ adversely affect sales.
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2016-13** | Credit Losses | Concentration disclosures |
+| **ASU 2025-05** | Credit Losses | Optional expedient for current receivables and contract assets; if elected, the allowance policy no longer describes forecasts |
+| **ASU 2016-13** | Credit Losses | Allowance is now an estimate of lifetime expected losses |
 | **ASU 2014-15** | Going Concern | Related uncertainties |
 | **SEC Updates** | MD&A | Enhanced risk disclosure |
 
@@ -390,13 +394,15 @@ adversely affect sales.
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 275](https://asc.fasb.org/)
 - [FASB ASC 205-40 (Going Concern)](https://asc.fasb.org/)
 - [FASB ASC 450 (Contingencies)](https://asc.fasb.org/)
-- [SEC Regulation S-K](https://www.sec.gov/)
-- [AICPA Audit Guide—Risk Assessment](https://www.aicpa.org/)
-- [KPMG: Handbook—Disclosure](https://frv.kpmg.us/)
-- [PwC: Financial Statement Presentation Guide](https://viewpoint.pwc.com/)
+- [SEC](https://www.sec.gov/) — search for: Regulation S-K
+- [AICPA](https://www.aicpa.org/) — search for: Risk assessment
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Disclosure
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation
 
 ---
 

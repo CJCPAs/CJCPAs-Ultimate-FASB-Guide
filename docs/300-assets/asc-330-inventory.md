@@ -6,8 +6,8 @@
 
 ASC 330 provides guidance on the measurement and recognition of inventory costs, including capitalization, cost flow assumptions, and subsequent measurement at the lower of cost or net realizable value. Proper inventory accounting directly impacts both the balance sheet and income statement.
 
-**Core Principle:**
-> "Inventory should be stated at the lower of cost or net realizable value, with cost determined using an appropriate cost flow assumption consistently applied."
+**Core Principle (paraphrased):**
+> Inventory should be stated at the lower of cost or net realizable value, with cost determined using an appropriate cost flow assumption consistently applied.
 
 ---
 
@@ -43,7 +43,7 @@ ASC 330 provides guidance on the measurement and recognition of inventory costs,
 
 | Cost Type | Examples | Treatment |
 |-----------|----------|-----------|
-| **Abnormal waste** | Spoilage exceeding normal levels | Expense |
+| **Abnormal costs** | Spoilage exceeding normal levels, abnormal freight and rehandling, idle facility cost from low production | Expense in the current period |
 | **Storage costs** | Unless required in production process | Expense |
 | **Selling costs** | Marketing, distribution | Expense |
 | **Admin overhead** | General corporate costs | Expense |
@@ -115,9 +115,9 @@ Weighted-Average Cost = Total Cost of Goods Available / Total Units Available
 
 ### LIFO Reserve
 
-**Definition:** Difference between inventory at LIFO and what it would be under FIFO.
+**Definition:** Difference between inventory at LIFO and what it would be under FIFO (or at current replacement cost).
 
-**Disclosure Required:** LIFO reserve amount
+**Disclosure:** Required for SEC registrants when material (Regulation S-X 5-02.6). Regulation S-X does not apply to private companies, but they commonly disclose it because lenders use it
 
 **Conversion to FIFO:**
 ```
@@ -193,7 +193,7 @@ Dr. Loss on Inventory Write-Down   $XXX
 
 **U.S. GAAP:** Prohibited for most inventory. Once written down, new cost basis established.
 
-**Exception:** Agricultural and mineral products reported at NRV can be adjusted.
+**Exceptions:** Agricultural and mineral products reported at NRV can be adjusted. Within one fiscal year, a write-down in an earlier interim period may be recovered in a later interim period, up to the amount written down (see [ASC 270](../200-presentation/asc-270-interim-reporting.md)).
 
 ---
 
@@ -438,8 +438,8 @@ Dr. Cost of Goods Sold             $XXX
 
 If contracted purchase price > Current market price:
 
-**Recognition:**
-- Recognize loss when decline occurs (if material)
+**Recognition (firm, noncancelable, unhedged commitments):**
+- Recognize loss when decline occurs (if material), unless the cost will be recovered through firm sales contracts or otherwise
 - Accrue liability for expected loss
 
 **Journal Entry:**
@@ -482,7 +482,7 @@ Dr. Inventory (at market)              $XXX
 | Area | Consideration |
 |------|---------------|
 | **Overhead allocation** | Simplified methods acceptable if reasonable |
-| **LCM/NRV testing** | May test at category or aggregate level |
+| **LCM/NRV testing** | May test by item, category, or in total, whichever most clearly reflects income; apply consistently (all entities) |
 | **Cost flow assumptions** | LIFO less common (complexity vs. benefit) |
 
 ### Common Issues
@@ -502,7 +502,7 @@ Dr. Inventory (at market)              $XXX
 |------------|-------------|
 | **Basis of stating inventories** | Cost flow assumption (FIFO, LIFO, etc.) |
 | **Composition** | Major categories (raw materials, WIP, finished goods) |
-| **LIFO reserve** | If LIFO used, excess of FIFO over LIFO |
+| **LIFO reserve** | If LIFO used, excess of FIFO or replacement cost over LIFO (SEC registrants if material; common practice for others) |
 | **LIFO liquidation** | If material effect on income |
 | **Write-downs** | Significant losses from LCM/NRV adjustments |
 | **Pledged inventory** | If inventory used as collateral |
@@ -552,12 +552,14 @@ Dr. Inventory (at market)              $XXX
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 330](https://asc.fasb.org/)
-- [KPMG: Handbook—Inventory](https://frv.kpmg.us/)
-- [PwC: Inventory and Cost of Sales](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Inventory](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Inventory](https://www.ey.com/)
-- [AICPA: Audit Guide—Inventory](https://www.aicpa.org/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Inventory
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Inventory and Cost of Sales
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Inventory
+- [EY](https://www.ey.com/) — search for: Inventory
+- [AICPA](https://www.aicpa.org/) — search for: Inventory
 
 ---
 

@@ -6,8 +6,8 @@
 
 ASC 946 provides accounting guidance specific to investment companies, including mutual funds, closed-end funds, business development companies (BDCs), and private equity/venture capital funds. Investment companies have unique financial statement presentation and measurement requirements, with most investments measured at fair value with changes recognized in earnings.
 
-**Core Principle:**
-> "Investment companies measure substantially all investments at fair value and report changes in fair value in the statement of operations. Financial statements are designed to provide investors with information relevant to evaluating the fund's performance and net asset value."
+**Core Principle (summary, not a quotation):**
+> Investment companies measure substantially all investments at fair value and report changes in fair value in the statement of operations. Financial statements are designed to provide investors with information relevant to evaluating the fund's performance and net asset value.
 
 ---
 
@@ -15,23 +15,23 @@ ASC 946 provides accounting guidance specific to investment companies, including
 
 ### Investment Company Definition
 
-An entity is an **investment company** if it meets ALL of the following:
+An entity regulated under the Investment Company Act of 1940 is automatically an **investment company**. Any other entity must have ALL of these **fundamental characteristics** (ASC 946-10-15-4 to 15-9):
 
-| Criterion | Requirement |
+| Characteristic | Requirement |
 |-----------|-------------|
-| **1. Business purpose** | Obtains funds from investors for investing |
-| **2. Commitment** | Commits to investors that its business purpose is investing for returns |
-| **3. Pooling** | Obtains funds from multiple investors |
-| **4. Ownership interests** | Has investors with ownership interests (e.g., shares, units) |
-| **5. Management** | Substantially all investments managed on fair value basis |
+| **1. Funds and services** | Obtains funds from one or more investors and provides them with investment management services |
+| **2. Purpose and activities** | Commits to investors that its business purpose and only substantive activities are investing for capital appreciation, investment income, or both |
+| **3. No other benefits** | The entity and its affiliates do not obtain, or aim to obtain, returns or benefits from investees that are not normally attributable to ownership interests |
 
-### Typical Investment Characteristics (Not Required)
+### Typical Characteristics (Considered, Not Each Required)
+
+If one or more of these is missing, use judgment to decide whether the entity's activities are still consistent with an investment company:
 
 - Multiple investments
 - Multiple investors
 - Investors not related to sponsor
 - Ownership in form of equity or partnership interests
-- Proportionate share economics
+- Substantially all investments managed and evaluated on a fair value basis
 
 ### Does NOT Apply To:
 
@@ -72,7 +72,7 @@ An entity is an **investment company** if it meets ALL of the following:
 1. Statement of Assets and Liabilities (Balance Sheet)
 2. Statement of Operations (Income Statement)
 3. Statement of Changes in Net Assets
-4. Statement of Cash Flows (may be omitted)
+4. Statement of Cash Flows (may be omitted only if the ASC 230-10-15-4 conditions are met)
 5. Schedule of Investments
 6. Financial Highlights
 
@@ -120,6 +120,8 @@ Net assets consist of:
 Shares outstanding                          10,000,000
 Net asset value per share                 $      10.39
 ```
+
+*SEC-registered funds now show accumulated income, realized gains, and unrealized appreciation as one amount, "total distributable earnings (loss)".*
 
 ---
 
@@ -213,9 +215,9 @@ Net asset value, beginning       $ 9.35    $ 8.75    $ 8.20    $ 8.50    $ 8.00
 Income from operations:
   Net investment income            0.10      0.09      0.08      0.08      0.07
   Net realized and unrealized
-    gains (losses)                 0.82      0.61      0.55     (0.30)     0.50
+    gains (losses)*                1.22      0.61      0.55     (0.30)     0.50
                                  ------    ------    ------    ------    ------
-Total from operations              0.92      0.70      0.63     (0.22)     0.57
+Total from operations              1.32      0.70      0.63     (0.22)     0.57
 
 Distributions:
   From net investment income      (0.08)    (0.07)    (0.06)    (0.06)    (0.05)
@@ -226,16 +228,21 @@ Total distributions               (0.28)    (0.10)    (0.08)    (0.08)    (0.07)
 Net asset value, ending          $10.39    $ 9.35    $ 8.75    $ 8.20    $ 8.50
                                  ======    ======    ======    ======    ======
 
-Total return                      10.20%     8.00%     7.68%    -2.59%     7.13%
+Total return**                    14.12%     8.00%     7.68%    -2.59%     7.13%
 
 Ratios/Supplemental data:
   Net assets, end (000)        $103,900   $93,500   $85,550   $82,000   $85,000
   Ratio of expenses to
-    average net assets            1.50%     1.55%     1.60%     1.65%     1.70%
+    average net assets            1.52%     1.55%     1.60%     1.65%     1.70%
   Ratio of net investment
     income to average
-    net assets                    1.00%     0.96%     0.91%     0.94%     0.88%
+    net assets                    1.01%     0.96%     0.91%     0.94%     0.88%
   Portfolio turnover rate           50%       45%       40%       35%       30%
+
+*  Balancing amount: reconciles beginning to ending NAV per share, so it may
+   not match aggregate gains because of the timing of share transactions.
+** (Ending NAV + distributions) / beginning NAV - 1, before reinvestment
+   effects. 20X1: ($10.39 + $0.28) / $9.35 - 1 = 14.12%
 ```
 
 ---
@@ -265,7 +272,7 @@ Schedule of Investments
 December 31, 20X1
 
                                     Shares/
-Description                         Principal      Fair Value    % of Net Assets
+Description (illustrative values)   Principal      Fair Value    % of Net Assets
 --------------------------------------------------------------------------------
 COMMON STOCKS—85.0%
 
@@ -283,7 +290,7 @@ Healthcare—20.0%
 
 [Additional sectors...]
 
-TOTAL COMMON STOCKS (cost $70,000,000)             88,350,000         85.0%
+TOTAL COMMON STOCKS (cost $73,650,000)             88,350,000         85.0%
 
 BONDS—10.0%
   US Treasury 2.5% due 12/31/X5   $10,000,000      10,200,000          9.8%
@@ -291,10 +298,13 @@ BONDS—10.0%
                                                   -----------
 TOTAL BONDS (cost $10,100,000)                     10,400,000         10.0%
 
-SHORT-TERM INVESTMENTS—5.0%
-  Money Market Fund                5,250,000        5,250,000          5.0%
+SHORT-TERM INVESTMENTS—1.2%
+  Money Market Fund                1,250,000        1,250,000          1.2%
                                                   -----------
-TOTAL INVESTMENTS (cost $85,350,000)             $104,000,000        100.0%
+TOTAL INVESTMENTS (cost $85,000,000)              100,000,000         96.2%
+Other assets less liabilities                       3,900,000          3.8%
+                                                  -----------
+NET ASSETS                                       $103,900,000        100.0%
                                                   ===========
 ```
 
@@ -317,10 +327,10 @@ If investment company has operating company subsidiaries that provide services:
 
 ### Retained Investment Company Accounting
 
-When a parent consolidates an investment company subsidiary:
-- Investment company retains its specialized accounting
-- Parent reflects investment company investments at fair value
-- Not consolidated line by line at parent level
+When a non-investment-company parent consolidates an investment company subsidiary (ASC 810-10-25-15):
+- The specialized accounting is retained in consolidation
+- The subsidiary's investments stay at fair value in the parent's consolidated statements
+- The subsidiary is still consolidated line by line; its investees are not
 
 ---
 
@@ -348,11 +358,12 @@ Dr. Investments—Equity Securities      $100,000
 Sold at $115 per share
 
 Dr. Cash                             $1,150,000
+Dr. Net Change in Unrealized Appreciation $100,000
     Cr. Investments—Equity Securities         $1,100,000
-    Cr. Net Realized Gain on Investments         $50,000
+    Cr. Net Realized Gain on Investments        $150,000
 (Realized gain: $1,150,000 - $1,000,000 cost = $150,000)
-(Reversal of unrealized: $100,000)
-(Net to realized: $50,000)
+(Unrealized appreciation previously recorded is reversed: $100,000)
+(Net effect on operations this period: $50,000)
 ```
 
 ---
@@ -459,7 +470,7 @@ Ending balance              $99,580,000    $4,320,000   $103,900,000
 | Fund Type | Registration | Primary Rules |
 |-----------|--------------|---------------|
 | **Mutual funds** | 1940 Act | Investment Company Act |
-| **ETFs** | 1940 Act | Plus exemptive orders |
+| **ETFs** | 1940 Act | Rule 6c-11 for most ETFs; exemptive orders for others |
 | **Closed-end funds** | 1940 Act | Investment Company Act |
 | **Private funds** | Exempt | Regulation D; Form D filing |
 | **BDCs** | 1940 Act | Special BDC rules |
@@ -513,7 +524,7 @@ Ending balance              $99,580,000    $4,320,000   $103,900,000
 |------|------------|
 | **Investment objectives** | Strategy and principal risks |
 | **Fair value hierarchy** | Level 1, 2, 3 breakdown |
-| **Level 3 reconciliation** | Rollforward of Level 3 |
+| **Level 3 activity** | Full rollforward; **nonpublic entities** may instead disclose purchases and issues, plus transfers in and out of Level 3 and the reasons ([ASU 2018-13](https://dart.deloitte.com/USDART/home/publications/archive/deloitte-publications/heads-up/2018/fasb-issues-standard-amend-required-fair)) |
 | **Significant accounting policies** | Valuation, income recognition |
 | **Related party transactions** | Advisory fees, affiliate deals |
 | **Portfolio concentrations** | Industry, geographic |
@@ -533,7 +544,9 @@ Registered funds file periodic reports with SEC including:
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2019-06** | Disclosure Framework | Private fund disclosure changes |
+| **ASU 2026-03** (September 2026) | Contractual sale restrictions (ASC 820/946) | Investment companies must **reflect** a contractual sale restriction in the fair value of an equity security and disclose the discount. Public and private funds alike: fiscal years beginning after December 15, 2027. Early adoption permitted. ([summary](https://www.forvismazars.us/forsights/2026/11/asu-2026-03-guidance-on-contractual-sale-restrictions)) |
+| **ASU 2022-03** | Contractual sale restrictions | The restriction is **not** considered in fair value. Still applies to investment companies until they adopt ASU 2026-03. Effective for fiscal years beginning after December 15, 2023 (public business entities) or December 15, 2024 (all others) |
+| **ASU 2018-13** | Fair Value Disclosure Framework | Reduced Level 3 disclosures for nonpublic entities |
 | **ASU 2017-08** | Premium Amortization | Callable debt securities |
 | **ASU 2013-08** | Investment Company Definition | Scope clarification |
 
@@ -550,15 +563,17 @@ Registered funds file periodic reports with SEC including:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 946](https://asc.fasb.org/)
-- [SEC Investment Company Act of 1940](https://www.sec.gov/)
-- [SEC Investment Company Rules](https://www.sec.gov/)
-- [AICPA Audit and Accounting Guide—Investment Companies](https://www.aicpa.org/)
+- [SEC](https://www.sec.gov/) — search for: Investment Company Act of 1940
+- [SEC](https://www.sec.gov/) — search for: Investment Company Rules
+- [AICPA](https://www.aicpa.org/) — search for: Audit and Accounting Guide—Investment Companies
 - [ICI Mutual Fund Fact Book](https://www.ici.org/)
-- [KPMG: Investment Company Guide](https://frv.kpmg.us/)
-- [PwC: Investment Company Guide](https://viewpoint.pwc.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Investment Company Guide
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Investment Company Guide
 - [Deloitte: Investment Management Industry Updates](https://www.deloitte.com/)
-- [EY: Investment Fund Developments](https://www.ey.com/)
+- [EY](https://www.ey.com/) — search for: Investment Fund Developments
 
 ---
 

@@ -6,7 +6,7 @@
 
 ASC 705 provides guidance on accounting for costs of sales and services, including the classification and presentation of costs directly attributable to revenue-generating activities. This topic addresses when and how entities should recognize costs as cost of goods sold or cost of services.
 
-> **Core Principle:** Costs of sales and services should be recognized in the same period as the related revenue, ensuring proper matching of expenses with the revenues they help generate.
+> **Core Principle (paraphrased):** Costs of sales and services should be recognized in the same period as the related revenue, ensuring proper matching of expenses with the revenues they help generate.
 
 ---
 
@@ -22,7 +22,7 @@ ASC 705 provides guidance on accounting for costs of sales and services, includi
 - Selling, general, and administrative expenses
 - Research and development costs (ASC 730)
 - Inventory measurement (ASC 330)
-- Long-term contract costs (ASC 606)
+- Contract costs (ASC 340-40) and loss provisions on construction-type contracts (ASC 605-35)
 
 ---
 
@@ -82,8 +82,9 @@ Operating Income                    $150,000
 
 When a customer receives consideration from a vendor, it should generally be treated as a **reduction of the cost of goods purchased** unless:
 
-1. It's payment for distinct goods or services, OR
-2. An identifiable benefit can be measured at fair value
+1. It's payment for a distinct good or service the customer transfers to the vendor (up to fair value; any excess still reduces cost), OR
+2. It reimburses specific, incremental, identifiable costs of selling the vendor's products, OR
+3. It is consideration for a sales incentive the manufacturer offers to end consumers, if the criteria in ASC 705-20-25 are met
 
 ### Types of Vendor Consideration
 
@@ -91,7 +92,7 @@ When a customer receives consideration from a vendor, it should generally be tre
 |------|-----------|
 | **Volume rebates** | Reduce cost of inventory/COGS |
 | **Slotting fees** | Generally reduce cost of inventory |
-| **Cooperative advertising** | Reduce cost unless identifiable benefit |
+| **Cooperative advertising** | Reduce cost, unless it reimburses specific, incremental, identifiable advertising costs (then reduce that expense) |
 | **Promotional allowances** | Reduce cost of goods purchased |
 | **Cash discounts** | Reduce cost of inventory |
 
@@ -199,9 +200,9 @@ Entities have a policy choice for shipping and handling costs:
 | Cost Type | Treatment |
 |-----------|-----------|
 | **Normal spoilage** | Include in cost of inventory/COGS |
-| **Abnormal spoilage** | Expense as incurred (not in COGS) |
+| **Abnormal spoilage** | Charge to the current period; never carry in inventory (often still presented within cost of sales) |
 | **Idle facility costs** | Expense as incurred |
-| **Excess capacity costs** | May be excluded from inventory |
+| **Unallocated overhead from abnormally low production** | Must be expensed, not added to inventory (ASC 330-10-30-7) |
 
 ### Journal Entry—Abnormal Spoilage
 
@@ -220,7 +221,6 @@ Dr. Loss on Abnormal Spoilage            $25,000
 
 When acquiring multiple items in a single transaction:
 - Allocate purchase price based on relative fair values
-- Or use residual method if one item's FV is known
 
 ### Example
 
@@ -230,9 +230,9 @@ When acquiring multiple items in a single transaction:
 
 | Item | FV | Allocation | Allocated Cost |
 |------|-----|------------|----------------|
-| Equipment A | $70,000 | 63.6% | $63,600 |
-| Equipment B | $30,000 | 27.3% | $27,300 |
-| Supplies | $10,000 | 9.1% | $9,100 |
+| Equipment A | $70,000 | 63.6% | $63,636 |
+| Equipment B | $30,000 | 27.3% | $27,273 |
+| Supplies | $10,000 | 9.1% | $9,091 |
 | **Total** | **$110,000** | **100%** | **$100,000** |
 
 ---
@@ -305,9 +305,11 @@ When acquiring multiple items in a single transaction:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 705](https://asc.fasb.org/)
-- [AICPA Cost of Sales Guidance](https://www.aicpa.org/)
-- [SEC Staff Views on Cost Classification](https://www.sec.gov/)
+- [AICPA](https://www.aicpa.org/) — search for: Cost of Sales Guidance
+- [SEC](https://www.sec.gov/) — search for: Staff Views on Cost Classification
 
 ---
 

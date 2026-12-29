@@ -6,8 +6,8 @@
 
 ASC 320 provides guidance on accounting for investments in debt securities. Debt securities must be classified into one of three categories based on management's intent and ability, with each category having different measurement and income recognition requirements.
 
-**Core Principle:**
-> "Investments in debt securities shall be classified as held-to-maturity, trading, or available-for-sale, and measured accordingly."
+**Core Principle (paraphrased):**
+> Investments in debt securities shall be classified as held-to-maturity, trading, or available-for-sale, and measured accordingly.
 
 ---
 
@@ -186,6 +186,8 @@ ASC 326 (CECL) applies to AFS debt securities with modifications for the credit 
 
 **When FV < Amortized Cost:**
 
+**First, check intent:** If the entity intends to sell the security, or will more likely than not be required to sell it before recovery, write amortized cost down to fair value through earnings. No allowance is used, and the write-down is not reversed. If neither applies, continue.
+
 **Step 1:** Determine if any decline is due to credit loss
 
 **Step 2:** If credit loss exists:
@@ -257,7 +259,7 @@ The $5,000 in AOCI is amortized as yield adjustment over remaining life.
 ### Example 1: HTM Bond Investment
 
 **Facts:**
-- Purchase $100,000 face value bond for $95,000
+- Purchase $100,000 face value bond for $95,788 (annual interest, priced to yield 6%)
 - Stated rate: 5%
 - Effective rate: 6%
 - Term: 5 years
@@ -265,24 +267,24 @@ The $5,000 in AOCI is amortized as yield adjustment over remaining life.
 
 **Initial Entry:**
 ```
-Dr. Investment in HTM Securities    $95,000
-    Cr. Cash                                $95,000
+Dr. Investment in HTM Securities    $95,788
+    Cr. Cash                                $95,788
 ```
 
 **Year 1 Interest:**
 ```
-Interest income: $95,000 × 6% = $5,700
+Interest income: $95,788 × 6% = $5,747
 Cash received: $100,000 × 5% = $5,000
-Discount amortization: $700
+Discount amortization: $747
 
 Dr. Cash                            $5,000
-Dr. Investment in HTM Securities      $700
-    Cr. Interest Income                     $5,700
+Dr. Investment in HTM Securities      $747
+    Cr. Interest Income                     $5,747
 ```
 
 **Year-End:**
 - No adjustment to fair value (HTM carried at amortized cost)
-- Carrying amount: $95,700
+- Carrying amount: $96,535, before any allowance for credit losses (ASC 326)
 
 ---
 
@@ -291,7 +293,7 @@ Dr. Investment in HTM Securities      $700
 **Facts:**
 - Purchase $50,000 bond at par (fair value)
 - Year-end fair value: $48,000
-- Decline is temporary (no credit loss)
+- No credit loss, and no intent or requirement to sell before recovery
 
 **Initial Entry:**
 ```
@@ -356,12 +358,7 @@ Dr. Realized Loss (Income)           $3,000
     Cr. OCI—Reclassification                $3,000
 ```
 
-Or combined:
-```
-Dr. Cash                            $37,000
-Dr. AOCI—Reclassification           $3,000
-    Cr. Investment in AFS Securities        $40,000
-```
+The security was already marked down to $37,000, so the sale moves the $3,000 loss from AOCI to income. Total comprehensive income does not change on the sale date.
 
 ---
 
@@ -440,10 +437,10 @@ Present by contractual maturity:
 
 ### Practical Expedients
 
-Private companies may:
-- Use simplified impairment model in some cases
-- Have smaller portfolios requiring less complexity
-- Apply same standards but with cost-benefit considerations
+There is no private company alternative for ASC 320 or for impairment of debt securities. Private companies:
+- Apply the same classification, measurement, and ASC 326 credit loss guidance
+- Often have smaller portfolios requiring less complexity
+- Cannot use the ASU 2025-05 expedient here (it covers only current receivables and contract assets from ASC 606 revenue)
 
 ### Common Issues
 
@@ -455,11 +452,13 @@ Private companies may:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 320](https://asc.fasb.org/)
-- [KPMG: Handbook—Debt and Equity Securities](https://frv.kpmg.us/)
-- [PwC: Financial Instruments Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Accounting for Debt Securities](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Debt Securities](https://www.ey.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Debt and Equity Securities
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Instruments
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Debt Securities
+- [EY](https://www.ey.com/) — search for: Debt Securities
 
 ---
 

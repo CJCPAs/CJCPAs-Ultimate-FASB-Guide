@@ -6,8 +6,8 @@
 
 ASC 310 provides guidance on the accounting for receivables, including trade receivables, loans, and notes receivable. This topic addresses initial recognition, subsequent measurement, impairment (in conjunction with ASC 326), and derecognition of receivables. For most entities, receivables represent a significant asset requiring careful attention to collectibility and valuation.
 
-**Core Principle:**
-> "Receivables should be recognized at their net realizable value—the amount expected to be collected—with appropriate allowances for credit losses and other adjustments."
+**Core Principle (paraphrased):**
+> Receivables should be presented at the net amount expected to be collected, after an allowance for credit losses measured under ASC 326.
 
 ---
 
@@ -19,14 +19,13 @@ ASC 310 provides guidance on the accounting for receivables, including trade rec
 - Loans receivable
 - Financing receivables
 - Factored receivables (from transferor's perspective)
-- Contract assets (receivable aspects)
 
 ### Does NOT Apply To:
 - Debt securities (ASC 320)
 - Derivatives (ASC 815)
 - Lease receivables (lessor—ASC 842)
 - Equity securities (ASC 321)
-- Contract assets—revenue recognition aspects (ASC 606)
+- Contract assets (presented under ASC 606; credit losses measured under ASC 326)
 
 ---
 
@@ -38,7 +37,7 @@ ASC 310 provides guidance on the accounting for receivables, including trade rec
 | **Trade Receivable** | Amounts due from customers for goods/services sold in ordinary course of business |
 | **Financing Receivable** | Contractual right to receive money, either on demand or fixed/determinable dates |
 | **Loan** | Extension of money from a lender to a borrower, with repayment obligation |
-| **Troubled Debt Restructuring (TDR)** | Creditor grants concession to debtor experiencing financial difficulty (eliminated for ASC 326 adopters) |
+| **Troubled Debt Restructuring (TDR)** | Creditor grants concession to debtor experiencing financial difficulty (eliminated for **creditors** by ASU 2022-02; still applies to debtors under ASC 470-60) |
 | **Nonaccrual Status** | Loans for which recognition of interest income has been suspended |
 
 ---
@@ -70,17 +69,18 @@ Dr. Notes Receivable                 $50,000
     Cr. Cash                                     $50,000
 ```
 
-**Below-Market Rate Loan:**
+**Below-Market Rate Loan (present value $45,000):**
 ```
 Dr. Notes Receivable                 $50,000
-Dr. Discount on Note Receivable       $5,000
+Dr. Compensation Expense (or other element)  $5,000
     Cr. Cash                                     $50,000
-    Cr. Unearned Interest Revenue                 $5,000
+    Cr. Discount on Note Receivable               $5,000
 ```
+The debit depends on why the below-market rate was given: compensation (employee), dividend or distribution (owner), or a right received (supplier or customer).
 
 ### Loans Receivable
 
-**Initial Measurement:** At fair value, which generally equals:
+**Initial Measurement (loans held for investment):** Generally the net amount invested:
 - Cash disbursed PLUS
 - Direct loan origination costs LESS
 - Loan origination fees
@@ -90,6 +90,7 @@ Dr. Loans Receivable                 $100,000
 Dr. Deferred Loan Costs                $2,000
     Cr. Cash                                    $100,000
     Cr. Deferred Loan Fees                        $2,000
+(Loan funded at $100,000; $2,000 fee collected and $2,000 direct cost paid)
 ```
 
 ---
@@ -137,8 +138,10 @@ Dr. Deferred Loan Fees               $200
 ### ASC 326—Current Expected Credit Loss (CECL)
 
 **Effective Dates:**
-- SEC filers: Already effective
+- SEC filers other than smaller reporting companies: Fiscal years beginning after December 15, 2019
 - All other entities: Fiscal years beginning after December 15, 2022
+
+**New relief:** [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf), effective for annual periods beginning after December 15, 2025, offers an expedient for current trade receivables and current contract assets. See [ASC 326](asc-326-credit-losses.md#asu-2025-05-relief-for-current-receivables-and-contract-assets).
 
 ### CECL Model Overview
 
@@ -229,16 +232,17 @@ Interest Income = Carrying Amount × Effective Interest Rate
 
 **Example:**
 - Note face value: $100,000
-- Discount: $5,000
-- Effective rate: 6%
+- Stated rate: 4%, paid annually
+- Effective (market) rate: 6%
 - Term: 3 years
+- Present value at 6%: $94,654; discount: $5,346
 
 **Year 1 Entry:**
 ```
 Dr. Cash                              $4,000
-Dr. Discount on Note Receivable       $1,700
-    Cr. Interest Income                         $5,700
-($95,000 × 6% = $5,700)
+Dr. Discount on Note Receivable       $1,679
+    Cr. Interest Income                         $5,679
+($94,654 × 6% = $5,679)
 ```
 
 ### Imputed Interest (ASC 835-30)
@@ -258,7 +262,9 @@ Dr. Discount on Note Receivable       $1,700
 
 ## Loan Impairment (Pre-CECL Entities)
 
-### Incurred Loss Model (if CECL not yet adopted)
+**Historical only.** Every entity is now required to have adopted CECL (ASC 326). Do not apply this model to current financial statements.
+
+### Incurred Loss Model (superseded)
 
 **Recognition:** When probable that creditor won't collect all amounts due
 
@@ -278,7 +284,7 @@ Dr. Bad Debt Expense/Provision        $10,000
 
 ## Troubled Debt Restructuring (Historical—Pre-ASU 2022-02)
 
-**Note:** For entities that have adopted ASU 2022-02, TDR guidance is eliminated. Below is historical reference.
+**Note:** ASU 2022-02 eliminated TDR accounting for **creditors** (lenders). **Borrowers** still apply the TDR guidance in ASC 470-60 (see [ASC 470](../400-liabilities/asc-470-debt.md)). The table shows the former creditor model for reference.
 
 ### Types of Modifications
 
@@ -286,7 +292,7 @@ Dr. Bad Debt Expense/Provision        $10,000
 |------|---------------------|
 | **Transfer of assets** | Record at fair value; recognize gain/loss |
 | **Equity interest** | Record at fair value of equity |
-| **Modification of terms** | Compare cash flows; possible gain |
+| **Modification of terms** | Measure impairment using cash flows discounted at the original effective rate; no gain for the creditor |
 
 ---
 
@@ -333,10 +339,12 @@ When retaining servicing after sale:
 
 ### Assignment
 
-| Type | Control | Balance Sheet Treatment |
+| Type | What It Means | Balance Sheet Treatment |
 |------|---------|------------------------|
-| **Notification basis** | High transferor control | Keep on balance sheet |
-| **Non-notification** | Moderate control | Analyze for sale criteria |
+| **Notification basis** | Customers are told to pay the assignee | Apply the ASC 860 sale criteria |
+| **Non-notification** | Customers keep paying the company | Apply the ASC 860 sale criteria |
+
+Notification does not decide the accounting. If any sale criterion fails, keep the receivables on the balance sheet and record a secured borrowing.
 
 ---
 
@@ -421,11 +429,10 @@ Dr. Loss on Sale of Receivables        $20,000
 - Terms modified: Rate reduced from 6% to 4%, term extended 2 years
 
 **Under ASU 2022-02 (TDR eliminated):**
-- Evaluate whether modification is new loan or continuation
-- Generally, account as continuation with prospective yield adjustment
+- Evaluate whether the modification is a new loan or a continuation (ASC 310-20-35-9 through 35-11). It is a new loan only if the new terms are at least as favorable to the lender as terms for comparable customers **and** the change is more than minor
 - No special TDR accounting
 
-**Analysis:** If substantially similar to original loan terms, continue accounting with new effective rate.
+**Analysis:** A rate cut given because the borrower is struggling is usually below market for that borrower, so this is normally a continuation: carry the loan forward, compute a new effective rate prospectively, and keep measuring expected credit losses. The lender must also disclose modifications made to borrowers in financial difficulty.
 
 ---
 
@@ -435,7 +442,7 @@ Dr. Loss on Sale of Receivables        $20,000
 
 | Area | Private Company Alternative |
 |------|---------------------------|
-| **CECL timing** | Delayed effective date (now effective) |
+| **CECL on current receivables** | ASU 2025-05: assume conditions do not change (all entities), and consider cash collected after year-end (entities other than public business entities) |
 | **Fair value option** | Generally not elected |
 | **Complexity** | Simpler estimation methods acceptable |
 
@@ -467,7 +474,7 @@ Dr. Loss on Sale of Receivables        $20,000
 |------|---------------------|
 | **Allowance rollforward** | Beginning, provisions, write-offs, recoveries, ending |
 | **Credit quality** | By risk characteristic |
-| **Vintage disclosure** | For public entities |
+| **Vintage disclosure** | For public business entities |
 | **Methodology** | How expected losses estimated |
 | **Significant assumptions** | Forecasts used |
 
@@ -515,9 +522,10 @@ Disclose:
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2022-02** | TDR and Vintage | Eliminated TDR, added vintage disclosures |
-| **ASU 2022-03** | FV Option Equity | Not for receivables, but related |
-| **ASU 2020-04** | Reference Rate Reform | LIBOR transition for loans |
+| **ASU 2025-08** | Purchased Loans | Gross-up method extended to purchased seasoned loans; annual periods beginning after 12/15/2026, all entities |
+| **[ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf)** | Credit Losses on Current Receivables and Contract Assets | Optional simplification; annual periods beginning after 12/15/2025, all entities |
+| **[ASU 2022-02](https://storage.fasb.org/ASU%202022-02.pdf)** | TDR and Vintage | Eliminated TDR accounting for creditors, added modification disclosures; gross write-offs by vintage for public business entities |
+| **ASU 2020-04** | Reference Rate Reform | LIBOR transition relief; **expired December 31, 2024** (ASU 2022-06) |
 | **ASU 2019-11** | CECL Amendments | Clarifications to ASC 326 |
 | **ASU 2016-13** | CECL | Fundamental change to impairment model |
 
@@ -525,15 +533,17 @@ Disclose:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 310](https://asc.fasb.org/)
 - [FASB ASC 326 (Credit Losses)](https://asc.fasb.org/)
 - [FASB ASC 860 (Transfers and Servicing)](https://asc.fasb.org/)
-- [SEC Staff Bulletin on CECL](https://www.sec.gov/)
-- [AICPA Credit Losses Toolkit](https://www.aicpa.org/)
-- [KPMG: Handbook—Credit Impairment](https://frv.kpmg.us/)
-- [PwC: Loans and Investments Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to CECL](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Credit Losses](https://www.ey.com/)
+- [SEC](https://www.sec.gov/) — search for: Credit losses (SAB 119)
+- [AICPA](https://www.aicpa.org/) — search for: Credit losses
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Credit Impairment
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Loans and Investments
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: CECL
+- [EY](https://www.ey.com/) — search for: Credit Losses
 
 ---
 

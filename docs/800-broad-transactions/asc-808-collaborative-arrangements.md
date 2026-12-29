@@ -6,7 +6,7 @@
 
 ASC 808 provides guidance on accounting for collaborative arrangements—contractual arrangements where two or more parties actively participate in a joint operating activity and share significant risks and rewards. Unlike joint ventures, collaborative arrangements do not involve creating a separate entity.
 
-> **Core Principle:** Participants in collaborative arrangements should present the results of activities based on the nature of the arrangement and each participant's direct involvement, applying other applicable GAAP as appropriate.
+> **Core Principle (paraphrased):** Participants in collaborative arrangements should present the results of activities based on the nature of the arrangement and each participant's direct involvement, applying other applicable GAAP as appropriate.
 
 ---
 
@@ -126,20 +126,22 @@ Determine appropriate presentation based on:
 - Costs shared 60/40 (A/B)
 - Profits shared 60/40 upon commercialization
 
-**A's Accounting for $10M in Joint R&D Costs:**
+**A's Accounting for $10M in Joint R&D Costs (A incurs $8M; B incurs $2M):**
 
-A's share (60%): $6,000,000
+A records the costs it incurs:
 ```
-Dr. R&D Expense                          $6,000,000
-    Cr. Cash                                    $6,000,000
+Dr. R&D Expense                          $8,000,000
+    Cr. Cash                                    $8,000,000
 ```
 
-Cost reimbursement from B for A's services ($2M):
+A's 60% share is $6,000,000, so B reimburses A $2,000,000:
 ```
 Dr. Cash                                 $2,000,000
     Cr. R&D Expense (reduction)                 $2,000,000
 ```
-*Or present as other income if policy election*
+A's net R&D expense is $6,000,000, its 60% share. B records its own $2,000,000 plus the $2,000,000 payment, for its 40% share of $4,000,000.
+
+*Presentation of reimbursements follows a consistently applied, disclosed policy.*
 
 ### Example 2: Technology Co-Development
 
@@ -149,7 +151,7 @@ Dr. Cash                                 $2,000,000
 - Manufacturer provides production capability
 - Revenue sharing: 70/30
 
-**Accounting for $5M Shared Development Costs:**
+**Accounting for $5M Shared Development Costs (assuming costs are also shared 70/30):**
 
 Tech Company's share: $3,500,000
 ```
@@ -196,7 +198,7 @@ Dr. Cash                                 $5,000,000
 
 ### Payor Accounting
 
-**$5M milestone payment made:**
+**$5M milestone payment made:** (expense payments for R&D without alternative future use, which generally covers payments before regulatory approval; payments due on or after approval are generally capitalized as an intangible asset and amortized)
 ```
 Dr. R&D Expense (or intangible)          $5,000,000
     Cr. Cash                                    $5,000,000
@@ -262,8 +264,8 @@ Settlement with partner: adjust to reach 50/50
 ### Determining Customer Status
 
 A collaborative partner is a customer if:
-- Entity provides distinct goods/services
-- Partner obtains control of those goods/services
+- The entity promises a good or service that is **distinct** (the unit of account), and
+- The partner has contracted to obtain that good or service as an output of the entity's ordinary activities, in exchange for consideration
 
 ### Unit of Account
 
@@ -326,18 +328,19 @@ When partner is NOT a customer and no other GAAP applies:
 
 | Update | Description |
 |--------|-------------|
-| ASU 2018-18 | Clarified when partner is customer |
+| ASU 2018-18 | Clarified when partner is customer. Effective for fiscal years beginning after 12/15/2019 (PBEs) and 12/15/2020 (all others) |
 | ASU 2014-09 | Revenue standard affecting customer portions |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 808](https://asc.fasb.org/)
-- [AICPA Life Sciences Practice Aid](https://www.aicpa.org/)
-- [KPMG: Handbook—Revenue Recognition](https://frv.kpmg.us/)
-- [PwC: Life Sciences Accounting Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Collaborative Arrangements](https://www.iasplus.com/en-us)
+- [AICPA](https://www.aicpa.org/) — search for: Life Sciences Practice Aid
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Revenue Recognition
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Life Sciences Accounting Guide
 
 ---
 

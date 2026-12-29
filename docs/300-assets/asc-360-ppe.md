@@ -6,8 +6,8 @@
 
 ASC 360 provides guidance on the accounting for property, plant, and equipment (PP&E), including initial recognition, depreciation, impairment testing, and disposal. The standard also covers assets held for sale and discontinued operations.
 
-**Core Principle:**
-> "Long-lived assets should be depreciated over their useful lives and tested for impairment when events or circumstances indicate the carrying amount may not be recoverable."
+**Core Principle (paraphrased):**
+> Long-lived assets should be depreciated over their useful lives and tested for impairment when events or circumstances indicate the carrying amount may not be recoverable.
 
 ---
 
@@ -21,13 +21,14 @@ ASC 360 provides guidance on the accounting for property, plant, and equipment (
 - Leasehold improvements
 - Construction in progress
 - Assets held for sale
+- **Impairment only:** right-of-use assets (ASC 842) and finite-lived intangibles (ASC 350) held and used
 
 ### Does NOT Apply To:
 - Goodwill (ASC 350)
-- Intangible assets (ASC 350)
+- Indefinite-lived intangible assets (ASC 350)
 - Financial instruments
 - Deferred tax assets (ASC 740)
-- Right-of-use assets (ASC 842)
+- Recognition, measurement, and amortization of right-of-use assets (ASC 842). Lessees still test ROU assets for impairment under ASC 360.
 
 ---
 
@@ -137,7 +138,7 @@ Record at present value of future payments (or cash price equivalent).
 
 ### Component Depreciation
 
-**When Required:** When component has different useful life or depreciation method from overall asset.
+**U.S. GAAP:** Permitted, not required. It is common when a component has a different useful life from the overall asset. (IFRS, by contrast, requires it for significant components.)
 
 **Example:**
 - Building: 40 years
@@ -242,7 +243,7 @@ Dr. Impairment Loss                $XXX
 
 ### Impairment Reversal
 
-**U.S. GAAP:** Prohibited. Once impaired, cannot be restored.
+**U.S. GAAP:** Prohibited for assets held and used. Once impaired, the reduced carrying amount is the new cost basis. (Assets held for sale follow a different rule, below.)
 
 ---
 
@@ -342,7 +343,7 @@ AND represents a strategic shift with major effect on operations and financial r
 - Disposal of major geographic area
 - Disposal of major line of business
 - Disposal of major equity method investment
-- Disposal of subsidiary
+- Disposal of a subsidiary, if it represents a strategic shift with a major effect (not every subsidiary does)
 
 ### Presentation
 
@@ -500,7 +501,7 @@ No special private company exceptions for PP&E impairment.
 
 For smaller private companies:
 - Focus on significant assets
-- Use practical expedients for estimating fair value
+- Scale the effort to materiality, but note there is no private company fair value expedient for PP&E impairment
 - Consider materiality in grouping decisions
 
 ---
@@ -566,11 +567,13 @@ For smaller private companies:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 360](https://asc.fasb.org/)
-- [KPMG: Handbook—Long-Lived Assets](https://frv.kpmg.us/)
-- [PwC: Property, Plant, Equipment and Other Assets Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Impairment of Long-Lived Assets](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Long-Lived Assets](https://www.ey.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Long-Lived Assets
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Property, Plant, Equipment and Other Assets Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Impairment of Long-Lived Assets
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments—Long-Lived Assets
 
 ---
 

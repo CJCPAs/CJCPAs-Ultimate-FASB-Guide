@@ -51,19 +51,21 @@ Employers recognize:
 
 **Advertising Costs:**
 - Generally expense as incurred or when advertising first occurs
-- Exception: Direct-response advertising may be capitalized if criteria met
+- Direct-response advertising follows the same rule. The former capitalization exception (ASC 340-20) was superseded by ASU 2014-09
 
 **Start-Up Costs:**
 - Expense as incurred (no capitalization)
 - Includes pre-opening costs, organization costs
 
-**Internal-Use Software (ASC 350-40):**
+**Internal-Use Software (ASC 350-40), until ASU 2025-06 is adopted:**
 
 | Phase | Treatment |
 |-------|-----------|
 | Preliminary project stage | Expense |
 | Application development stage | Capitalize |
 | Post-implementation stage | Expense |
+
+[ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf) removes these stages for annual periods beginning after 12/15/2027 (all entities; early adoption permitted). See [ASC 350](../300-assets/asc-350-intangibles-goodwill.md).
 
 ---
 
@@ -134,24 +136,35 @@ Deferred Tax = Temporary Difference × Tax Rate
 
 ---
 
-## Recent Updates (2024-2025)
+## Recent Updates
 
-| ASU | Topic | Effective Date | Summary |
-|-----|-------|----------------|---------|
-| ASU 2023-09 | Income Tax Disclosures | Dec 2025 (public), Dec 2026 (private) | Enhanced rate reconciliation and cash taxes paid |
-| ASU 2019-12 | Income Taxes Simplification | 2021 | Simplifies accounting for income taxes |
-| ASU 2018-02 | Reclassification of Tax Effects | 2019 | Stranded tax effects from TCJA |
+All ASUs since 2022 are in the [ASU Effective Date Tracker](../asu-effective-dates.md).
+
+FYBA = fiscal years beginning after. PBE = public business entity.
+
+| ASU | Topic | PBEs | All others | Summary |
+|-----|-------|------|------------|---------|
+| [ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf) | Internal-Use Software (350-40) | FYBA 12/15/2027 | Same | Removes project stages; capitalize once funding is committed and completion is probable |
+| ASU 2024-03, as amended by [ASU 2025-01](https://storage.fasb.org/ASU%202025-01.pdf) | Disaggregation of Income Statement Expenses (220-40) | Annual FYBA 12/15/2026; interim periods within FYBA 12/15/2027 | **Not applicable** | Footnote breakdown of expense captions |
+| [ASU 2023-09](https://storage.fasb.org/ASU%202023-09.pdf) | Income Tax Disclosures | FYBA 12/15/2024 | FYBA 12/15/2025 | Rate reconciliation detail and income taxes paid |
+| ASU 2019-12 | Income Taxes Simplification | FYBA 12/15/2020 | FYBA 12/15/2021 | Simplifies accounting for income taxes |
+| ASU 2018-02 | Reclassification of Tax Effects | FYBA 12/15/2018 | Same | Stranded tax effects from TCJA |
 
 ### ASU 2023-09: Income Tax Disclosures
 
 **Key Requirements:**
-1. **Rate Reconciliation** — Disaggregate into categories with specific thresholds
-2. **Taxes Paid** — Disclose by jurisdiction (federal, state, foreign) when > 5% of total
-3. **Pretax Income** — Disaggregate domestic vs. foreign
+
+| Requirement | PBEs | All other entities |
+|-------------|------|--------------------|
+| **Rate reconciliation** | Tabular, in dollars and percentages, with specified categories and further detail for items at or above 5% of pretax income times the statutory rate | **No table required.** Qualitative disclosure of the categories and jurisdictions that cause significant differences between the statutory and effective rates |
+| **Income taxes paid, net of refunds** | Federal, state, and foreign, plus individual jurisdictions at or above 5% of total taxes paid | Same |
+| **Pretax income and tax expense** | Pretax income split domestic and foreign; tax expense split federal, state, and foreign | Same |
 
 **Effective Dates:**
-- Public: December 2025
-- Private: December 2026
+- PBEs: annual periods beginning after December 15, 2024 (2025 calendar years)
+- All other entities: annual periods beginning after December 15, 2025 (2026 calendar years)
+
+Sources: [Cherry Bekaert on private businesses](https://www.cbh.com/insights/articles/fasbs-new-income-tax-disclosures-for-private-businesses/), [Grant Thornton](https://www.grantthornton.com/insights/articles/audit/2024/snapshot/february/fasb-improves-income-tax-disclosures)
 
 ---
 
@@ -174,12 +187,12 @@ Dr. Deferred Tax Asset           $21,000
 
 ### Valuation Allowance
 
-**Scenario:** Company has $500,000 DTA but only $200,000 of projected taxable income.
+**Scenario:** Company has $500,000 of deductible temporary differences but only $200,000 of projected taxable income to absorb them. No carryback is available. Tax rate: 21%.
 
 **Analysis:** Only $200,000 of temporary differences will reverse within the foreseeable period with available income.
 
 **Realizable DTA:** $200,000 × 21% = $42,000
-**Total DTA:** $500,000 × 21% = $105,000
+**Total (gross) DTA:** $500,000 × 21% = $105,000
 **Valuation Allowance:** $105,000 - $42,000 = $63,000
 
 **Journal Entry:**
@@ -206,12 +219,12 @@ Dr. R&D Expense                  $50,000
 
 | Topic | Relief Available |
 |-------|-----------------|
-| **Pension plans** | May use measurement date up to 3 months prior to year-end |
-| **Income taxes** | Same standards apply; complexity similar |
+| **Pension plans** | Measure at fiscal year-end. If year-end is not a month-end, may elect the closest month-end (ASU 2015-04, all entities) |
+| **Income taxes** | Same recognition and measurement; fewer disclosures (no tabular rate reconciliation or unrecognized tax benefit rollforward) |
 
 ### Common Private Company Issues
 
-1. **Pass-through entities** — No deferred taxes at entity level
+1. **Pass-through entities** — Generally no federal deferred taxes at entity level. Check for entity-level state taxes and S corporation built-in gains tax, which can require them
 2. **S corps/partnerships** — Owner-level tax considerations
 3. **State taxes** — Multiple jurisdictions add complexity
 
@@ -263,27 +276,29 @@ ETR = Total Income Tax Expense / Pretax Book Income
 ### Current Requirements (ASC 740)
 
 1. Components of tax expense (current vs. deferred)
-2. Rate reconciliation (tabular format)
+2. Rate reconciliation (tabular for public business entities; others describe the nature of significant reconciling items)
 3. Significant deferred tax assets/liabilities
 4. Valuation allowance changes
-5. Uncertain tax positions roll-forward
+5. Uncertain tax positions roll-forward (public entities only)
 
 ### Enhanced Requirements (ASU 2023-09)
 
-1. Disaggregated rate reconciliation categories
-2. Cash taxes paid by jurisdiction
-3. Pretax income split (domestic/foreign)
+1. Disaggregated rate reconciliation categories (PBEs); qualitative explanation (all others)
+2. Income taxes paid, net of refunds, by jurisdiction (all entities)
+3. Pretax income split, domestic/foreign (all entities)
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 700 Topics](https://asc.fasb.org/)
-- [AICPA Income Tax Practice Guide](https://www.aicpa.org/)
-- [KPMG: Handbook—Accounting for Income Taxes](https://frv.kpmg.us/)
-- [PwC: Income Taxes Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Accounting for Income Taxes](https://www.iasplus.com/en-us)
-- [EY: Tax Accounting and Provisions Guide](https://www.ey.com/)
+- [AICPA](https://www.aicpa.org/) — search for: Income Tax Practice Guide
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Accounting for Income Taxes
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Income Taxes Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Accounting for Income Taxes
+- [EY](https://www.ey.com/) — search for: Tax Accounting and Provisions Guide
 
 ---
 

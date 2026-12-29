@@ -6,7 +6,7 @@
 
 ASC 845 provides guidance on accounting for nonmonetary transactions—exchanges of goods, services, or other nonfinancial assets without significant monetary consideration. The key issue is determining whether to recognize gain or loss based on fair value or carry over the book value.
 
-> **Core Principle:** Nonmonetary exchanges should be measured at fair value unless the exchange lacks commercial substance, fair value is not determinable, or a specific scope exception applies.
+> **Core Principle (paraphrased):** Nonmonetary exchanges should be measured at fair value unless the exchange lacks commercial substance, fair value is not determinable, or a specific scope exception applies.
 
 ---
 
@@ -18,15 +18,19 @@ ASC 845 provides guidance on accounting for nonmonetary transactions—exchanges
 - Nonreciprocal transfers (contributions, dividends in kind)
 - Barter transactions
 
+> **Check ASC 606 and ASC 610-20 first.** Since those standards took effect, most exchanges fall outside ASC 845. A transfer to a **customer** for noncash consideration follows ASC 606; a transfer of a nonfinancial asset to a **noncustomer** for noncash consideration generally follows ASC 610-20. ASC 845 mainly remains for exchanges that facilitate sales to other customers, certain inventory purchases and sales with the same counterparty, nonreciprocal transfers, and other exchanges those Topics do not reach. EY notes diversity in practice, so document the scope conclusion. Sources: [PwC, disposals other than by sale](https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/property_plant_equip/property_plant_equip_US/chapter6assetdisposal_US/63disposalsother_US.html); [Deloitte, scope of ASC 610-20](https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-17-sales-nonfinancial-assets-within/17-2-scope-asc-610-20).
+
 ### Exclusions
 
 | Excluded Transaction | Applicable Guidance |
 |---------------------|---------------------|
 | Business combinations | ASC 805 |
+| Transfers to customers for noncash consideration | ASC 606 |
+| Transfers of nonfinancial assets to noncustomers for noncash consideration | ASC 610-20 (generally) |
 | Transfers to owners (spin-offs) | ASC 505-60 |
 | Stock issued for services | ASC 718 |
 | Contributions to/from NFP | ASC 958 |
-| Involuntary conversions | ASC 605-40 |
+| Involuntary conversions | ASC 610-30 (formerly 605-40) |
 
 ---
 
@@ -40,11 +44,11 @@ A nonmonetary exchange has **commercial substance** if the entity's future cash 
 
 | Factor | Commercial Substance |
 |--------|---------------------|
-| Cash flows differ in risk | Yes |
-| Cash flows differ in timing | Yes |
-| Cash flows differ in amount | Yes |
+| Cash flows differ significantly in risk | Yes |
+| Cash flows differ significantly in timing | Yes |
+| Cash flows differ significantly in amount | Yes |
 | Entity-specific value differs from FV | May indicate |
-| Exchange for similar productive assets | Usually no |
+| Exchange for similar productive assets | Often no, but test the cash flows; "similar" alone is not the criterion |
 
 ### Two-Part Test
 
@@ -74,9 +78,10 @@ Dr. Accumulated Depreciation               $40,000
 ### Carrying Amount Measurement (No Commercial Substance)
 
 **When exchange lacks commercial substance:**
-- No gain recognized
+- No gain recognized (except on boot received, below)
+- An indicated loss **is** recognized: if fair value is below book value, write down first
 - New asset = Book value of old asset + boot paid (or − boot received)
-- Exception: If boot received is significant, partial gain recognized
+- Exception: If boot under 25% is received, partial gain recognized
 
 **Journal Entry Example:**
 ```
@@ -98,8 +103,8 @@ Cash or other monetary consideration exchanged as part of a nonmonetary transact
 | Situation | Treatment |
 |-----------|-----------|
 | Boot paid | Add to basis of asset received |
-| Boot received (< 25% of FV) | Recognize proportional gain |
-| Boot received (≥ 25% of FV) | Treat as monetary transaction |
+| Boot received (< 25% of FV), exchange measured at carrying amount | Recognize proportional gain |
+| Boot (≥ 25% of FV) | Treat as monetary transaction by both parties |
 
 ### Boot Threshold: 25% Rule
 
@@ -109,7 +114,7 @@ Boot Percentage = Boot Received ÷ (Boot Received + FV of Nonmonetary Assets Rec
 ```
 
 **If boot percentage:**
-- **< 25%:** Nonmonetary exchange rules apply; partial gain recognized
+- **< 25%:** Nonmonetary exchange rules apply; the receiver recognizes partial gain if the exchange lacks commercial substance (with commercial substance, the full gain is recognized anyway)
 - **≥ 25%:** Fully monetary transaction; recognize full gain
 
 ---
@@ -157,7 +162,7 @@ Dr. Accumulated Depreciation              $30,000
 
 ### Example 3: Exchange with Boot (< 25%)
 
-**Scenario:** Asset exchange plus $10,000 cash received.
+**Scenario:** Asset exchange, **without** commercial substance, plus $10,000 cash received.
 
 | Data | Amount |
 |------|--------|
@@ -174,14 +179,14 @@ Dr. Accumulated Depreciation              $30,000
 
 **Journal Entry:**
 ```
-Dr. New Asset                             $26,000
+Dr. New Asset                             $24,000
 Dr. Cash                                  $10,000
-Dr. Accumulated Depreciation              $XX
-    Cr. Old Asset                               $XX
+    Cr. Old Asset (net of accum. depr.)         $30,000
     Cr. Gain on Exchange                        $4,000
 ```
 
-New asset basis = $30,000 BV − $10,000 boot + $4,000 gain recognized + $XX = $26,000
+New asset basis = $30,000 BV − $10,000 boot + $4,000 gain recognized = $24,000
+(Check: $40,000 FV received − $16,000 deferred gain = $24,000)
 
 ### Example 4: Exchange with Boot (≥ 25%)
 
@@ -219,22 +224,22 @@ If fair value cannot be reasonably determined:
 
 ### Advertising Barter Transactions
 
-**General Rule:** Recognize revenue at fair value only if entity has received cash for similar advertising from unrelated parties.
+**General Rule (ASC 606):** If the counterparty is a customer, measure revenue at the fair value of the advertising or other noncash consideration received. If that cannot be reasonably estimated, use the standalone selling price of the advertising given.
 
-**If no cash history:** Use book value (typically zero for advertising)
+The older rule that required a history of cash sales of similar advertising was superseded by ASC 606. If the exchange has no commercial substance, there is no ASC 606 contract and no revenue.
 
 ### Inventory Exchanges
 
-Exchanges of inventory for similar inventory are **NOT exchanges** under ASC 845—they are purchases and sales:
-- Common in commodities
-- Oil and gas industry swaps
-- Do not apply nonmonetary exchange rules
+Purchases and sales of inventory with the **same counterparty** that are entered into in contemplation of one another are combined and treated as **one nonmonetary exchange**, even if each is invoiced and settled in cash:
+- Common in commodities and oil and gas (buy/sell arrangements)
+- Finished goods given for raw materials or work in process: fair value, if determinable and the exchange has commercial substance
+- All other same-line-of-business inventory exchanges (such as finished goods for finished goods): carrying amount, so no gross-up of revenue
 
 ### Involuntary Conversions
 
 Insurance proceeds received for destroyed assets:
 - Generally results in gain/loss recognition
-- Not subject to ASC 845
+- Not subject to ASC 845; see ASC 610-30 and, for proceeds above the recognized loss, ASC 450-30
 
 ---
 
@@ -296,9 +301,9 @@ Insurance proceeds received for destroyed assets:
 ## Summary Decision Tree
 
 ```
-Is the transaction nonmonetary?
+Is the transaction nonmonetary and outside ASC 606 and ASC 610-20?
 │
-├── No → Apply other GAAP (ASC 606, etc.)
+├── No → Apply other GAAP (ASC 606, ASC 610-20, etc.)
 │
 └── Yes → Does it have commercial substance?
           │
@@ -306,11 +311,11 @@ Is the transaction nonmonetary?
           │         │
           │         ├── Yes → Measure at FV; recognize gain/loss
           │         │
-          │         └── No → Use carrying amount; no gain/loss
+          │         └── No → Use carrying amount; no gain (recognize any indicated loss)
           │
           └── No → Was boot received?
                    │
-                   ├── No → Use carrying amount; no gain/loss
+                   ├── No → Use carrying amount; no gain (recognize any indicated loss)
                    │
                    └── Yes → Is boot ≥ 25%?
                              │
@@ -323,10 +328,10 @@ Is the transaction nonmonetary?
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 845](https://asc.fasb.org/)
-- [AICPA Practice Aid: Nonmonetary Transactions](https://www.aicpa.org/)
-- [KPMG: Handbook—Nonmonetary Transactions](https://frv.kpmg.us/)
-- [PwC: Property, Plant, and Equipment Guide](https://viewpoint.pwc.com/)
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Property, Plant, and Equipment Guide
 
 ---
 

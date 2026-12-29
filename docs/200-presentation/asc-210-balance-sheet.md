@@ -6,8 +6,8 @@
 
 ASC 210 provides guidance on the classification and presentation of items on the balance sheet (statement of financial position). It establishes the framework for distinguishing between current and noncurrent assets and liabilities, and addresses specific presentation matters including offsetting, classification, and valuation allowances.
 
-**Core Principle:**
-> "A classified balance sheet distinguishes between current and noncurrent assets and liabilities, providing useful information about an entity's liquidity and financial flexibility."
+**Core Principle (paraphrased):**
+> A classified balance sheet distinguishes between current and noncurrent assets and liabilities, providing useful information about an entity's liquidity and financial flexibility.
 
 ---
 
@@ -34,7 +34,7 @@ ASC 210 provides guidance on the classification and presentation of items on the
 
 | Type | Examples | Classification Criteria |
 |------|----------|------------------------|
-| **Cash and equivalents** | Bank accounts, money markets, T-bills < 90 days | Unrestricted and available |
+| **Cash and equivalents** | Bank accounts, money markets, T-bills with original maturity of 3 months or less | Unrestricted and available |
 | **Short-term investments** | Trading securities, AFS maturing < 1 year | Intent and ability to liquidate |
 | **Receivables** | Trade A/R, notes receivable | Expected collection within cycle |
 | **Inventory** | Raw materials, WIP, finished goods | Normal operating cycle |
@@ -60,7 +60,7 @@ ASC 210 provides guidance on the classification and presentation of items on the
 | **Accounts payable** | Trade payables | Due within normal terms |
 | **Short-term debt** | Lines of credit, current portion LTD | Due within one year |
 | **Accrued expenses** | Wages, interest, taxes | Incurred but not yet paid |
-| **Deferred revenue** | Customer deposits, prepayments | Expected to be earned within year |
+| **Deferred revenue** | Customer deposits, prepayments | Expected to be earned within one year or the operating cycle |
 | **Current portion of leases** | Finance and operating lease liabilities | Payments due within year |
 
 ### Noncurrent Liabilities
@@ -71,7 +71,7 @@ ASC 210 provides guidance on the classification and presentation of items on the
 |------|----------|-------|
 | **Long-term debt** | Bonds, term loans, mortgages | Excluding current portion |
 | **Lease liabilities** | Finance and operating leases | Excluding current portion |
-| **Deferred tax liabilities** | Temporary differences | Generally noncurrent |
+| **Deferred tax liabilities** | Temporary differences | Always noncurrent in a classified balance sheet (ASU 2015-17) |
 | **Pension obligations** | Defined benefit liability | Net of plan assets |
 | **Other liabilities** | Asset retirement obligations | Long-term obligations |
 
@@ -114,27 +114,30 @@ The **operating cycle** is the average time between:
 
 ### When Offsetting Is Permitted
 
+All of these conditions must be met (ASC 210-20-45-1):
+
 | Condition | Requirement |
 |-----------|-------------|
 | **Right of setoff exists** | Legal right to set off recognized amounts |
 | **Intent to offset** | Intent to settle net or simultaneously |
-| **Same counterparty** | Amounts owed to and from same party |
+| **Same counterparty** | Each of the two parties owes the other determinable amounts |
+| **Enforceable** | The right of setoff is enforceable at law |
 
 ### Master Netting Arrangements (ASC 210-20)
 
-For derivative instruments and repurchase agreements:
-
 | Situation | Presentation |
 |-----------|--------------|
-| Right of setoff + intent to net | May present net |
-| Right of setoff but no intent | Present gross with disclosure |
-| No right of setoff | Must present gross |
+| All four conditions above met | May present net |
+| Derivatives (and related cash collateral) with one counterparty under a master netting arrangement | May elect to present net **even without intent to net settle**, if the other three conditions are met (ASC 815-10-45-5; see [Deloitte](https://dart.deloitte.com/USDART/home/codification/broad-transactions/asc815-10/derivatives-embedded/chapter-7-presentation-disclosures/7-2-balance-sheet)) |
+| Repurchase and reverse repurchase agreements | Separate specific conditions in ASC 210-20-45-11 |
+| Other items with a right of setoff but no intent | Present gross |
+| No enforceable right of setoff | Must present gross |
 
 ### Common Offsetting Scenarios
 
 | Scenario | Permitted? | Rationale |
 |----------|------------|-----------|
-| A/R and A/P with same customer | Only if right of setoff exists | Separate legal claims |
+| A/R and A/P with same customer | Only if all four conditions are met | Separate legal claims |
 | Cash in bank vs. overdraft (same bank) | Yes, if same account | Legal right exists |
 | Cash vs. overdraft (different banks) | No | No right of setoff |
 | Deferred tax assets/liabilities | Yes, same jurisdiction | ASC 740 permits |
@@ -153,25 +156,28 @@ Short-term obligations may be classified as noncurrent if:
 
 | Method | Requirements |
 |--------|--------------|
-| **Actual refinancing** | Refinanced on long-term basis AFTER balance sheet date but BEFORE financial statements issued |
+| **Actual refinancing** | Intent to refinance, and refinanced on long-term basis (or with equity) AFTER balance sheet date but BEFORE financial statements issued |
 | **Intent + Ability** | Intent to refinance AND ability demonstrated by financing agreement |
 
 ### Ability to Refinance—Financing Agreement Requirements
 
 The agreement must:
 1. Be with a lender (or equity investors) capable of providing financing
-2. Not expire within one year (or operating cycle)
-3. Not be cancelable by lender (except violation terms)
-4. Not require repayment before classification period ends
+2. Not expire within one year (or operating cycle) of the balance sheet date
+3. Not be cancelable by lender except for violation of an objectively determinable provision (a subjective "material adverse change" clause fails this test)
+4. Have no existing violation at the balance sheet date or before issuance (unless waived)
 
 ### Debt Covenant Violations
 
 | Situation | Classification |
 |-----------|---------------|
-| Violation at balance sheet date | Current (unless waiver obtained) |
-| Violation waived (short-term) | Current |
-| Violation waived (> 1 year) | May be noncurrent |
-| Probable future violation | Consider disclosure, not automatic reclassification |
+| Violation at balance sheet date makes debt callable | Current, unless a qualifying waiver is obtained before the statements are issued (or available to be issued), or cure within a contractual grace period is probable |
+| Violation waived for one year (or operating cycle) or less | Current |
+| Violation waived for more than one year (or operating cycle) from the balance sheet date | Noncurrent, **unless** it is probable the borrower will fail the covenant again at a measurement date within the next 12 months (ASC 470-10-45-1) |
+| No violation at the balance sheet date, but future violation probable | Consider disclosure and going concern; not automatic reclassification |
+| Revolver with a required lockbox **and** a subjective acceleration clause | Current (ASC 470-10-45-5) |
+
+See [Deloitte, covenant violations](https://dart.deloitte.com/USDART/home/codification/liabilities/asc470-10/roadmap-debt/chapter-13-balance-sheet-classification/13-5-credit-related-covenant-violations) and [revolving debt](https://dart.deloitte.com/USDART/home/codification/liabilities/asc470-10/roadmap-debt/chapter-13-balance-sheet-classification/13-8-revolving-debt).
 
 ---
 
@@ -201,7 +207,7 @@ Valuation allowances should be:
 ### Classified Balance Sheet
 
 Standard presentation with current/noncurrent distinction:
-- Required for most entities
+- Used by most commercial entities (some industries present unclassified)
 - Provides liquidity information
 - Common format for commercial enterprises
 
@@ -422,22 +428,24 @@ Many private companies have lender requirements:
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2024-02** | Codification Improvements | Minor clarifications |
-| **ASU 2023-01** | Leases—Common Control | Classification of related party leases |
-| **ASU 2022-06** | Reference Rate Reform | Classification of modified debt |
+| **[ASU 2022-04](https://storage.fasb.org/ASU%202022-04.pdf)** | Supplier Finance Programs (405-50) | Buyers disclose program terms, balances, and a rollforward (no change to balance sheet classification rules) |
+| **ASU 2015-17** | Deferred Taxes | All deferred taxes are noncurrent |
+| **Proposed ASU (December 17, 2026)** | Subjective acceleration clauses and default disclosures (470) | **Not GAAP.** Comments due February 16, 2027 ([FASB exposure documents](https://fasb.org/archive/exposure-documents)) |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 210](https://asc.fasb.org/)
 - [FASB ASC 470 (Debt Classification)](https://asc.fasb.org/)
-- [SEC Regulation S-X, Rule 5-02](https://www.sec.gov/)
-- [AICPA Audit and Accounting Guide—Depository and Lending Institutions](https://www.aicpa.org/)
-- [KPMG: Handbook—Debt and Equity Financing](https://frv.kpmg.us/)
-- [PwC: Financing Transactions Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to the Issuer's Accounting for Debt](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Balance Sheet](https://www.ey.com/)
+- [SEC](https://www.sec.gov/) — search for: Regulation S-X, Rule 5-02
+- [AICPA](https://www.aicpa.org/) — search for: Balance sheet classification
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Debt and Equity Financing
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financing Transactions
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Issuer's Accounting for Debt
+- [EY](https://www.ey.com/) — search for: Balance Sheet
 
 ---
 

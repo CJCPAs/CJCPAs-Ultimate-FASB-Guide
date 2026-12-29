@@ -6,8 +6,8 @@
 
 ASC 323 provides guidance on accounting for investments in common stock and similar interests when the investor has significant influence over the investee. The equity method recognizes that the investor has the ability to exercise influence over the operating and financial policies of the investee.
 
-**Core Principle:**
-> "Under the equity method, an investment is initially recognized at cost and adjusted thereafter for the post-acquisition change in the investor's share of the investee's net assets."
+**Core Principle (paraphrased):**
+> Under the equity method, an investment is initially recognized at cost and adjusted thereafter for the post-acquisition change in the investor's share of the investee's net assets.
 
 ---
 
@@ -15,7 +15,7 @@ ASC 323 provides guidance on accounting for investments in common stock and simi
 
 ### Applies To:
 - Investments in common stock with significant influence
-- Investments in limited partnerships and LLCs (where more than minor influence)
+- Investments in limited partnerships, and LLCs that keep specific ownership accounts, where the interest is more than minor (in practice, more than about 3% to 5%)
 - Joint ventures (typically)
 - Corporate joint ventures
 
@@ -30,7 +30,7 @@ ASC 323 provides guidance on accounting for investments in common stock and simi
 
 ### Definition
 
-The ability to participate in the financial and operating policy decisions of the investee but not control or jointly control those policies.
+The ability to exercise significant influence over the operating and financial policies of an investee, without a controlling financial interest.
 
 ### Ownership Presumptions
 
@@ -71,7 +71,7 @@ The ability to participate in the financial and operating policy decisions of th
 
 ### Cost Basis
 
-**Investment = Cash paid + Fair value of other consideration**
+**Investment = Cash paid + Fair value of other consideration + Direct transaction costs**
 
 ### Components of Initial Cost
 
@@ -79,8 +79,11 @@ The ability to participate in the financial and operating policy decisions of th
 |-----------|-----------|
 | Cash paid | Include |
 | Fair value of stock issued | Include |
-| Direct acquisition costs | Generally expense (ASC 805 guidance) |
-| Contingent consideration | Include at fair value |
+| Direct third-party acquisition costs (legal, due diligence) | **Include in cost.** Expensing them is the ASC 805 rule for business combinations and does not apply here |
+| Internal costs; costs of issuing debt or equity | Exclude from cost (expense, or follow debt/equity issuance guidance) |
+| Contingent consideration | Generally **not** included at closing. Recognize only if another Topic requires it (such as a derivative), or if the investor's share of the investee's net asset fair value exceeds initial cost (ASC 323-10-25-2A) |
+
+Sources: Deloitte on [initial measurement](https://dart.deloitte.com/USDART/home/codification/assets/32x/asc323-10/roadmap-equity-method-investments-jv/chapter-4-initial-measurement/4-2-initial-measurement) and [contingent consideration](https://dart.deloitte.com/USDART/home/codification/assets/32x/asc323-10/roadmap-equity-method-investments-jv/chapter-4-initial-measurement/4-4-contingent-consideration).
 
 ### Journal Entry—Initial Investment
 
@@ -102,7 +105,7 @@ Dr. Investment in Equity Method Investee  $XXX
 | Dividends received | Decrease investment (not income) |
 | Amortization of basis difference | Adjust income |
 | Impairment | Decrease investment, recognize loss |
-| Other comprehensive income | Adjust AOCI |
+| Share of investee's other comprehensive income | Adjust investment; recognize in OCI |
 
 ### Basic Formula
 
@@ -149,8 +152,8 @@ Difference between:
 | Component | Treatment |
 |-----------|-----------|
 | **Fair value > Book value of assets** | Amortize to income over asset lives |
-| **Goodwill** | Not amortized; test for impairment |
-| **Bargain purchase** | Recognize gain (rare) |
+| **Goodwill** | Not amortized and not tested separately; the **whole investment** is tested for other-than-temporary impairment. Private companies and not-for-profits that elected the goodwill alternative amortize it over 10 years or less ([RSM](https://rsmus.com/content/dam/rsm/insights/services/audit/1pdf/goodwill-alternatives-for-private-companies-and-not-for-profits.inline.pdf)) |
+| **Bargain purchase** (cost below share of net asset fair value) | U.S. GAAP has no explicit rule. Do not assume a day-one gain: a common treatment is a negative basis difference on the investee's assets, accreted over time ([Deloitte](https://dart.deloitte.com/USDART/home/codification/assets/32x/asc323-10/roadmap-equity-method-investments-jv/chapter-4-initial-measurement)). Get advice |
 
 ### Example: Basis Difference Allocation
 
@@ -263,12 +266,13 @@ Do not reduce investment below zero.
 If share of losses exceeds investment:
 1. Reduce investment to zero
 2. Stop recognizing additional losses
-3. **Unless:** Investor has guaranteed obligations or committed additional support
+3. **Unless:** Investor has guaranteed obligations or committed additional support, or the investee appears assured of an imminent return to profitability
+4. If the investor also holds loans, advances, or preferred stock of the investee, keep applying losses against those balances after the common stock investment reaches zero
 
 ### Subsequent Recoveries
 
 When investee becomes profitable:
-1. First, recover unrecognized losses
+1. First, absorb the losses that were not recognized while the method was suspended (record no income yet)
 2. Then, resume normal equity method
 
 ### Journal Entry—Loss When Investment Near Zero
@@ -292,22 +296,25 @@ Remaining $30,000 loss is not recognized (memorandum entry to track).
 
 | From | To | Action |
 |------|-----|--------|
-| < 20% (ASC 321) | 20%+ | Apply equity method; adjust for fair value changes already in income |
+| < 20% (ASC 321) | 20%+ | Apply equity method prospectively; basis = current ASC 321 carrying amount + cost of the additional interest |
 | 20-50% (Equity) | > 50% | Consolidate; remeasure to fair value at control date |
 
 ### Disposing of Interest
 
 | From | To | Action |
 |------|-----|--------|
-| 20%+ (Equity) | < 20% | Stop equity method; measure at fair value |
+| 20%+ (Equity) | < 20% | Stop equity method; the retained interest's carrying amount becomes its starting basis, then apply ASC 321 (fair value, or the measurement alternative) |
 | > 50% (Consolidation) | 20-50% | Deconsolidate; apply equity method to retained interest |
 
 ### Step Acquisition to Equity Method
 
 When moving from ASC 321 to equity method:
-- Remeasure existing investment to fair value
-- Recognize gain/loss
-- Apply equity method prospectively
+- Immediately before the change, remeasure the existing interest under ASC 321: to fair value, or, under the measurement alternative, for any observable transaction (including the one that gives rise to significant influence)
+- Recognize any gain/loss in income
+- Add the cost of the additional interest to that amount
+- Apply equity method prospectively; do not restate prior periods
+
+Source: [ASU 2020-01](https://storage.fasb.org/ASU%202020-01,0.pdf); [Deloitte, change in level of ownership](https://dart.deloitte.com/USDART/home/codification/assets/32x/asc323-10/roadmap-equity-method-investments-jv/chapter-5-subsequent-measurement/5-6-change-in-level-ownership).
 
 ---
 
@@ -443,7 +450,7 @@ For individually significant investees:
 ### 2. Basis Difference
 - Incomplete allocation
 - Wrong amortization periods
-- Missing impairment of goodwill component
+- Testing the goodwill component separately instead of testing the whole investment
 
 ### 3. Intercompany Eliminations
 - Missing eliminations
@@ -466,25 +473,35 @@ For individually significant investees:
 
 ### Equity Method vs. Measurement Alternative
 
-Private companies may consider:
-- Administrative burden of equity method
-- Availability of investee financial information
-- User needs
+**This is not a free choice.** If significant influence exists, a private company must use the equity method or elect the fair value option. The ASC 321 measurement alternative is available only when significant influence does not exist. Using cost, or the measurement alternative, for convenience is a GAAP departure if material.
 
 ### Practical Expedients
 
-- May use investee financials with up to 3-month lag
-- Consider cost-benefit of basis difference tracking
+- May use investee financials with a lag, generally up to 3 months, applied consistently (available to all entities)
+- Basis differences must still be tracked if material. The goodwill alternative (ASU 2014-02) lets a private company amortize equity method goodwill
+
+---
+
+## Recent Updates
+
+| ASU | Topic | Impact |
+|-----|-------|--------|
+| **ASU 2023-05** | Joint Venture Formations (805-60) | The **joint venture's own** statements measure contributed net assets at fair value on formation, for ventures formed on or after January 1, 2025. Does not change the investors' equity method accounting |
+| **ASU 2023-02** | Tax Credit Structures (323-740) | Proportional amortization election extended beyond low-income housing credits; annual periods beginning after 12/15/2023 (public business entities) or 12/15/2024 (others) |
+
+Dates: [FASB effective dates](https://www.fasb.org/standards/accounting-standard-updated-effective-date).
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 323](https://asc.fasb.org/)
-- [KPMG: Handbook—Equity Method of Accounting](https://frv.kpmg.us/)
-- [PwC: Consolidation and Equity Method of Accounting Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Equity Method Investments](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Equity Method](https://www.ey.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Equity Method of Accounting
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Consolidation and Equity Method of Accounting
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Equity Method Investments
+- [EY](https://www.ey.com/) — search for: Equity Method
 
 ---
 

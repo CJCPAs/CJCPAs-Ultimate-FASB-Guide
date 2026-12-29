@@ -6,8 +6,8 @@
 
 ASC 105 establishes the framework for identifying the sources of authoritative generally accepted accounting principles (GAAP) for nongovernmental entities. It defines the GAAP hierarchy and clarifies what constitutes authoritative guidance that must be followed versus nonauthoritative guidance that may be consulted.
 
-**Core Principle:**
-> "The FASB Accounting Standards Codification® is the source of authoritative generally accepted accounting principles recognized by the FASB to be applied by nongovernmental entities."
+**Core Principle (paraphrased):**
+> The FASB Accounting Standards Codification® is the source of authoritative generally accepted accounting principles recognized by the FASB to be applied by nongovernmental entities.
 
 ---
 
@@ -15,13 +15,12 @@ ASC 105 establishes the framework for identifying the sources of authoritative g
 
 ### Applies To:
 - All nongovernmental entities preparing financial statements in conformity with U.S. GAAP
-- Auditors evaluating GAAP compliance
-- Any entity applying authoritative accounting literature
+- SEC registrants, which must also apply SEC rules and interpretive releases
 
 ### Does NOT Apply To:
 - Governmental entities (follow GASB)
 - Federal entities (follow FASAB)
-- Tax-basis or other comprehensive bases of accounting (OCBOA)
+- Tax-basis, cash-basis, or other special purpose frameworks (formerly called OCBOA)
 - Financial statements prepared under IFRS
 
 ---
@@ -46,7 +45,7 @@ Prior to the Codification (before 2009), GAAP consisted of multiple levels:
 | Category | Description | Status |
 |----------|-------------|--------|
 | **FASB ASC** | All codified content | **Authoritative** |
-| **SEC Content** | SEC rules, interpretive releases, SAB, EITF D-Topics | Authoritative for SEC registrants |
+| **SEC Content** | SEC rules and interpretive releases; staff guidance (such as SABs) reproduced in the Codification for convenience | Rules and interpretive releases are authoritative for SEC registrants; staff guidance represents practices the SEC staff follows |
 | **All Other** | Non-codified guidance, textbooks, articles | **Nonauthoritative** |
 
 ---
@@ -92,7 +91,8 @@ Area → Topic → Subtopic → Section → Paragraph
 | Section | Number | Content |
 |---------|--------|---------|
 | Status | 00 | Links to transition guidance |
-| Objectives | 05 | Purpose and overview |
+| Overview and Background | 05 | Purpose and overview |
+| Objectives | 10 | Objectives of the guidance |
 | Scope and Scope Exceptions | 15 | What's covered |
 | Definitions | 20 | Key terms |
 | Recognition | 25 | When to record |
@@ -103,6 +103,8 @@ Area → Topic → Subtopic → Section → Paragraph
 | Disclosure | 50 | Required disclosures |
 | Implementation Guidance | 55 | Examples and illustrations |
 | Relationships | 60 | Links to other topics |
+| Transition and Open Effective Date Information | 65 | Effective dates and transition for recent ASUs |
+| SEC Materials | S99 | SEC content (SEC registrants) |
 
 ---
 
@@ -112,7 +114,7 @@ Area → Topic → Subtopic → Section → Paragraph
 
 If the Codification doesn't address a transaction or event, consider:
 
-1. **Guidance for similar transactions** within the Codification
+1. **Guidance for similar transactions** within the Codification (unless that guidance prohibits applying it by analogy)
 2. **Nonauthoritative guidance** from other sources
 
 ### Hierarchy of Nonauthoritative Sources
@@ -122,8 +124,8 @@ While not required, these sources may be helpful:
 | Source Type | Examples |
 |-------------|----------|
 | **FASB Resources** | Concepts Statements, pre-Codification standards, ASU Basis for Conclusions |
-| **AICPA Resources** | Technical Practice Aids, Audit and Accounting Guides |
-| **Other Sources** | SEC Observer Comments, IFRS (for non-SEC filers), industry practices |
+| **AICPA Resources** | Technical Questions and Answers, Issues Papers, Audit and Accounting Guides |
+| **Other Sources** | IFRS, pronouncements of professional associations or regulators, widely recognized industry practices |
 | **Academic/Professional** | Textbooks, journal articles, expert opinions |
 
 **Important:** Nonauthoritative guidance cannot conflict with the Codification.
@@ -134,7 +136,7 @@ While not required, these sources may be helpful:
 
 ### Additional Authoritative Content
 
-For SEC registrants, the following are also authoritative:
+SEC rules and interpretive releases are authoritative for SEC registrants. Staff guidance is not a rule of the Commission, but registrants are expected to follow it:
 
 | Source | Description |
 |--------|-------------|
@@ -142,14 +144,11 @@ For SEC registrants, the following are also authoritative:
 | **Regulation S-K** | Non-financial statement disclosures |
 | **SEC Rules and Releases** | Formal SEC pronouncements |
 | **Staff Accounting Bulletins (SAB)** | SEC staff interpretations |
-| **SEC Observer Comments** | EITF meeting comments |
-| **SEC Staff Announcements** | AICPA conference speeches |
+| **SEC Observer Comments and Staff Announcements** | Comments and announcements made at EITF meetings that are included in the Codification. Conference speeches are staff views and are not authoritative. |
 
 ### SEC Content in Codification
 
-SEC content is included in the Codification in two ways:
-- **"S" Sections** (e.g., 105-10-S99): SEC-specific requirements
-- **Shaded Text**: SEC guidance within general sections
+SEC content appears in **"S" sections** (e.g., 105-10-S99), separate from the guidance that applies to all entities. The Codification does not contain every SEC rule or release, so registrants must also check SEC.gov.
 
 ---
 
@@ -173,7 +172,7 @@ ASUs are the mechanism for updating the Codification. They:
 | Resource | Content |
 |----------|---------|
 | **FASB Website** | All issued ASUs and exposure drafts |
-| **Codification Notice to Constituents** | Pending content awaiting codification |
+| **"Pending Content" boxes in the Codification** | Issued amendments that are not yet effective for every entity, shown next to the paragraph they change |
 | **FASB Technical Agenda** | Upcoming projects and expected changes |
 
 ---
@@ -188,7 +187,7 @@ ASUs are the mechanism for updating the Codification. They:
 | **IFRS** | IASB | International (and some U.S. foreign filers) |
 | **GASB Standards** | GASB | State and local governments |
 | **FASAB Standards** | FASAB | Federal government entities |
-| **OCBOA** | Various | Tax-basis, cash-basis, etc. |
+| **Special purpose frameworks (OCBOA)** | Various | Tax-basis, cash-basis, etc. |
 
 ### GAAP Departures
 
@@ -196,7 +195,7 @@ ASUs are the mechanism for updating the Codification. They:
 |------|---------|
 | **GAAP Departure** | Financial statements that deviate from GAAP |
 | **Qualified Opinion** | Auditor opinion when GAAP departure is material |
-| **Adverse Opinion** | Auditor opinion when GAAP departure is pervasive |
+| **Adverse Opinion** | Auditor opinion when GAAP departure is both material and pervasive |
 
 ---
 
@@ -214,7 +213,7 @@ ASUs are the mechanism for updating the Codification. They:
 
 **Citation Format:**
 ```
-Per ASC 606-10-25-1, an entity shall recognize revenue when (or as)
+Per ASC 606-10-25-23, an entity shall recognize revenue when (or as)
 the entity satisfies a performance obligation...
 ```
 
@@ -237,8 +236,8 @@ the entity satisfies a performance obligation...
 **Journal Entry Documentation:**
 ```
 Memo: Based on analysis of ASC XXX-XX-XX-X by analogy to [similar
-transaction], and consistent with Concepts Statement No. 5 regarding
-recognition criteria, management has determined that [treatment] is
+transaction], and consistent with Concepts Statement No. 8, Chapter 5, on
+recognition and derecognition, management has determined that [treatment] is
 appropriate. This conclusion is also consistent with [nonauthoritative
 source] treatment of similar arrangements.
 ```
@@ -265,8 +264,8 @@ The PCC was established to identify and address issues specific to private compa
 | Element | Description |
 |---------|-------------|
 | **PCC Alternatives** | Simplified accounting available only to private companies |
-| **Election** | Usually entity-wide and irrevocable |
-| **Examples** | Goodwill amortization, VIE exemption, hedge accounting simplification |
+| **Election** | An accounting policy choice; scope differs by alternative (for example, all goodwill versus swap-by-swap). First-time election needs no preferability assessment ([ASU 2016-03](https://www.mondaq.com/unitedstates/accounting-standards/478090/)); later moving away from an alternative is a change in accounting principle under ASC 250 |
+| **Examples** | Goodwill amortization, VIE relief for entities under common control, hedge accounting simplification. See [PCC Alternatives](../pcc-alternatives.md) |
 
 ### Private Company Decision-Making Framework
 
@@ -279,7 +278,7 @@ The PCC was established to identify and address issues specific to private compa
 
 PCC alternatives are identified throughout the Codification:
 - Look for "private company" or "PCC" references
-- Section 65 often contains private company alternatives
+- Look for "Accounting Alternative" subsections within the normal scope, measurement, and disclosure sections (Section 65 holds transition and effective date information, not the alternatives themselves)
 - Master Glossary defines "private company" and "public business entity"
 
 ---
@@ -315,7 +314,7 @@ PCC alternatives are identified throughout the Codification:
 1. **Use the Master Glossary** — Understand defined terms
 2. **Check Scope Sections** — Confirm the topic applies to your situation
 3. **Review Implementation Guidance** — Section 55 often has helpful examples
-4. **Check Pending Content** — "Notice to Constituents" shows upcoming changes
+4. **Check Pending Content** — "Pending Content" boxes show issued amendments not yet effective for all entities
 5. **Cross-Reference Related Topics** — Use Section 60 relationships
 
 ### Citation Best Practices
@@ -335,7 +334,7 @@ PCC alternatives are identified throughout the Codification:
 ### General GAAP Disclosures
 
 Entities should disclose:
-- That financial statements are prepared in conformity with U.S. GAAP
+- The basis of presentation (that financial statements are prepared in conformity with U.S. GAAP)
 - Significant accounting policies (see ASC 235)
 - Any departures from GAAP (rare—would typically be qualified/adverse audit opinion)
 
@@ -350,15 +349,17 @@ When using PCC alternatives, disclose:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB Accounting Standards Codification](https://asc.fasb.org/)
-- [FASB Standards Updates](https://www.fasb.org/standards)
+- [FASB Accounting Standards Updates](https://www.fasb.org/standards/accounting-standard-updates)
 - [SEC Financial Reporting Manual](https://www.sec.gov/corpfin/cf-manual)
-- [AICPA Professional Standards](https://www.aicpa.org/)
+- [AICPA](https://www.aicpa.org/) — search for: Professional Standards
 - [Private Company Council](https://www.fasb.org/pcc)
-- [KPMG: Handbook—Codification Research](https://frv.kpmg.us/)
-- [PwC: Accounting and Reporting Guide](https://viewpoint.pwc.com/)
-- [Deloitte: Roadmaps](https://www.iasplus.com/en-us)
-- [EY: Technical Library](https://www.ey.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Codification Research
+- [PwC Viewpoint](https://viewpoint.pwc.com/)
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home)
+- [EY](https://www.ey.com/)
 
 ---
 

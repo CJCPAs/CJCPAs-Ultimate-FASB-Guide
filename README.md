@@ -22,7 +22,9 @@ We believe accessible accounting guidance benefits everyone. This is an **open s
 
 ## Overview
 
-This reference guide covers the ASC (Accounting Standards Codification) organized by topic (100s-900s). Each standard includes:
+**Who this is for:** CPAs, controllers, bookkeepers, and students who prepare, review, or study U.S. GAAP financial statements, mainly for private companies. It is a study and starting-point reference. It does not replace the Codification.
+
+This reference guide covers the ASC (Accounting Standards Codification) organized by topic (100s-900s). Most topic pages include:
 
 - ✅ **Official Codification References** — Citations to the authoritative guidance
 - ✅ **Plain English Interpretation** — Explanations for practical application
@@ -30,9 +32,22 @@ This reference guide covers the ASC (Accounting Standards Codification) organize
 - ✅ **Transition Guidance** — How to adopt new requirements
 - ✅ **External Resources** — Links to FASB, AICPA, Big Four publications, and examples
 
-**Last Updated:** December 2025 | Content reflects standards as of this date
+**Last Updated:** December 2026 | Content reflects standards as of this date
 
 > **Note:** Accounting standards change frequently. Always verify current requirements with the [FASB Codification](https://asc.fasb.org/) and qualified professionals.
+
+---
+
+## Start Here
+
+| If you want to... | Go to |
+|-------------------|-------|
+| See what is new for 2026 year-ends, or when an ASU takes effect | [ASU Effective Date Tracker (2022-2026)](docs/asu-effective-dates.md) |
+| Close a December 31, 2026 private company | [2026 private company checklist](docs/asu-effective-dates.md#checklist-for-december-31-2026-private-company-statements) |
+| Draft footnotes | [Sample Notes to Financial Statements](docs/disclosure-examples/financial-statement-notes.md) |
+| Find simpler options for private companies | [PCC Alternatives Guide](docs/pcc-alternatives.md) |
+| Account for construction contracts | [Construction Contractors guide](docs/industry-guides/construction-contractors.md) |
+| Look up a topic | [Quick Navigation](#quick-navigation) below |
 
 ---
 
@@ -40,7 +55,7 @@ This reference guide covers the ASC (Accounting Standards Codification) organize
 
 | Topic Range | Category | Description |
 |-------------|----------|-------------|
-| [100-199](docs/100-general/README.md) | **General** | Overall financial statement presentation |
+| [100-199](docs/100-general/README.md) | **General** | GAAP hierarchy (ASC 105): what counts as authoritative |
 | [200-299](docs/200-presentation/README.md) | **Presentation** | Income statement, balance sheet, cash flows |
 | [300-399](docs/300-assets/README.md) | **Assets** | Receivables, inventory, investments, property |
 | [400-499](docs/400-liabilities/README.md) | **Liabilities** | Debt, leases, commitments, contingencies |
@@ -65,16 +80,32 @@ This reference guide covers the ASC (Accounting Standards Codification) organize
 | [ASC 805](docs/800-broad-transactions/asc-805-business-combinations.md) | Business Combinations | Acquisition method accounting |
 | [ASC 820](docs/800-broad-transactions/asc-820-fair-value.md) | Fair Value | Framework for measuring fair value |
 
-### Recent Updates (2024-2025)
+### Recent Updates (2022-2026)
 
-| Update | Topic | Effective Date | Impact |
-|--------|-------|----------------|--------|
-| ASU 2023-09 | Income Tax Disclosures | Dec 2025 (public) | Enhanced rate reconciliation and taxes paid disclosures |
-| ASU 2023-07 | Segment Reporting | Dec 2024 (public) | Expanded segment expense disclosures |
-| ASU 2024-01 | Profits Interest | Jan 2024 | Clarifies scope of ASC 718 for profits interests |
-| ASU 2024-02 | Crypto Assets | Dec 2024 | Fair value measurement for certain crypto assets |
+This is a summary. The [ASU Effective Date Tracker](docs/asu-effective-dates.md) lists every ASU found from 2022 through 2026, with private company dates and early adoption.
 
-> **Note:** Effective dates may differ for private companies. Check specific ASU requirements.
+Dates below mean **annual periods beginning after** the date shown. "PBE" is a public business entity. For a calendar-year company, "12/15/2025" means the 2026 statements.
+
+| Update | Topic | PBE | All others (incl. private) | Impact |
+|--------|-------|-----|----------------------------|--------|
+| ASU 2023-07 | Segment Reporting (280) | 12/15/2023 | Does not apply (public entities only) | Significant segment expense disclosures |
+| [ASU 2023-08](https://storage.fasb.org/ASU%202023-08.pdf) | Crypto Assets (350-60) | 12/15/2024 | 12/15/2024 | Fair value through net income for in-scope crypto assets |
+| [ASU 2023-09](https://storage.fasb.org/ASU%202023-09.pdf) | Income Tax Disclosures (740) | 12/15/2024 | **12/15/2025** | PBE: tabular rate reconciliation. Others: qualitative. All: taxes paid by federal, state, and foreign |
+| [ASU 2024-01](https://storage.fasb.org/ASU%202024-01.pdf) | Profits Interests (718) | 12/15/2024 | **12/15/2025** | Illustrates how to decide whether an award is in ASC 718 |
+| ASU 2024-02 | Concepts Statement References | 12/15/2024 | **12/15/2025** | Removes references to the Concepts Statements |
+| ASU 2024-03 / 2025-01 | Expense Disaggregation (220-40) | 12/15/2026 | Does not apply (PBEs only) | Footnote breakdown of expense captions |
+| ASU 2024-04 | Induced Debt Conversions (470-20) | 12/15/2025 | **12/15/2025** | Clarifies when inducement accounting applies |
+| [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf) | Credit Losses on Current Receivables (326) | 12/15/2025 | **12/15/2025** | Optional expedient; non-PBEs may also consider later collections |
+| ASU 2025-03, 2025-04, 2025-07, 2025-08, 2025-12 | VIE acquirer, customer share-based payments, derivative scope, purchased loans, codification fixes | 12/15/2026 | 12/15/2026 | See each ASU |
+| ASU 2025-09 | Hedge Accounting (815) | 12/15/2026 | 12/15/2027 | Targeted improvements |
+| [ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf) | Internal-Use Software (350-40) | 12/15/2027 | 12/15/2027 | Removes project stages |
+| ASU 2025-11 | Interim Reporting (270) | Interim periods in years beginning after 12/15/2027 | Interim periods in years beginning after 12/15/2028 | Consolidated interim disclosure list |
+| [ASU 2025-10](https://storage.fasb.org/ASU%202025-10.pdf) | Government Grants (832) | 12/15/2028 | 12/15/2029 | First recognition model for business entities |
+| [ASU 2026-01](https://storage.fasb.org/ASU%202026-01.pdf) | Paid-in-Kind Dividends (505) | 12/15/2026 | 12/15/2026 | Initial measurement on equity-classified preferred stock |
+| [ASU 2026-02](https://storage.fasb.org/ASU%202026-02.pdf) | Environmental Credits (new 818) | 12/15/2027 | 12/15/2028 | New Topic |
+| ASU 2026-03 | Sale Restrictions (820) | 12/15/2027 | 12/15/2027 | Investment companies only |
+
+> **Note:** This table is a summary as of December 2026 and leaves out some narrow updates. Confirm every date, interim period rule, and early adoption option in the [FASB effective dates table](https://www.fasb.org/standards/accounting-standard-updated-effective-date) before relying on it.
 
 ---
 
@@ -84,12 +115,14 @@ The PCC provides **cost-saving alternatives** for private companies. These elect
 
 | Alternative | Topic | Key Benefit |
 |-------------|-------|-------------|
-| Goodwill Amortization | ASC 350 | Amortize over 10 years instead of annual impairment testing |
+| Goodwill Amortization | ASC 350 | Amortize over 10 years or less; test for impairment only on a triggering event |
 | Simplified Hedge Accounting | ASC 815 | Easier interest rate swap accounting |
-| VIE Exemption | ASC 810 | Skip consolidation for common control leasing entities |
+| VIE Exemption | ASC 810 | Skip VIE analysis for qualifying entities under common control |
 | Common Control Leases | ASC 842 | Use written lease terms for related parties |
-| Customer Intangibles | ASC 805 | Subsume into goodwill in acquisitions |
-| Stock Compensation | ASC 718 | Practical expedients for modifications |
+| Lease Discount Rate | ASC 842 | Risk-free rate election by class of underlying asset |
+| Customer Intangibles | ASC 805 | Subsume certain intangibles into goodwill (requires goodwill amortization) |
+| Stock Compensation | ASC 718 | Practical expedient for the current share price input |
+| Credit Losses | ASC 326 | Expedient and election for current receivables and contract assets (ASU 2025-05) |
 
 **[View PCC Alternatives Guide →](docs/pcc-alternatives.md)**
 
@@ -102,10 +135,8 @@ Detailed accounting guides for specific industries — covering practical applic
 | Industry | Guide | Key Topics |
 |----------|-------|------------|
 | **Construction** | [Construction Contractors](docs/industry-guides/construction-contractors.md) | % complete revenue, WIP schedules, change orders, claims, bonding |
-| *Real Estate* | *Coming Soon* | Development, rentals, CAM charges |
-| *Manufacturing* | *Coming Soon* | Inventory costing, overhead allocation |
-| *Healthcare* | *Coming Soon* | Reimbursement, charity care |
-| *Professional Services* | *Coming Soon* | Time billing, contingent fees |
+
+Construction is the only deep-dive guide so far. For other industries, start with the [900-series topic pages](docs/900-industry/README.md), such as [real estate](docs/900-industry/asc-970-real-estate.md), [health care](docs/900-industry/asc-954-healthcare-entities.md), [not-for-profits](docs/900-industry/asc-958-not-for-profit.md), and [software](docs/900-industry/asc-985-software.md).
 
 **[View All Industry Guides →](docs/industry-guides/README.md)**
 
@@ -115,14 +146,14 @@ Detailed accounting guides for specific industries — covering practical applic
 
 ### For Each Standard
 
-Each standard documentation includes:
+Most topic pages include these sections, though not every page has all of them:
 
 1. **Overview** — High-level summary of what the standard covers
 2. **Scope** — What transactions are included/excluded
 3. **Key Concepts** — Core principles and definitions
 4. **Recognition & Measurement** — When and how to record transactions
 5. **Disclosure Requirements** — What must be reported in financial statements
-6. **Practical Examples** — Real-world scenarios with journal entries
+6. **Practical Examples** — Illustrative scenarios with journal entries
 7. **Private Company Alternatives** — Simplified options available to private companies
 8. **Common Pitfalls** — Mistakes to avoid
 9. **External Resources** — Links for further research
@@ -134,7 +165,7 @@ This guide emphasizes practical application for private companies, including:
 - **Private Company Council (PCC) alternatives** where available
 - **Cost-benefit considerations** for smaller entities
 - **Simplified approaches** permitted under GAAP
-- **Common audit issues** from peer review findings
+- **Common audit and review issues**
 
 ---
 
@@ -169,7 +200,7 @@ This guide emphasizes practical application for private companies, including:
 
 ### Big Four Resources
 
-- [Deloitte — US Accounting Standards](https://www.iasplus.com/en-us) — IAS Plus US GAAP guidance
+- [Deloitte — Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — US GAAP roadmaps and Heads Up
 - [EY — Technical Line Publications](https://www.ey.com/en_us/assurance/accountinglink) — AccountingLink
 - [KPMG — Handbook Series](https://frv.kpmg.us/reference-library.html) — Financial Reporting View
 - [PwC — Accounting Guides](https://viewpoint.pwc.com/) — Viewpoint

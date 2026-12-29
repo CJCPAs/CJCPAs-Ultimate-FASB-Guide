@@ -65,14 +65,17 @@ Construction accounting is one of the most complex areas in U.S. GAAP due to the
 | Standard | Topic | Key Relevance |
 |----------|-------|---------------|
 | **ASC 606** | Revenue from Contracts with Customers | Primary revenue recognition guidance |
-| **ASC 340-40** | Contracts with Customers | Capitalizing contract costs |
-| **ASC 310-10** | Receivables | Retainage accounting |
-| **ASC 323** | Equity Method Investments | Joint venture accounting |
+| **ASC 340-40** | Other Assets and Deferred Costs—Contracts with Customers | Capitalizing costs to obtain or fulfill contracts |
+| **ASC 605-35** | Provision for Losses (only this part survives) | Loss contracts |
+| **ASC 310-10** | Receivables | Billed amounts and unconditional retainage |
+| **ASC 326-20** | Credit Losses | Allowance on receivables and contract assets |
+| **ASC 323** | Equity Method Investments | Investor accounting for joint ventures |
+| **ASC 805-60** | Joint Venture Formations | A joint venture's own opening balance sheet (formations on or after January 1, 2025) |
 | **ASC 360** | Property, Plant, and Equipment | Heavy equipment |
 | **ASC 410** | Asset Retirement Obligations | Environmental remediation |
 | **ASC 420** | Exit or Disposal Costs | Project wind-down |
 | **ASC 450** | Contingencies | Claims and litigation |
-| **ASC 460** | Guarantees | Performance bonds |
+| **ASC 460** | Guarantees | Guarantees of joint venture or affiliate debt or performance (a guarantee of the contractor's own performance is outside its scope) |
 | **ASC 842** | Leases | Equipment leases |
 | **ASC 910** | Contractors—Construction | Industry-specific guidance |
 
@@ -154,11 +157,11 @@ Result: TWO performance obligations
 | Component | Description | Construction Example |
 |-----------|-------------|---------------------|
 | Fixed consideration | Base contract price | $10,000,000 lump sum |
-| Variable consideration | Amounts that may vary | Incentives, penalties, claims |
-| Constraining variable consideration | Limit on variable amounts | Only include amounts "highly probable" |
+| Variable consideration | Amounts that may vary | Incentives, liquidated damages, claims |
+| Constraining variable consideration | Limit on variable amounts | Include only to the extent a significant revenue reversal is **probable not to occur** (ASC 606-10-32-11) |
 | Significant financing | Time value of money | Rare in construction |
 | Noncash consideration | Non-monetary items | Land, equipment |
-| Consideration payable to customer | Amounts paid to customer | Liquidated damages |
+| Consideration payable to customer | Amounts paid or credited to customer | Rebates, credits, or payments not for a distinct good or service |
 
 **Variable Consideration in Construction:**
 
@@ -198,12 +201,15 @@ Expected Value Calculation:
   Net variable       = $132,500
 
 Constraint Analysis:
-Is $132,500 "highly probable" of not reversing?
+Is it probable that including $132,500 will NOT cause a significant
+reversal of cumulative revenue?
 - History of similar projects suggests yes
 - Include $132,500 in transaction price
 
 Total Transaction Price: $5,132,500
 ```
+
+> **"Probable" vs. "highly probable":** US GAAP uses **probable** (likely to occur, as defined in ASC 450). "Highly probable" is IFRS 15 wording. The standard sets no percentage, and the test is about reversal of revenue, not collection.
 
 #### Step 4: Allocate the Transaction Price
 
@@ -310,14 +316,23 @@ Verification: $10,000,000 − $8,840,000 = $1,160,000 ✓
 
 ### Costs to Exclude from Progress Measurement
 
-**ASC 606-10-55-21** requires exclusion of costs that do not depict progress:
+**ASC 606-10-55-21** calls for adjusting an input method when a cost does not depict progress:
 
 | Cost Type | Treatment | Example |
 |-----------|-----------|---------|
-| **Uninstalled materials** | Exclude from progress; recognize revenue equal to cost | Steel delivered but not erected |
+| **Uninstalled materials** | Exclude from progress **and** recognize revenue equal to cost, only if all four conditions below are met | Elevators delivered but not installed |
 | **Inefficiencies** | Expense as incurred | Rework, wasted materials |
 | **Unexpected costs** | May indicate contract loss | Weather delays |
 | **Subcontractor mobilization** | May need allocation | Payments before work |
+
+**When the zero-margin adjustment applies (ASC 606-10-55-21(b)).** All four conditions must be met at contract inception:
+
+1. The good is not distinct
+2. The customer is expected to **obtain control** of it significantly before receiving the related services
+3. Its cost is **significant** relative to total expected contract costs
+4. The contractor buys it from a **third party** and is not significantly involved in designing and manufacturing it
+
+This is not a blanket exclusion; many uninstalled materials will not meet the test ([Kreischer Miller](https://www.kmco.com/wp-content/uploads/Uninstalled-Materials-Whitepaper_Kreischer_Miller.pdf)). If control has **not** passed to the customer (for example, stock in your own warehouse that could go to another job), the material is **inventory**: no cost of revenue and no revenue.
 
 **Example — Uninstalled Materials:**
 
@@ -326,21 +341,26 @@ Facts:
 - Contract price: $5,000,000
 - Total estimated costs: $4,000,000
 - At year-end: $1,500,000 costs incurred
-- Includes $400,000 of uninstalled materials (steel beams)
+- Includes $400,000 of uninstalled materials that meet all four conditions
+- Billed to date: $1,500,000
 
 Calculation WITH Adjustment:
 Costs for progress: $1,500,000 − $400,000 = $1,100,000
 Percent complete: $1,100,000 ÷ ($4,000,000 − $400,000) = 30.56%
 
-Revenue from progress: $5,000,000 × 30.56% = $1,527,778
+Remove the materials from the numerator, the denominator, AND the price:
+Revenue from progress: ($5,000,000 − $400,000) × 30.56% = $1,405,556
 Revenue from materials (at cost): $400,000
-Total revenue: $1,927,778
+Total revenue: $1,805,556
+Cost of revenue: $1,100,000 + $400,000 = $1,500,000
+Gross profit: $305,556 (none of it from the materials)
 
 Journal Entry:
-Dr. Contract Asset                    $427,778
-Dr. Accounts Receivable (if billed)   $XXX,XXX
-    Cr. Contract Revenue                        $1,927,778
+Dr. Accounts Receivable (billed)    $1,500,000
+Dr. Contract Asset (unbilled)         $305,556
+    Cr. Contract Revenue                        $1,805,556
 ```
+*(Computed with the unrounded percentage, 1.1 ÷ 3.6. The method follows Example 19, ASC 606-10-55-187 to 55-192.)*
 
 ---
 
@@ -352,23 +372,25 @@ Dr. Accounts Receivable (if billed)   $XXX,XXX
 |-----------|-------------|-----------|
 | Bid preparation costs | **No** | Incurred regardless of winning |
 | Sales commissions | **Yes** | Incremental to obtaining contract |
-| Legal fees for contract | **Yes** | Incremental to obtaining contract |
+| Legal fees to negotiate or draft | Usually **No** | Incurred whether or not the contract is won. Capitalize only a fee payable solely because the contract was obtained |
 | Travel to bid | **No** | Would have been incurred anyway |
 
-**Practical Expedient:** If amortization period would be ≤1 year, may expense as incurred.
+**Practical Expedient:** If the amortization period would be one year or less, costs to *obtain* a contract may be expensed as incurred (ASC 340-40-25-4). It does not cover costs to *fulfill* a contract.
 
 ### Costs to Fulfill a Contract
 
-**Capitalize if ALL criteria are met:**
-1. Costs relate directly to a contract
+**Capitalize as an asset only if ALL criteria are met (ASC 340-40-25-5) and no other Topic applies:**
+1. Costs relate directly to an existing or specifically anticipated contract
 2. Costs generate/enhance resources to satisfy future performance obligations
 3. Costs are expected to be recovered
 
+**Most job costs are not capitalized.** On an over-time contract, the costs of work already performed are **expensed as cost of revenue** as performance occurs (ASC 340-40-25-8). The usual fulfillment asset is a setup cost, such as mobilization, that supports *future* performance.
+
 **Construction Cost Categories:**
 
-| Cost Category | Examples | Capitalize? |
+| Cost Category | Examples | Charge to the Job (Contract Cost)? |
 |--------------|----------|-------------|
-| **Direct materials** | Lumber, concrete, steel | Yes |
+| **Direct materials** | Lumber, concrete, steel | Yes (inventory until used or controlled by the customer) |
 | **Direct labor** | Carpenters, electricians | Yes |
 | **Subcontractor costs** | Plumbing sub, electrical sub | Yes |
 | **Equipment costs** | Crane rental, equipment depreciation | Yes (allocated) |
@@ -377,6 +399,7 @@ Dr. Accounts Receivable (if billed)   $XXX,XXX
 | **Engineering/architecture** | Plan review, as-built drawings | Yes |
 | **Site supervision** | Project manager, superintendent | Yes |
 | **Job office costs** | Trailers, utilities on site | Yes |
+| **Mobilization and setup** | Moving equipment, site setup | Yes; capitalize and amortize if the three criteria are met |
 | **G&A overhead** | Corporate office | **No** |
 | **Selling costs** | Marketing | **No** |
 | **Abnormal waste** | Rework from negligence | **No** |
@@ -393,11 +416,13 @@ Timing of Cost Recognition:
     ───────┼─────────────────┼──────────────────►
            │                 │
     [Bid Costs]        [Project Costs]
-    Expense as         Capitalize as
-    incurred           contract costs
+    Expense as         Contract costs: expense as
+    incurred           work is performed; defer only
+                       qualifying fulfillment costs
 
-Exception: If contract award is "probable" BEFORE incurring costs,
-those costs may be capitalized if they meet fulfillment criteria.
+Exception: Costs incurred before award may be deferred if they relate to
+a specifically anticipated contract and meet all three fulfillment
+criteria (ASC 340-40-25-5).
 ```
 
 ---
@@ -410,10 +435,10 @@ those costs may be capitalized if they meet fulfillment criteria.
 
 | Term | Definition | Common Name |
 |------|------------|-------------|
-| **Contract Asset** | Right to consideration that is conditional | Costs in excess of billings; Underbillings |
-| **Contract Liability** | Obligation to transfer goods/services for consideration received | Billings in excess of costs; Overbillings |
-| **Receivable** | Unconditional right to consideration | Accounts receivable |
-| **Retainage Receivable** | Amounts billed but held by customer | Retention receivable |
+| **Contract Asset** | Right to consideration that is conditional on something other than the passage of time | Costs and estimated earnings in excess of billings; Underbillings |
+| **Contract Liability** | Obligation to transfer goods/services for consideration received or due | Billings in excess of costs and estimated earnings; Overbillings |
+| **Receivable** | Unconditional right to consideration (only time must pass) | Accounts receivable |
+| **Retainage** | Amounts billed but held by customer | Receivable **only if unconditional**; otherwise part of the net contract asset or liability |
 
 ### Balance Sheet Presentation Example
 
@@ -426,8 +451,9 @@ ASSETS
 Current Assets:
   Cash and cash equivalents                    $   850,000
   Accounts receivable                            2,400,000
-  Retainage receivable                           1,200,000
-  Contract assets (costs in excess of billings)  1,850,000
+  Retainage receivable (unconditional)           1,200,000
+  Contract assets (including conditional
+    retainage of $X)                             1,850,000
   Inventory - construction materials               450,000
   Prepaid expenses                                 125,000
                                                ───────────
@@ -442,7 +468,8 @@ Property and Equipment:
     Total property and equipment, net            5,750,000
 
 Other Assets:
-  Retainage receivable - noncurrent                800,000
+  Retainage receivable (unconditional),
+    noncurrent                                     800,000
                                                ───────────
     TOTAL ASSETS                               $13,425,000
                                                ===========
@@ -451,7 +478,8 @@ LIABILITIES AND STOCKHOLDERS' EQUITY
 Current Liabilities:
   Accounts payable - trade                     $ 1,650,000
   Accounts payable - retainage                     620,000
-  Contract liabilities (billings in excess)      1,100,000
+  Contract liabilities (net of conditional
+    retainage of $X)                             1,100,000
   Accrued expenses                                 380,000
   Current portion of equipment loans               450,000
                                                ───────────
@@ -500,20 +528,31 @@ Present gross on balance sheet.
 
 Retainage (or retention) is a portion of billings (typically 5-10%) withheld by the customer until project completion or satisfaction of conditions.
 
-**Classification:**
+**Step 1: Is it a receivable?**
+
+| What must still happen before payment | Presentation |
+|-----------|---------------|
+| Further performance, completion, or customer acceptance (**conditional**) | Part of the **net** contract asset or contract liability for that contract, even though billed |
+| Only the passage of time (**unconditional**) | Receivable |
+
+Conditional retainage and overbilling on the *same* contract are netted. Gross amounts may be shown parenthetically or in a note. See the [FASB Staff Educational Paper on retainage (April 1, 2025)](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf), which explained existing GAAP without changing it. There is **no** private company alternative for retainage.
+
+**Step 2: Current or noncurrent?**
 
 | Condition | Classification |
 |-----------|---------------|
-| Due within operating cycle (typically 1 year) | Current asset |
-| Due beyond operating cycle | Noncurrent asset |
+| Due within one year or the operating cycle, if longer (contractors' cycles often exceed a year; disclose it) | Current asset |
+| Due beyond that | Noncurrent asset |
 
 **Journal Entries:**
 
 ```
-Billing with 10% Retainage:
+Billing with 10% Retainage (unconditional):
 Dr. Accounts Receivable            $900,000
 Dr. Retainage Receivable           $100,000
     Cr. Billings on Contract                  $1,000,000
+(If the retainage is conditional, keep the $100,000 in a subledger
+account but present it in the net contract asset or liability.)
 
 Collection of Retainage at Completion:
 Dr. Cash                           $100,000
@@ -537,7 +576,7 @@ Dr. Subcontractor Costs            $100,000
 
 ### When to Recognize a Loss
 
-**ASC 605-35-25-45:** When current estimates indicate a loss will be incurred on a contract, the **entire loss** must be recognized **immediately** — not spread over the contract term.
+**ASC 605-35-25-45 and 25-46:** When current estimates indicate a loss will be incurred on a contract, the **entire loss** must be recognized **immediately** — not spread over the contract term. When testing for a loss, estimate consideration under ASC 606 but **without** the variable consideration constraint (25-46A). Choose, as a policy, to test at the contract or the performance obligation level (25-47).
 
 ### Calculating Contract Loss
 
@@ -547,8 +586,10 @@ Total Expected Loss = Total Estimated Costs − Total Contract Revenue
 
 If loss is expected:
 1. Continue recognizing revenue based on percent complete
-2. Adjust cost of revenue to recognize TOTAL loss
-3. Record "provision for loss" or adjust gross profit
+2. Loss already recognized to date = costs to date − revenue to date
+3. Provision = Total Expected Loss − loss already recognized
+             = Total Expected Loss × (1 − percent complete)
+   Accruing the FULL loss on a part-complete contract double counts.
 
 Example:
 
@@ -562,34 +603,45 @@ Revenue: $2,000,000 | Cost: $1,680,000 | Gross profit: $320,000
 Year 2: Revised estimate - total costs now $5,400,000
 Total expected loss: $5,400,000 − $5,000,000 = ($400,000)
 
-Calculation:
-Revenue to date (60% complete): $3,000,000
-Costs recognized to provide $400,000 loss:
-  Revenue to date + Loss = Costs to date
-  $3,000,000 + $400,000 = $3,400,000
+Calculation at end of Year 2 (60% complete):
+Costs to date: 60% × $5,400,000           = $3,240,000
+Revenue to date: 60% × $5,000,000         = $3,000,000
+Loss already recognized to date           =   $240,000
+Provision: $400,000 − $240,000            =   $160,000
+Check: $400,000 × (1 − 60%)               =   $160,000
 
-Year 2 Journal Entry:
+Year 2 activity:
+Actual costs: $3,240,000 − $1,680,000     = $1,560,000
+Revenue: $3,000,000 − $2,000,000          = $1,000,000
+
+Year 2 Journal Entry (costs and provision):
 Dr. Contract Costs                $1,720,000
-    Cr. Various (actual costs)              $1,320,000
-    Cr. Provision for Contract Loss           $400,000
+    Cr. Various (actual costs)              $1,560,000
+    Cr. Provision for Contract Loss           $160,000
 
-Alternative Presentation:
-Dr. Contract Costs (actual)       $1,320,000
-Dr. Loss on Contract                $400,000
-    Cr. Various                              $1,320,000
-    Cr. Provision for Contract Loss            $400,000
+Proof:
+Year 1 gross profit                          $320,000
+Year 2: $1,000,000 − $1,720,000             ($720,000)
+Cumulative = total expected loss            ($400,000)
 ```
+
+In Year 3, costs of $2,160,000 less the $160,000 provision released equal revenue of $2,000,000, so gross profit is zero.
 
 ### Balance Sheet Presentation of Loss Provision
 
 ```
-If costs incurred < estimated costs to complete:
-  - Record "Provision for Contract Losses" as liability
+Provide whenever total estimated cost > total expected consideration,
+no matter how much of the work is done.
 
-If costs incurred + loss > billings to date:
-  - May result in contract asset with embedded loss provision
+Balance sheet:
+  - Usually a separate liability, "Provision for contract losses"
 
-Best Practice: Disclose loss contracts separately
+Income statement:
+  - Additional contract cost (cost of revenue), not a reduction
+    of revenue
+
+As work continues, release the provision against contract costs so
+the remaining work shows no profit or loss.
 ```
 
 ---
@@ -605,22 +657,24 @@ Best Practice: Disclose loss contracts separately
 | Type | Description | Revenue Recognition |
 |------|-------------|---------------------|
 | **Approved and priced** | Customer approved scope and price | Include in contract price |
-| **Approved, not priced** | Scope approved, price TBD | Estimate as variable consideration |
-| **Unapproved** | Neither approved | Careful evaluation needed |
+| **Approved, not priced** | Scope approved, price TBD | Estimate as variable consideration (ASC 606-10-25-11) |
+| **Unapproved** | Neither approved, or in dispute | Include only if the right to payment is legally enforceable |
 
 **Accounting for Unapproved Change Orders:**
 
 ```
 Decision Tree:
 
-Is the change order approved?
-├── YES → Include approved amount in contract price
-└── NO → Is approval probable?
-         ├── YES → Is the amount estimable?
-         │         ├── YES → Include estimated amount (constrained)
-         │         └── NO → Exclude until estimable
+Is the change order approved (written, oral, or by customary practice)?
+├── YES → Is the price fixed?
+│         ├── YES → Include approved amount in contract price
+│         └── NO  → Include estimated amount (constrained)
+└── NO → Do the contract, law, and facts give an ENFORCEABLE
+         right to payment for the changed work?
+         ├── YES → Include estimated amount, only to the extent a
+         │         significant revenue reversal is probable not to occur
          └── NO → Exclude from contract price
-                  (but may need to include costs in estimate)
+                  (but still include the costs in the estimate)
 ```
 
 **Example — Unapproved Change Order:**
@@ -631,27 +685,38 @@ Facts:
 - Change order submitted: $500,000 for additional foundation work
 - Customer disputes amount, offers $350,000
 - Costs already incurred: $420,000
-- Legal review: 80% probability of recovering at least $400,000
+- Legal review: enforceable right to payment; 80% probability of
+  recovering at least $400,000
+- The added work is not distinct from the original project
 
 Analysis:
-1. Approval is probable (work was directed by customer)
+1. Work was directed by the customer and the right to payment is
+   enforceable
 2. Variable consideration estimate: $400,000 (constrained)
-3. Costs of $420,000 added to total estimated costs
+3. Revised price: $8,000,000 + $400,000 = $8,400,000
+4. Costs of $420,000 added to total estimated costs AND costs to date
 
-Journal Entry:
-Dr. Contract Asset/Receivable     $400,000
-    Cr. Contract Revenue                     $400,000
+Accounting (cumulative catch-up, ASC 606-10-25-13(b)):
+Revenue adjustment = (revised % complete × $8,400,000)
+                     − revenue already recognized
 
-Note: $20,000 cost overrun reduces profit margin
+Dr. Contract Asset/Receivable     [adjustment]
+    Cr. Contract Revenue                     [adjustment]
+
+The entry equals $400,000 only by coincidence, or once the whole
+contract is complete.
+
+Note: the change adds $400,000 of revenue and $420,000 of cost, so it
+lowers total contract profit by $20,000.
 ```
 
 ### Claims
 
 **Definition:** Amounts sought from the customer for costs not included in the original contract price (delays, errors in specifications, disputed change orders).
 
-**Recognition Criteria (very restrictive):**
+**Recognition Criteria:**
 
-Per **ASC 606-10-32-11**, include claim amounts only when it is **highly probable** that a significant reversal will NOT occur.
+Per **ASC 606-10-32-11**, include a claim only if there is an enforceable right to it, and only to the extent it is **probable** that a significant reversal of cumulative revenue will NOT occur.
 
 **Factors to Consider:**
 
@@ -671,9 +736,11 @@ Facts:
 - Actual costs incurred for delays: $1,100,000
 - Legal counsel: "More likely than not" to prevail
 - No settlement discussions yet
+- The delayed work itself is complete
 
 Year 1 Analysis:
-- "More likely than not" ≠ "Highly probable"
+- "More likely than not" (over 50%) is a lower bar than "probable"
+  (likely to occur)
 - Significant uncertainty remains
 - Recognition: $0
 
@@ -687,9 +754,9 @@ Year 2:
 - Management expects to settle at $950,000
 
 Year 2 Analysis:
-- Settlement highly probable
-- Amount reasonably estimable
-- Constraint: Use $900,000 (more conservative)
+- Probable that $900,000 will not reverse (supported by the offer)
+- The extra $50,000 management hopes for does not yet pass
+- Constraint: Include $900,000
 
 Year 2 Entry:
 Dr. Contract Asset                $900,000
@@ -707,6 +774,7 @@ Dr. Contract Asset                $900,000
 | **Corporate JV** | Equity method or consolidation | Large projects, liability protection |
 | **Partnership/LLC** | Equity method typically | Flexible profit allocation |
 | **Contractual JV** | Proportionate share | No separate entity, just agreement |
+| **Unincorporated entity (construction industry)** | Equity method, or proportionate gross presentation as an industry option (ASC 810-10-45-14) | Common practice among contractors |
 | **Consortium** | Separate contract accounting | Each party has separate scope |
 
 ### Equity Method Accounting (Most Common)
@@ -746,6 +814,8 @@ When the contractor is the "sponsor" (managing partner):
 | Equipment rentals to JV | Revenue (eliminate in consolidation if consolidated) |
 | Intercompany profit | Eliminate proportionate share |
 | Guarantees of JV debt | Disclosure; possible liability |
+
+> **Joint venture's own books:** a joint venture formed on or after January 1, 2025 measures the net assets contributed to it at **fair value** on formation (ASC 805-60, ASU 2023-05). This does not change the venturers' accounting above.
 
 ### Disclosure Requirements
 
@@ -796,7 +866,8 @@ Annual operating costs: $25,000
 Hourly Rate Calculation:
 Depreciation: $350,000 ÷ 10,000 hours = $35/hour
 Operating: $25,000 ÷ 1,500 hours/year = $16.67/hour
-Total internal rate: $51.67/hour (may add markup)
+Total internal rate: $51.67/hour (do not carry an internal
+markup into GAAP contract costs)
 
 Job Cost Entry:
 Dr. Job Costs - Project Alpha      $5,167
@@ -836,13 +907,14 @@ Extended idle periods:
 
 ```
 Bond Premiums:
-- Typically 1-3% of contract value
-- Capitalize as contract cost
-- Allocate over contract period
+- Often roughly 1-3% of contract value (rule of thumb; varies)
+- Treat as a contract cost
+- A premium paid up front that covers future performance is deferred
+  and recognized over the contract period
 
 Bond Capacity:
 - Sureties limit total bonded work
-- Typically 10-20x working capital
+- Rule of thumb: 10-20x working capital (each surety sets its own)
 - Financial statement quality matters!
 
 Formula (simplified):
@@ -860,8 +932,9 @@ Capacity: $30,000,000 in bonded work
 
 Most sureties require personal indemnification from shareholders.
 
-- Disclosed as contingent liability
-- May require disclosure of personal financial statements
+- The shareholders' personal indemnity is **their** obligation, not a contingent liability of the company. Consider related party disclosure (ASC 850)
+- The company's own indemnity to the surety, and any guarantee it gives for affiliates, should be evaluated under ASC 450 and ASC 460
+- Sureties commonly ask owners for personal financial statements; those go to the surety, not into the company's notes
 
 ---
 
@@ -882,24 +955,33 @@ The WIP schedule is the **most critical document** for construction contractors 
                          WORK IN PROGRESS SCHEDULE
                             December 31, 20X5
 
-                                                          COSTS &
-Contract  Contract   Total    Costs    Total    %      Est. Profit  Billings    Over/
-Number    Price      Est.Cost Incurred Revenue  Compl  to Date      to Date    (Under)
-───────── ───────── ──────── ──────── ──────── ────── ──────────── ────────── ────────
-20X5-001  $2,500,000 $2,100,000 $1,680,000 $2,000,000  80%  $1,680,000 $1,850,000 $150,000
-20X5-002  $4,200,000 $3,600,000 $1,800,000 $2,100,000  50%  $1,800,000 $1,700,000 ($100,000)
-20X5-003  $1,800,000 $1,500,000 $750,000   $900,000   50%  $750,000   $950,000   $200,000
-20X5-004  $6,000,000 $5,200,000 $4,160,000 $4,800,000  80%  $4,160,000 $4,500,000 $340,000
-20X5-005  $3,100,000 $2,850,000 $2,137,500 $2,325,000  75%  $2,137,500 $2,000,000 ($137,500)
-───────── ───────── ──────── ──────── ──────── ────── ──────────── ────────── ────────
-TOTALS    $17,600,000 $15,250,000 $10,527,500 $12,125,000      $10,527,500 $11,000,000
+                              (selected contracts)
+
+                                               Revenue        Gross
+Contract  Contract    Total       Costs        Earned    %     Profit     Billings    Over/
+Number    Price       Est. Cost   Incurred     to Date   Compl to Date    to Date     (Under)
+───────── ─────────── ─────────── ─────────── ─────────── ──── ────────── ─────────── ────────────
+20X5-001   $2,500,000  $2,100,000  $1,680,000  $2,000,000  80%   $320,000  $1,850,000   ($150,000)
+20X5-002   $4,200,000  $3,600,000  $1,800,000  $2,100,000  50%   $300,000  $1,700,000   ($400,000)
+20X5-003   $1,800,000  $1,500,000    $750,000    $900,000  50%   $150,000    $950,000     $50,000
+20X5-004   $6,000,000  $5,200,000  $4,160,000  $4,800,000  80%   $640,000  $4,500,000   ($300,000)
+20X5-005   $3,100,000  $2,850,000  $2,137,500  $2,325,000  75%   $187,500  $2,000,000   ($325,000)
+───────── ─────────── ─────────── ─────────── ─────────── ──── ────────── ─────────── ────────────
+TOTALS    $17,600,000 $15,250,000 $10,527,500 $12,125,000      $1,597,500 $11,000,000 ($1,125,000)
+
+Over/(Under) = Billings to Date − Revenue Earned to Date
+(NOT billings minus costs)
 
 Summary:
-  Billings in excess of costs (Overbillings):   $690,000
-  Costs in excess of billings (Underbillings): ($237,500)
-                                               ─────────
-  Net Overbilling Position:                     $452,500
+  Overbillings (contract liabilities):             $50,000
+  Underbillings (contract assets):             ($1,175,000)
+                                               ────────────
+  Net Underbilling Position:                   ($1,125,000)
+
+Present the $50,000 and the $1,175,000 separately; do not net them.
 ```
+
+*This is a format example. It does not tie to the balance sheet and income statement elsewhere in this guide.*
 
 ### WIP Analysis Procedures
 
@@ -937,7 +1019,7 @@ Investigate: Why did costs increase by $100,000?
 
 ### Income Statement Formats
 
-**Percentage-of-Completion Method (Over Time Revenue):**
+**Over-Time Revenue Recognition (often still called "percentage of completion"):**
 
 ```
                         ABC CONSTRUCTION COMPANY
@@ -995,6 +1077,18 @@ Net cash provided by operating activities       $ 1,910,000
 
 ### ASC 606 Required Disclosures
 
+**Private company relief.** Nonpublic entities may elect to:
+
+| Paragraph | Relief |
+|-----------|--------|
+| ASC 606-10-50-7 | Skip quantitative disaggregation, but still split revenue by timing of transfer and explain the economic factors qualitatively |
+| ASC 606-10-50-11 | Skip most contract balance detail, but **still give opening and closing** receivables, contract assets, and contract liabilities |
+| ASC 606-10-50-16 | Omit remaining performance obligations (backlog) entirely |
+| ASC 606-10-50-21 | Omit some judgments |
+| ASC 340-40-50-4 | Omit contract cost disclosures |
+
+Source: [Deloitte Roadmap, nonpublic entity elections](https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-16-nonpublic-entity-elections/16-2-disclosure-elections). Sureties and lenders often ask for backlog and WIP detail anyway. The samples below show the fuller version.
+
 **1. Disaggregation of Revenue:**
 
 ```
@@ -1017,7 +1111,7 @@ By Geography:
                               $24,500,000   $22,500,000
 ```
 
-**2. Contract Balances:**
+**2. Contract Balances:** (add opening and closing receivables, which are also required)
 
 ```
 The following table provides information about contract assets and liabilities:
@@ -1054,7 +1148,8 @@ subcontractor performance.
 
 Variable Consideration:
 The Company includes variable consideration in the transaction price
-when it is highly probable that a significant reversal will not occur.
+to the extent it is probable that a significant reversal of cumulative
+revenue will not occur.
 Variable consideration primarily consists of incentive fees, penalties,
 and claims. As of December 31, 20X5, the Company has included $1,200,000
 of variable consideration in contract prices, of which $800,000 relates
@@ -1093,25 +1188,30 @@ financial statements.
 
 | Item | GAAP Treatment | Tax Treatment |
 |------|---------------|---------------|
-| **Revenue method** | Over time (% complete) | May elect completed contract if < $25M avg. receipts |
+| **Revenue method** | Over time in most cases | Percentage-of-completion under §460 unless an exemption applies; exempt contractors may use the completed contract or another permitted method |
 | **Long-term contracts** | ASC 606 | IRC §460 |
-| **Home construction** | Over time | Exempt from §460 |
-| **Contract costs** | Capitalize direct + allocated | Capitalize per §263A (UNICAP) |
-| **Retainage** | Recognize when earned | Typically when received |
+| **Home and residential construction** | Over time or point in time, depending on control (homes built on the builder's own lots are commonly point in time) | Home construction contracts are exempt from §460. For contracts entered into in tax years beginning after July 4, 2025, the exemption also covers residential construction contracts such as apartments and condominiums |
+| **Contract costs** | Expense as performance occurs; defer only qualifying fulfillment costs | Allocate to the contract under §460, or capitalize per §263A if it applies |
+| **Retainage** | In the transaction price; earned as work is performed | Depends on the tax method (included in price under percentage-of-completion; other methods may defer it) |
 | **Equipment depreciation** | GAAP useful lives | MACRS accelerated |
 | **Warranty reserves** | Accrue when probable | Deduct when paid |
 
 ### Completed Contract Method (Tax)
 
-**Eligibility:**
-- Average annual gross receipts ≤ $25 million (2022+)
-- Contract must be "long-term" (not completed in same year started)
+**Eligibility for the small contractor exemption (IRC §460(e)); both must be met:**
+- Average annual gross receipts for the **three prior tax years** at or below the §448(c) limit for the year the contract is entered into: $30 million (2024), $31 million (2025), **$32 million (2026)**, $33 million (2027). Sources: Rev. Procs. 2023-34, 2024-40, [2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), and 2026-35. Related entities are aggregated
+- The contract is expected to be completed **within two years** of when it starts (three years for residential construction contracts covered by the 2025 law change)
+
+A "long-term contract" is one not completed in the tax year it is entered into. See [IRC §460](https://www.law.cornell.edu/uscode/text/26/460) and consult a tax advisor; aggregation rules, method changes, and the alternative minimum tax can change the answer.
 
 **Tax Deferral Benefit:**
 
 ```
 Example:
-3-year contract, $10M price, $8.5M costs
+$10M price, $8.5M expected costs. Work starts in mid-Year 1 and is
+expected to finish in early Year 3, within 24 months. The contractor
+passes the gross receipts test. (A job expected to take more than two
+years would not qualify, however small the contractor.)
 
 GAAP (% Complete):           Tax (Completed Contract):
 Year 1: $3.0M revenue        Year 1: $0 revenue
@@ -1128,26 +1228,30 @@ then reverses in Year 3.
 Net Income per Books (GAAP)                    $1,345,000
 
 Additions:
-  Contract revenue (GAAP > Tax)                   850,000
+  Federal income tax expense per books            425,000
+  Contract income (Tax > GAAP)                         —
   Warranty expense (GAAP accrual)                 125,000
-  Depreciation (GAAP > Tax)                            —
                                                ──────────
-                                                  975,000
+                                                  550,000
 
 Deductions:
-  Contract revenue (Tax > GAAP)                        —
+  Contract income (GAAP > Tax)                   (850,000)
   Warranty payments (Tax deduction)               (95,000)
   Depreciation (Tax > GAAP - §179, bonus)        (420,000)
                                                ──────────
-                                                 (515,000)
+                                               (1,365,000)
 
-Taxable Income                                 $1,805,000
+Taxable Income                                 $  530,000
                                                ==========
 ```
+
+*Simplified: treats all book tax expense as federal and ignores other differences, such as joint venture income. Income that GAAP recognizes before tax does is a **deduction** in this reconciliation.*
 
 ---
 
 ## Key Financial Ratios
+
+*Targets and benchmarks in this section are illustrative rules of thumb, not sourced industry data. Use current survey data for your trade (for example, from CFMA) and your surety's own criteria.*
 
 ### Bonding Company Metrics
 
@@ -1195,10 +1299,16 @@ Profitability:
   Net profit margin           5.5%      5.1%      3-8% ✓
 
 Operations:
-  Underbilling %              1.5%      2.1%      < 5% ✓
-  Backlog months              8.2       7.5       6-18 mos ✓
+  Underbilling %              7.6%      7.2%      < 5%  ✗ review
+  Backlog months              20.8      n/a       6-18 mos ✗ review
 
-Assessment: Strong financial position, improving metrics
+20X5 underbilling: $1,850,000 ÷ $24,500,000 = 7.6%
+20X5 backlog: $42,500,000 ÷ ($24,500,000 ÷ 12) = 20.8 months
+
+Assessment: Solid liquidity, leverage, and margins. Underbillings are
+high and rising, and backlog is large relative to annual revenue. Ask
+whether underbillings hide unapproved change orders or cost overruns,
+and whether the company has the capacity to perform the backlog.
 ```
 
 ---
@@ -1252,10 +1362,10 @@ Backlog:
 | Finding | Issue | Prevention |
 |---------|-------|------------|
 | Inadequate cost estimate documentation | Cannot support estimates | Monthly estimate reviews |
-| Change order revenue recognized prematurely | Not "highly probable" | Document approval probability |
+| Change order revenue recognized prematurely | No enforceable right, or reversal not probable to be avoided | Document enforceability and the constraint analysis |
 | Related party leases not disclosed | Missing disclosure | Related party questionnaires |
 | WIP schedules not reconciled | Out of balance | Monthly reconciliations |
-| Improper contract asset/liability netting | Overstated balance sheet | Present at contract level |
+| Improper contract asset/liability netting across contracts | Understated assets and liabilities | Present at contract level |
 
 ---
 
@@ -1266,16 +1376,23 @@ Backlog:
 | Alternative | Application to Construction |
 |-------------|---------------------------|
 | **Goodwill amortization** | Useful for acquisitions of other contractors |
-| **VIE exemption** | Real estate holding company structures |
-| **Common control leases** | Equipment or property leased from related parties |
+| **VIE exemption (ASU 2018-17)** | Real estate or equipment entities under common control; elect for all or none |
+| **Common control leases (ASU 2023-01)** | Yards, shops, or equipment leased from related parties under **written** terms |
 | **Simplified hedge accounting** | Interest rate swaps on equipment loans |
+| **Credit loss expedient (ASU 2025-05)** | Current receivables and current contract assets; not long-term retainage |
+
+See the [PCC Alternatives Guide](../pcc-alternatives.md) for criteria.
 
 ### Practical Expedients
 
-**Small Contract Expedients:**
+**There is no completed contract method in US GAAP.** ASC 606 has no small-contract or short-contract election. A contract is recognized at a **point in time** only if it meets none of the over-time criteria in ASC 606-10-25-27. (The completed contract method still exists for *tax*.)
 
-- Contracts < $X may use completed contract method (if contracts typically complete within operating cycle)
-- Simplified disclosure for non-public companies
+**Relief that does exist:**
+
+- **Early-stage contracts:** if the outcome cannot be reasonably measured but costs are expected to be recovered, recognize revenue only to the extent of costs until it can (ASC 606-10-25-37)
+- **Portfolio approach:** apply ASC 606 to a group of similar contracts if the result would not differ materially (ASC 606-10-10-4)
+- **Credit losses (ASU 2025-05):** for annual periods beginning after December 15, 2025, an entity may assume current conditions persist when estimating losses on *current* receivables and *current* contract assets. Entities other than public business entities that do so may also consider cash collected after year-end ([ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf))
+- **Disclosure:** the nonpublic elections listed under [Disclosure Requirements](#disclosure-requirements)
 
 ### Financial Statement Considerations for Bonding
 
@@ -1318,6 +1435,9 @@ Dr. Construction Costs Expense       $500,000
 Dr. Billings on Construction Contract $550,000
     Cr. Construction Costs - WIP                $500,000
     Cr. Contract Revenue                        $550,000
+(Billings account now has a $50,000 debit balance: a contract asset.
+If the $50,000 of retainage is conditional, present it with that
+contract asset, not as a receivable.)
 
 4. Collect Receivable:
 Dr. Cash                             $450,000
@@ -1329,21 +1449,22 @@ Dr. Cash                             $450,000
 ```
 Facts:
 - Contract: 60% complete
-- Costs to date: $600,000
-- Revised total estimated costs: $1,100,000
+- Costs to date: $660,000
+- Revised total estimated costs: $1,100,000 ($660,000 ÷ $1,100,000 = 60%)
 - Contract price: $1,000,000
 - Expected loss: $100,000
 
 Entry to Recognize Total Loss:
-Dr. Contract Costs Expense           $640,000
-    Cr. Construction Costs - WIP               $600,000
+Dr. Contract Costs Expense           $700,000
+    Cr. Construction Costs - WIP               $660,000
     Cr. Provision for Contract Losses          $40,000
 
-Calculation:
-Revenue at 60%: $600,000 (cost recovery, no profit)
-Costs expensed: $640,000 ($600,000 actual + $40,000 future loss)
-Loss recognized: $40,000 (remaining loss to complete)
-Total loss: $100,000 ($600,000 costs - $600,000 revenue + $40,000 provision)
+Calculation (contract to date):
+Revenue at 60%: $600,000
+Loss from work performed: $660,000 - $600,000 = $60,000
+Provision for remaining loss: $100,000 × (1 - 60%) = $40,000
+Costs expensed: $660,000 actual + $40,000 provision = $700,000
+Total loss: $700,000 - $600,000 = $100,000
 ```
 
 ### Equipment Depreciation Allocation
@@ -1375,7 +1496,9 @@ Dr. Due from ABC JV                  $20,000
 4. Eliminate Proportionate Profit (50% ownership):
 Dr. Equipment Rental Revenue         $10,000
     Cr. Investment in ABC JV                   $10,000
-(Elimination of 50% of intercompany profit)
+(Assumes the whole $20,000 is profit and the JV still carries it in an
+asset. In practice use the actual profit margin, and eliminate only
+profit not yet realized through the JV's own expense or sales.)
 ```
 
 ---
@@ -1395,8 +1518,8 @@ percentage to the total contract price (including approved change
 orders and estimated variable consideration).
 
 The Company includes variable consideration in the transaction price
-when it is highly probable that a significant revenue reversal will
-not occur. Variable consideration consists primarily of incentive
+to the extent it is probable that a significant reversal of cumulative
+revenue will not occur. Variable consideration consists primarily of incentive
 payments, penalty provisions, and claims. The Company estimates variable
 consideration using the expected value method for incentives and
 penalties, and the most likely amount method for claims.
@@ -1417,9 +1540,12 @@ to be one year or less.
 Note X — Contract Assets and Liabilities
 
 Contract assets represent revenue recognized in excess of billings
-on contracts in progress. Contract liabilities represent billings in
-excess of revenue recognized. Contract assets and liabilities are
-reported on a contract-by-contract basis at the end of each reporting
+on contracts in progress, and include retainage that is conditional on
+further performance. Contract liabilities represent billings in excess
+of revenue recognized, net of conditional retainage on the same
+contract. Retainage that is due with only the passage of time is
+included in receivables. Contract assets and liabilities are reported
+on a contract-by-contract basis at the end of each reporting
 period and are classified as current based on the Company's operating
 cycle.
 
@@ -1430,12 +1556,10 @@ period are as follows:
                                          Assets      Liabilities
                                          ────────    ───────────
 Balance, December 31, 20X4               $1,625,000  $  965,000
-Revenue recognized                       24,500,000          —
-Cash received                                   —     5,200,000
-Billings                                (23,875,000)        —
-Transfer to receivables                  (1,500,000)        —
-Recognized from beginning liability             —      (890,000)
-Transferred to revenue                          —    (4,175,000)
+Revenue recognized in excess of billings   1,725,000          —
+Transferred to receivables               (1,500,000)        —
+Billings in excess of revenue recognized        —     1,025,000
+Revenue recognized from beginning liability     —      (890,000)
                                          ────────    ───────────
 Balance, December 31, 20X5               $1,850,000  $1,100,000
                                          ========    ==========
@@ -1467,6 +1591,8 @@ obligations for contracts with an original expected duration of one
 year or less.
 ```
 
+*Nonpublic companies may omit this note entirely (ASC 606-10-50-16).*
+
 ---
 
 ## External Resources
@@ -1476,7 +1602,8 @@ year or less.
 | Resource | Description |
 |----------|-------------|
 | [ASC 606](https://asc.fasb.org/606) | Revenue from Contracts with Customers |
-| [ASC 340-40](https://asc.fasb.org/340-40) | Contracts with Customers |
+| [ASC 340-40](https://asc.fasb.org/340-40) | Other Assets and Deferred Costs—Contracts with Customers |
+| [FASB Staff Educational Paper: Retainage](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf) | April 2025 staff paper on presenting and disclosing retainage |
 | [ASC 910](https://asc.fasb.org/910) | Contractors—Construction |
 | [IRC §460](https://www.law.cornell.edu/uscode/text/26/460) | Tax rules for long-term contracts |
 
@@ -1521,7 +1648,9 @@ year or less.
 - [ ] Review contract assets for collectibility
 - [ ] Evaluate variable consideration constraints
 - [ ] Prepare revenue disaggregation
-- [ ] Calculate remaining performance obligations
+- [ ] Calculate remaining performance obligations (optional disclosure for nonpublic entities)
+- [ ] Split retainage into conditional and unconditional amounts
+- [ ] Decide on the ASU 2025-05 credit loss expedient and document the choice
 - [ ] Review related party transactions
 - [ ] Update disclosure checklist
 

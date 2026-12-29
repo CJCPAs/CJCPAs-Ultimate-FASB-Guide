@@ -2,11 +2,13 @@
 
 > Accounting relief and guidance for transitioning from LIBOR to alternative reference rates.
 
+> **EXPIRED:** The optional relief in ASC 848 ended on **December 31, 2024** ([ASU 2022-06](https://storage.fasb.org/ASU%202022-06.pdf)). It cannot be elected for contract modifications made, or hedging relationships entered into or evaluated, after that date. Account for new changes under ASC 470-50, ASC 310-20, ASC 842, and ASC 815. This page is kept for periods and modifications that fell within the relief window.
+
 ## Overview
 
-ASC 848 provides temporary optional guidance to ease the accounting burden of transitioning from interbank offered rates (IBORs), primarily LIBOR, to alternative reference rates such as SOFR. The guidance provides optional expedients and exceptions for applying existing GAAP to contracts, hedging relationships, and other transactions affected by reference rate reform.
+ASC 848 provided temporary optional guidance to ease the accounting burden of transitioning from interbank offered rates (IBORs), primarily LIBOR, to alternative reference rates such as SOFR. The guidance provided optional expedients and exceptions for applying existing GAAP to contracts, hedging relationships, and other transactions affected by reference rate reform.
 
-> **Core Principle:** Provide optional relief from certain accounting requirements to reduce complexity and cost of accounting for contract modifications and hedging relationships affected by reference rate reform.
+> **Core Principle (paraphrased):** Provide optional relief from certain accounting requirements to reduce complexity and cost of accounting for contract modifications and hedging relationships affected by reference rate reform.
 
 ---
 
@@ -16,7 +18,7 @@ ASC 848 provides temporary optional guidance to ease the accounting burden of tr
 
 - **LIBOR** (London Interbank Offered Rate) was the most widely used benchmark rate globally
 - Regulatory concerns about LIBOR's reliability led to its discontinuation
-- Most LIBOR settings ceased after June 30, 2023
+- The remaining USD LIBOR panel settings ceased after June 30, 2023 (most other currencies' settings ended after December 31, 2021)
 - Trillions of dollars in contracts needed to be modified
 
 ### Alternative Reference Rates
@@ -25,7 +27,7 @@ ASC 848 provides temporary optional guidance to ease the accounting burden of tr
 |--------|----------|----------|
 | United States | USD LIBOR | SOFR (Secured Overnight Financing Rate) |
 | United Kingdom | GBP LIBOR | SONIA (Sterling Overnight Index Average) |
-| European Union | EURIBOR | €STR (Euro Short-Term Rate) |
+| European Union | EONIA | €STR (Euro Short-Term Rate). EURIBOR was reformed and continues |
 | Japan | JPY LIBOR | TONA (Tokyo Overnight Average Rate) |
 | Switzerland | CHF LIBOR | SARON (Swiss Average Rate Overnight) |
 
@@ -46,7 +48,7 @@ ASC 848 provides temporary optional guidance to ease the accounting burden of tr
 | Period | Status |
 |--------|--------|
 | **Original:** March 12, 2020 – December 31, 2022 | Expired |
-| **Extended (ASU 2022-06):** Through December 31, 2024 | Active |
+| **Extended (ASU 2022-06):** Through December 31, 2024 | **Expired** |
 
 ### Key Limitation
 
@@ -70,7 +72,7 @@ Relief is **optional** and only applies to modifications directly related to ref
 **Optional Expedient:**
 - Modification to replace reference rate is NOT treated as extinguishment
 - Continue accounting for modified debt as same instrument
-- No gain/loss recognition
+- No gain/loss recognition; adjust the effective interest rate prospectively
 
 **Qualifying Modifications:**
 - Replace reference rate with another rate
@@ -151,7 +153,7 @@ Reference rate changes could cause:
 ```
 No journal entry required
 Continue amortizing existing debt issuance costs
-No new effective interest rate calculation needed
+Update the effective interest rate prospectively for the new rate
 ```
 
 ### Example 2: Interest Rate Swap
@@ -292,7 +294,7 @@ Spread adjustments are treated as part of the modified reference rate—no separ
 
 - Modifications after December 31, 2024 follow normal GAAP
 - Existing elections remain in place
-- No retroactive application concerns
+- A new modification (for example, a refinancing or covenant amendment in 2025 or later) gets the full ASC 470-50 analysis, even if the loan used ASC 848 relief earlier
 
 ---
 
@@ -305,7 +307,7 @@ Spread adjustments are treated as part of the modified reference rate—no separ
 - Equipment financing
 - Real estate loans
 
-### Practical Steps
+### Practical Steps (Historical; for Modifications Through December 31, 2024)
 
 1. **Identify** all LIBOR-based contracts
 2. **Assess** modification terms
@@ -327,6 +329,8 @@ Spread adjustments are treated as part of the modified reference rate—no separ
 ---
 
 ## Checklist for Implementation
+
+*For reviewing modifications made on or before December 31, 2024.*
 
 ### Contract Review
 - [ ] Identify all LIBOR-referenced contracts
@@ -350,12 +354,14 @@ Spread adjustments are treated as part of the modified reference rate—no separ
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 848](https://asc.fasb.org/)
-- [FASB Reference Rate Reform Resource Center](https://www.fasb.org/)
+- [FASB](https://www.fasb.org/) — search for: Reference Rate Reform Resource Center
 - [Alternative Reference Rates Committee (ARRC)](https://www.newyorkfed.org/arrc)
-- [ISDA IBOR Fallbacks](https://www.isda.org/)
-- [KPMG: Handbook—Reference Rate Reform](https://frv.kpmg.us/)
-- [PwC: LIBOR Transition Guide](https://viewpoint.pwc.com/)
+- [ISDA](https://www.isda.org/) — search for: IBOR Fallbacks
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Reference Rate Reform
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: LIBOR Transition Guide
 
 ---
 

@@ -6,7 +6,7 @@
 
 ASC 805 requires that all business combinations be accounted for using the acquisition method. This approach results in recognizing the identifiable assets acquired and liabilities assumed at their fair values as of the acquisition date, with any excess purchase price over net assets recognized as goodwill.
 
-**Core Principle:**
+**Core Principle (paraphrased):**
 An acquirer of a business recognizes the identifiable assets acquired, the liabilities assumed, and any noncontrolling interest in the acquiree at their acquisition-date fair values.
 
 ---
@@ -19,7 +19,7 @@ An acquirer of a business recognizes the identifiable assets acquired, the liabi
 - Combinations achieved in stages (step acquisitions)
 
 ### Does NOT Apply To:
-- Formation of joint ventures
+- Formation of joint ventures in the joint venture's own statements (ASC 805-60 applies to those formed on or after January 1, 2025, under ASU 2023-05: contributed net assets are recorded at fair value)
 - Acquisition of assets that do not constitute a business
 - Combinations of entities under common control (apply ASC 805-50)
 - Not-for-profit combinations (apply ASC 958-805)
@@ -34,8 +34,8 @@ A business is an integrated set of activities and assets capable of being conduc
 
 ### ASU 2017-01: Clarifying the Definition
 
-**Screen Test (Optional):**
-If substantially all fair value is concentrated in a single identifiable asset (or group of similar assets), the set is NOT a business.
+**Screen Test (Required):**
+If substantially all of the fair value of the **gross** assets acquired is concentrated in a single identifiable asset (or group of similar identifiable assets), the set is NOT a business and no further analysis is needed.
 
 **If screen not met, evaluate:**
 - Does the set include an input AND a substantive process that together significantly contribute to the ability to create outputs?
@@ -47,8 +47,9 @@ If substantially all fair value is concentrated in a single identifiable asset (
 | Goodwill recognized | No goodwill |
 | Fair value allocation to all assets | Cost allocated based on relative fair value |
 | Transaction costs expensed | Transaction costs capitalized |
-| Contingent consideration at fair value | Contingent consideration only when paid |
-| Deferred taxes recorded | No deferred taxes on initial recognition |
+| Contingent consideration at fair value | Contingent consideration generally recognized when the contingency is resolved and the amount is paid or payable (other GAAP, such as ASC 815, can require earlier recognition) |
+| Deferred taxes recorded, affecting goodwill | Deferred taxes recorded, adjusting the assets' cost (simultaneous equations, ASC 740-10-25-51) |
+| In-process R&D capitalized | In-process R&D expensed if no alternative future use |
 
 ---
 
@@ -65,6 +66,7 @@ The acquirer is the entity that obtains control of the acquiree.
 - Composition of senior management
 - Terms of equity exchange
 - Relative size
+- If the acquiree is a VIE, the primary beneficiary is generally the acquirer. ASU 2025-03 changes this for deals effected mainly by exchanging equity when the legal acquiree is a VIE that is a business: use the general factors above (annual periods beginning after December 15, 2026, all entities)
 
 ### Step 2: Determine the Acquisition Date
 
@@ -84,6 +86,8 @@ Generally at fair value as of acquisition date.
 | Item | Measurement |
 |------|-------------|
 | Income taxes | ASC 740 (not fair value) |
+| Contract assets and contract liabilities from customer contracts | ASC 606, as if the acquirer had originated the contract (ASU 2021-08; annual periods beginning after 12/15/2022 public, 12/15/2023 others) |
+| Certain purchased loans | Fair value plus an allowance for credit losses ("gross-up") for PCD assets; ASU 2025-08 extends this to purchased seasoned loans (annual periods beginning after 12/15/2026) |
 | Employee benefits | ASC 712, 715 |
 | Indemnification assets | Same as indemnified item |
 | Reacquired rights | Remaining contractual term (no renewals) |
@@ -163,12 +167,9 @@ Generally NOT recognized separately (subsumed into goodwill) because it does not
 
 ### Measurement Options
 
-| Method | Measurement |
-|--------|-------------|
-| **Full goodwill** | NCI at fair value (includes NCI's share of goodwill) |
-| **Partial goodwill** | NCI at proportionate share of identifiable net assets (no goodwill to NCI) |
+**US GAAP has one method:** NCI is measured at **fair value** at the acquisition date, which includes NCI's share of goodwill ("full goodwill"). When control is obtained, the acquirer recognizes 100% of goodwill.
 
-**Election:** Made on transaction-by-transaction basis.
+**Not allowed under US GAAP:** Measuring NCI at its proportionate share of identifiable net assets ("partial goodwill"). That choice exists only under IFRS 3.
 
 ### Subsequent Accounting
 
@@ -207,8 +208,8 @@ Period after acquisition date during which acquirer may adjust provisional amoun
 ### Requirements
 
 - New information about facts and circumstances that existed at acquisition date
-- Retrospectively adjust provisional amounts
-- If new information relates to events after acquisition date, record prospectively
+- Record the adjustment in the reporting period it is **determined**, including the catch-up effect on earnings (such as depreciation). Do **not** restate prior periods (ASU 2015-16)
+- New information about events after the acquisition date is not a measurement period adjustment; account for it in the current period, generally in earnings
 
 ---
 
@@ -224,7 +225,7 @@ Period after acquisition date during which acquirer may adjust provisional amoun
 | Legal fees | Expense |
 | Accounting fees | Expense |
 | Valuation fees | Expense |
-| Costs to issue debt | Capitalize per ASC 470 |
+| Costs to issue debt | Deduct from the debt's carrying amount and amortize (ASC 835-30) |
 | Costs to issue equity | Reduce equity proceeds per ASC 505 |
 
 ---
@@ -329,7 +330,9 @@ Dr. Goodwill                     $1,000,000
 | Topic | Alternative |
 |-------|-------------|
 | **Goodwill** | Amortize straight-line over 10 years (or less); simplified impairment |
-| **Intangibles** | Subsume certain intangibles (customer-related, noncompete) into goodwill |
+| **Intangibles** | Subsume noncompetes, and customer-related intangibles that cannot be sold or licensed independently, into goodwill (ASU 2014-18). **Requires electing the goodwill alternative** |
+
+Both are also available to not-for-profit entities (ASU 2019-06), not to public business entities.
 
 ### Practical Implications
 
@@ -370,17 +373,19 @@ Disclose nature and amount of adjustments in period recognized.
 3. **Contingent consideration** — Not remeasuring liability-classified amounts
 4. **Transaction costs** — Capitalizing instead of expensing
 5. **Measurement period** — Adjusting for events after acquisition date
-6. **NCI measurement** — Inconsistent application of election
+6. **NCI measurement** — Using the proportionate share method, which US GAAP does not allow
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 805](https://asc.fasb.org/)
-- [KPMG: Handbook—Business Combinations](https://frv.kpmg.us/)
-- [PwC: Business Combinations and Noncontrolling Interests Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Accounting for Business Combinations](https://www.iasplus.com/en-us)
-- [EY: Business Combinations Guide](https://www.ey.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Business Combinations
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Business Combinations and Noncontrolling Interests Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Accounting for Business Combinations
+- [EY](https://www.ey.com/) — search for: Business Combinations Guide
 
 ---
 

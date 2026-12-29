@@ -6,7 +6,7 @@
 
 ASC 948 provides industry-specific guidance for mortgage banking activities, addressing the accounting for mortgage loan origination, acquisition, sale, and servicing. This guidance is critical for understanding the complex economics of the mortgage industry.
 
-> **Core Principle:** Mortgage bankers must properly account for loans held for sale at fair value or lower of cost or fair value, and recognize servicing rights as assets when retained in loan sales.
+> **Core Principle (paraphrased):** Mortgage bankers must properly account for loans held for sale at fair value or lower of cost or fair value, and recognize servicing rights as assets when retained in loan sales.
 
 ---
 
@@ -52,7 +52,7 @@ ASC 948 provides industry-specific guidance for mortgage banking activities, add
 
 | Classification | Fee/Cost Treatment |
 |----------------|-------------------|
-| Held for sale | Include in loan basis |
+| Held for sale | Include in loan basis until sale (recognize immediately if the fair value option is elected) |
 | Held for investment | Defer, amortize over loan life |
 
 ---
@@ -200,8 +200,7 @@ Dr. Loss on MSR Valuation               $40,000
 ### When Recognized
 
 **Recognize liability when:**
-- Servicing fee is less than adequate compensation
-- Servicing acquired at above-market terms
+- Benefits of servicing are not expected to adequately compensate the servicer for performing it
 
 ### Measurement
 
@@ -219,12 +218,12 @@ Same options as servicing assets:
 
 | Classification | Treatment |
 |----------------|-----------|
-| Derivative (ASC 815) | Fair value, changes in earnings |
-| Loan commitment | Generally not a derivative |
+| Commitment to originate a mortgage loan that will be **held for sale** | Derivative for the issuer (ASC 815-10-15-71): fair value, changes in earnings |
+| Commitment to originate a loan that will be **held for investment** | Generally outside derivative accounting; follow loan commitment fee guidance (ASC 310-20) |
 
 ### IRLC as Derivative
 
-When IRLC meets derivative definition:
+When the loan will be held for sale:
 ```
 Dr. IRLC Asset                          $10,000
     Cr. Gain on IRLC                           $10,000
@@ -379,7 +378,8 @@ Dr. Loss on MSR Valuation                $50,000
 
 - Loans held for investment subject to CECL
 - Loans held for sale generally excluded
-- Transfer between categories triggers recognition
+- On transfer from held for sale to held for investment, record the loan at amortized cost and recognize an allowance for credit losses
+- ASU 2025-08 extends the gross-up method to purchased seasoned loans (annual periods beginning after December 15, 2026)
 
 ### Interest Rate Environment
 
@@ -391,10 +391,12 @@ Dr. Loss on MSR Valuation                $50,000
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 948](https://asc.fasb.org/)
 - [Mortgage Bankers Association](https://www.mba.org/)
-- [AICPA Depository and Lending Guide](https://www.aicpa.org/)
-- [KPMG: Banking Handbook](https://frv.kpmg.us/)
+- [AICPA](https://www.aicpa.org/) — search for: Depository and Lending Guide
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Banking Handbook
 
 ---
 

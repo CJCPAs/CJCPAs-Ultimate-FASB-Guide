@@ -6,8 +6,8 @@
 
 ASC 730 establishes the accounting for research and development (R&D) costs. The fundamental principle is that R&D costs are expensed as incurred due to the uncertainty of future benefits. This topic covers what constitutes R&D, how to account for various types of R&D costs, and special considerations for arrangements with third parties.
 
-**Core Principle:**
-> "Research and development costs shall be charged to expense when incurred, except for certain software development costs and acquired R&D in business combinations."
+**Core Principle (paraphrased):**
+> Research and development costs shall be charged to expense when incurred, except for certain software development costs and acquired R&D in business combinations.
 
 ---
 
@@ -88,7 +88,7 @@ Dr. R&D Expense                      $500,000
 | **Equipment with alternative future use** | Capitalize, depreciate over useful life |
 | **Acquired R&D in business combination** | Capitalize as intangible (ASC 805) |
 | **Software development (ASC 985-20)** | Capitalize after technological feasibility |
-| **Internal-use software (ASC 350-40)** | Capitalize during application development |
+| **Internal-use software (ASC 350-40)** | Capitalize during application development (test changes under ASU 2025-06; see below) |
 
 ---
 
@@ -146,6 +146,8 @@ Dr. R&D Expense—Benefits              $75,000
 Dr. R&D Expense—Contract Services    $100,000
     Cr. Accounts Payable                     $100,000
 ```
+
+**Nonrefundable advance payments** for goods or services to be used in future R&D are deferred and expensed as the goods are delivered or the services are performed (ASC 730-20), not when paid.
 
 ### Indirect Costs
 
@@ -220,9 +222,11 @@ Dr. R&D Expense                       $60,000
 
 **Annual Depreciation (Years 3-5):**
 ```
-Dr. Depreciation Expense              $60,000
+Dr. Depreciation (Production Overhead) $60,000
     Cr. Accumulated Depreciation              $60,000
 ```
+
+Production depreciation goes into inventory cost under ASC 330 and reaches expense through cost of goods sold.
 
 ---
 
@@ -238,6 +242,8 @@ When R&D assets are acquired in a business combination:
 | **After acquisition** | Continue to expense R&D costs |
 | **Upon completion** | Reclassify and begin amortization |
 | **If abandoned** | Write off IPR&D |
+
+> **Asset acquisitions are different.** If the acquired set is **not a business**, IPR&D with no alternative future use is **expensed** at acquisition (ASC 730-10-25-2). Only a business combination produces an IPR&D asset.
 
 ### Journal Entry—Acquisition
 
@@ -279,8 +285,9 @@ Dr. Developed Technology           $5,000,000
 ### Repayment Obligations
 
 If entity must repay funding:
-- Recognize as liability (not R&D expense)
-- Expense when obligation relieved
+- Recognize the funding received as a liability
+- Continue to expense the R&D costs as incurred
+- If the obligation is later relieved, derecognize the liability and recognize the effect in income
 
 **Funding Received with Repayment Obligation:**
 ```
@@ -288,13 +295,13 @@ Dr. Cash                           $1,000,000
     Cr. Liability—R&D Funding              $1,000,000
 ```
 
-**If Repayment Condition Met:**
+**If Repayment Is Required:**
 ```
 Dr. Liability—R&D Funding          $1,000,000
     Cr. Cash                               $1,000,000
 ```
 
-**If Repayment Condition NOT Met:**
+**If the Repayment Obligation Is Relieved:**
 ```
 Dr. Liability—R&D Funding          $1,000,000
     Cr. R&D Revenue/Expense Offset         $1,000,000
@@ -319,6 +326,8 @@ Dr. Liability—R&D Funding          $1,000,000
 | **Preliminary project stage** | Expense |
 | **Application development stage** | Capitalize |
 | **Post-implementation stage** | Expense |
+
+**ASU 2025-06 replaces these stages.** Capitalization will begin when management has authorized and committed to funding the project and completion for the intended use is probable; significant development uncertainty prevents capitalization. Effective for all entities for annual periods beginning after December 15, 2027 (interim periods within those years), with early adoption permitted at the start of an annual period. [ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf)
 
 ---
 
@@ -360,9 +369,9 @@ tested annually for impairment.
 | Issue | Consideration |
 |-------|---------------|
 | **Definition of R&D** | Clearly distinguish from production |
-| **Owner time** | Value if performing R&D |
-| **Government grants** | May offset R&D costs |
-| **Tax credits** | R&D credit separate from GAAP |
+| **Owner time** | Include compensation actually paid for R&D work; document the time |
+| **Government grants** | GAAP model arrives with ASU 2025-10 (ASC 832), effective for private companies for annual periods beginning after December 15, 2029; until then, disclose the policy applied by analogy |
+| **Tax** | R&D credit is accounted for under ASC 740. Book expense and tax treatment of research costs (IRC §174 and §174A) can differ and create deferred taxes |
 
 ### Documentation
 
@@ -429,21 +438,23 @@ Exception: Alternative future use for assets?
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2018-15** | Cloud Computing | Implementation costs |
-| **ASU 2017-04** | Goodwill Impairment | May affect IPR&D |
-| **ASU 2014-18** | Business Combinations | IPR&D accounting |
+| **[ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf)** | Internal-Use Software | Removes project stages; annual periods beginning after 12/15/2027, all entities |
+| **[ASU 2025-10](https://storage.fasb.org/ASU%202025-10.pdf)** | Government Grants (ASC 832) | Recognition model for grants; annual periods beginning after 12/15/2028 (PBEs) or 12/15/2029 (all others) |
+| **ASU 2018-15** | Cloud Computing | Implementation costs of hosting arrangements that are service contracts |
+| **ASU 2017-01** | Definition of a Business | More deals are asset acquisitions, where IPR&D is expensed |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 730](https://asc.fasb.org/)
 - [FASB ASC 985-20 (Software—External)](https://asc.fasb.org/)
 - [FASB ASC 350-40 (Software—Internal)](https://asc.fasb.org/)
-- [IRS R&D Tax Credit Guidance](https://www.irs.gov/)
-- [KPMG: Handbook—R&D Costs](https://frv.kpmg.us/)
-- [PwC: Technology Industry Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to R&D Costs](https://www.iasplus.com/en-us)
+- [IRS](https://www.irs.gov/) — search for: R&D Tax Credit Guidance
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: R&D Costs
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Technology Industry Guide
 
 ---
 

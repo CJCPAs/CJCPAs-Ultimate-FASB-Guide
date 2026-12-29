@@ -16,7 +16,7 @@ The 300 series covers accounting for assets including receivables, inventory, in
 | [ASC 326](asc-326-credit-losses.md) | **Credit Losses (CECL)** | Current expected credit loss model |
 | [ASC 330](asc-330-inventory.md) | **Inventory** | Cost methods, LCM/NRV |
 | ASC 340 | Other Assets and Deferred Costs | Prepaids, deferred charges |
-| [ASC 350](asc-350-intangibles-goodwill.md) | **Intangibles—Goodwill and Other** | Goodwill impairment, amortization |
+| [ASC 350](asc-350-intangibles-goodwill.md) | **Intangibles—Goodwill and Other** | Goodwill impairment, amortization, internal-use software (350-40), crypto assets (350-60) |
 | [ASC 360](asc-360-ppe.md) | **Property, Plant, and Equipment** | Depreciation, impairment |
 
 ---
@@ -34,9 +34,10 @@ See detailed guide: [ASC 326: Credit Losses (CECL)](asc-326-credit-losses.md)
 The Current Expected Credit Loss (CECL) model requires entities to recognize lifetime expected credit losses immediately rather than waiting for a loss to be probable (incurred loss model).
 
 **Scope:**
-- Financial assets measured at amortized cost (loans, receivables, HTM securities)
+- Financial assets measured at amortized cost (loans, trade receivables, HTM securities) and ASC 606 contract assets
 - Off-balance sheet credit exposures (loan commitments, guarantees)
-- Net investments in leases (lessor)
+- Net investments in sales-type and direct financing leases (lessor); **not** operating lease receivables
+- **Not** loans and receivables between entities under common control
 
 **Key Principles:**
 1. Measure expected credit losses on a collective (pool) basis when similar risk characteristics exist
@@ -48,8 +49,11 @@ The Current Expected Credit Loss (CECL) model requires entities to recognize lif
 | Entity Type | Effective Date |
 |-------------|----------------|
 | SEC filers (excluding SRCs) | Fiscal years beginning after 12/15/2019 |
-| All other public entities | Fiscal years beginning after 12/15/2020 |
-| Private companies & nonprofits | Fiscal years beginning after 12/15/2022 |
+| All other entities (SRCs, other public, private, nonprofit) | Fiscal years beginning after 12/15/2022 |
+
+All entities are now past adoption. SRC = smaller reporting company. ASU 2019-10 moved every entity other than larger SEC filers to the later date.
+
+**New in 2026:** [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf) lets entities skip forecasting for *current* accounts receivable and *current* contract assets. See [ASC 326](asc-326-credit-losses.md#asu-2025-05-relief-for-current-receivables-and-contract-assets).
 
 ---
 
@@ -84,14 +88,15 @@ See detailed guide: [ASC 350: Intangibles—Goodwill and Other](asc-350-intangib
 
 **Goodwill Impairment Testing:**
 
-**For Public Business Entities:**
+**For Public Business Entities (and Others Not Electing the Alternative):**
+- Test at least annually, and between annual tests if a triggering event occurs
 - One-step quantitative test: Compare fair value of reporting unit to carrying amount
 - If carrying amount exceeds fair value, recognize impairment (limited to goodwill balance)
 - Optional qualitative assessment first
 
-**For Private Companies (PCC Alternative):**
+**For Private Companies and Not-for-Profits (Accounting Alternative):**
 - Can elect to amortize goodwill straight-line over 10 years (or less if appropriate)
-- Simplified impairment test: Only test when triggering event occurs
+- Simplified impairment test: Only test when triggering event occurs, at the entity level or reporting unit level (policy choice)
 
 **Indefinite-Lived Intangibles:**
 - Not amortized
@@ -112,7 +117,7 @@ See detailed guide: [ASC 360: Property, Plant, and Equipment](asc-360-ppe.md)
 **Impairment Testing (Asset Groups):**
 - Test when events indicate carrying amount may not be recoverable
 - Step 1: Recoverability test (compare carrying amount to undiscounted cash flows)
-- Step 2: If not recoverable, measure impairment (carrying amount vs. fair value)
+- Step 2: If not recoverable, impairment loss = carrying amount minus fair value
 
 **Assets Held for Sale:**
 - Classify separately on balance sheet
@@ -121,12 +126,22 @@ See detailed guide: [ASC 360: Property, Plant, and Equipment](asc-360-ppe.md)
 
 ---
 
-## Recent Updates (2024-2025)
+## Recent Updates (2021-2026)
+
+All ASUs since 2022 are in the [ASU Effective Date Tracker](../asu-effective-dates.md).
+
+Dates are for annual periods *beginning after* the date shown and are the same for public and private entities unless noted.
 
 | ASU | Topic | Effective Date | Summary |
 |-----|-------|----------------|---------|
-| ASU 2021-03 | Intangible Assets—Triggering Event | Various | Simplified triggering event assessment for private companies |
-| ASU 2019-10 | CECL Effective Dates | Varies | Extended effective dates for smaller entities |
+| ASU 2025-08 | 326 Purchased Loans | 12/15/2026 | Extends the gross-up method to purchased seasoned loans (not credit cards) |
+| [ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf) | 350-40 Internal-Use Software | 12/15/2027 | Removes project stages; capitalize once funding is authorized and committed and completion is probable |
+| [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf) | 326 Current Receivables and Contract Assets | 12/15/2025 | Optional expedient (all entities) and subsequent-collections election (entities other than public business entities) |
+| [ASU 2023-08](https://storage.fasb.org/ASU%202023-08.pdf) | 350-60 Crypto Assets | 12/15/2024 | In-scope crypto assets at fair value through net income |
+| [ASU 2022-02](https://storage.fasb.org/ASU%202022-02.pdf) | 326 / 310 Loan Modifications | 12/15/2022 (with CECL) | Ends troubled debt restructuring accounting for **creditors** only |
+| [ASU 2021-03](https://storage.fasb.org/ASU%202021-03.pdf) | 350-20 Goodwill Triggering Events | 12/15/2019 (elective) | Private companies and not-for-profits may evaluate goodwill triggering events only at each reporting date |
+
+Source for dates: [FASB effective dates](https://www.fasb.org/standards/accounting-standard-updated-effective-date).
 
 ---
 
@@ -144,13 +159,20 @@ Dr. Loss on Inventory Write-Down    $15,000
 
 ### Goodwill Impairment (Private Company)
 
-**Scenario:** Private company adopted PCC alternative. Goodwill of $500,000, amortizing over 10 years. Triggering event occurs in Year 3.
+**Scenario:** Private company adopted PCC alternative. Goodwill of $500,000, amortizing over 10 years. Triggering event occurs at the end of Year 3, when the entity's fair value is $60,000 below its carrying amount.
 
 **Annual Amortization:**
 ```
 Dr. Amortization Expense            $50,000
     Cr. Accumulated Amortization            $50,000
 ```
+
+**Impairment at End of Year 3:** Carrying amount of goodwill is $350,000 ($500,000 − 3 × $50,000). The loss is the $60,000 shortfall, limited to the $350,000 goodwill balance.
+```
+Dr. Goodwill Impairment Loss        $60,000
+    Cr. Goodwill                            $60,000
+```
+Amortize the remaining $290,000 over the remaining 7 years ($41,429 per year).
 
 ---
 
@@ -159,8 +181,8 @@ Dr. Amortization Expense            $50,000
 | Topic | PCC Alternative |
 |-------|-----------------|
 | Goodwill | Amortize over 10 years, simplified impairment |
-| Identifiable Intangibles | Subsume certain intangibles into goodwill |
-| CECL | Extended effective date (2023); practical expedients |
+| Identifiable Intangibles | Subsume certain intangibles into goodwill (ASU 2014-18; requires also electing the goodwill alternative) |
+| CECL | Subsequent-collections election for current receivables and contract assets, if the ASU 2025-05 expedient is elected |
 
 ---
 
@@ -175,11 +197,13 @@ Dr. Amortization Expense            $50,000
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 300 Topics](https://asc.fasb.org/)
-- [AICPA CECL Practice Aid](https://www.aicpa.org/)
-- [KPMG: Handbook—Credit Impairment](https://frv.kpmg.us/)
-- [EY: CECL Adoption Guide](https://www.ey.com/)
-- [Deloitte: A Roadmap to Accounting for Credit Losses](https://www.iasplus.com/en-us)
+- [AICPA](https://www.aicpa.org/) — search for: Credit losses
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Credit Impairment
+- [EY](https://www.ey.com/) — search for: CECL Adoption
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Credit Losses
 
 ---
 

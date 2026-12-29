@@ -4,10 +4,12 @@
 
 ## Overview
 
-ASC 985 provides guidance on accounting for costs of computer software developed or obtained for internal use and the sale, lease, or licensing of computer software. The standard has been significantly impacted by ASC 606 for revenue recognition, with ASC 985-20 (costs of software sold/licensed) and ASC 350-40 (internal-use software) providing cost accounting guidance.
+ASC 985 covers costs of software to be sold, leased, or otherwise marketed (ASC 985-20). Costs of **internal-use** software, including most software used to deliver SaaS, are in ASC 350-40, which this page also covers. Software revenue follows ASC 606.
 
-**Core Principle:**
-> "Costs of developing software for sale should be capitalized after technological feasibility is established, while internal-use software costs should be capitalized during the application development stage."
+> **Change ahead:** [ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf) removes the project-stage model from ASC 350-40. It is effective for **all entities** for annual periods beginning after December 15, 2027, and interim periods within them. Early adoption is permitted as of the beginning of an annual period. The stage-based guidance below applies until you adopt it. ASC 985-20 keeps its technological feasibility model.
+
+**Core Principle (summary, not a quotation):**
+> Costs of developing software for sale should be capitalized after technological feasibility is established, while internal-use software costs should be capitalized during the application development stage (until ASU 2025-06 is adopted).
 
 ---
 
@@ -19,12 +21,12 @@ ASC 985 provides guidance on accounting for costs of computer software developed
 - Software developed for sale, lease, or licensing
 - Purchased software for resale
 - Software components of products
-- Cloud-based software sold to customers
+- Hosted software **only if** the customer can take possession without significant penalty and could feasibly run it on its own (or a third party's) hardware
 
 **Does NOT Apply To:**
-- Internal-use software (ASC 350-40)
+- Internal-use software (ASC 350-40), which includes most SaaS platforms
 - Software developed under contract for others
-- Website development costs (ASC 350-50)
+- Website development costs (ASC 350-50; ASU 2025-06 folds website guidance into ASC 350-40)
 
 ### ASC 350-40 (Internal-Use Software)
 
@@ -115,7 +117,7 @@ Dr. Impairment Loss—Software            $XXX
 
 ## Internal-Use Software (ASC 350-40)
 
-### Development Stage Model
+### Development Stage Model (Before ASU 2025-06)
 
 | Stage | Treatment | Examples |
 |-------|-----------|----------|
@@ -131,14 +133,14 @@ Dr. Impairment Loss—Software            $XXX
 | Payroll costs for employees directly involved |
 | Interest costs during development (if applicable) |
 | Testing and quality assurance during development |
-| Data conversion costs for new system |
+| Software developed or obtained to convert old data |
 
 ### Costs to Expense
 
 | Expense |
 |---------|
 | Training costs |
-| Data conversion for ongoing operations |
+| Data conversion itself (purging, cleansing, reconciling, creating, or migrating data), including for a new system |
 | General and administrative overhead |
 | Maintenance and minor enhancements |
 | Preliminary project stage activities |
@@ -149,6 +151,15 @@ Dr. Impairment Loss—Software            $XXX
 Dr. Internal-Use Software               $XXX
     Cr. Cash/Accounts Payable                  $XXX
 ```
+
+### After Adopting ASU 2025-06
+
+Stages no longer matter. Start capitalizing when both are met:
+
+1. Management has authorized and committed to funding the project
+2. It is probable the project will be completed and the software used as intended
+
+Significant uncertainty in the development activities (for example, unproven novel functionality, or performance requirements that are not yet settled) means the second test is not met. Which costs qualify, including the treatment of training and data conversion, is largely unchanged. Transition options are set out in the ASU; read it before choosing one.
 
 ### Upgrades and Enhancements
 
@@ -334,7 +345,7 @@ Dr. Cost of Sales                       $260,000
 - Company implements new ERP system
 - Preliminary stage (vendor selection): $50,000
 - Application development (configuration): $800,000
-- Data conversion (one-time): $100,000
+- Data conversion (one-time data cleansing and migration): $100,000
 - Training: $75,000
 - Post-implementation support: $40,000
 - Go-live date: January 1
@@ -343,24 +354,24 @@ Dr. Cost of Sales                       $260,000
 **Capitalize:**
 ```
 Application development:       $800,000
-Data conversion (new system):  $100,000
-Total capitalized:            $900,000
+Total capitalized:            $800,000
 ```
 
 **Expense:**
 ```
 Preliminary stage:            $50,000
+Data conversion:             $100,000
 Training:                     $75,000
 Post-implementation:          $40,000
-Total expensed:              $165,000
+Total expensed:              $265,000
 ```
 
 **Annual Amortization:**
 ```
-$900,000 ÷ 7 years = $128,571
+$800,000 ÷ 7 years = $114,286
 
-Dr. Amortization Expense                $128,571
-    Cr. Accumulated Amortization              $128,571
+Dr. Amortization Expense                $114,286
+    Cr. Accumulated Amortization              $114,286
 ```
 
 ---
@@ -380,23 +391,23 @@ Dr. Amortization Expense                $128,571
 **Capitalize (as prepaid):**
 ```
 Configuration and integration: $180,000
-Data migration:                $45,000
-Total capitalized:            $225,000
+Total capitalized:            $180,000
 ```
 
 **Expense:**
 ```
 Preliminary project:          $25,000
 Training:                     $30,000
-Total expensed:              $55,000
+Data migration:               $45,000
+Total expensed:             $100,000
 ```
 
 **Amortization (annual):**
 ```
-$225,000 ÷ 3 years = $75,000
+$180,000 ÷ 3 years = $60,000
 
-Dr. Operating Expense (same line as SaaS fees)  $75,000
-    Cr. Prepaid Implementation Costs                   $75,000
+Dr. Operating Expense (same line as SaaS fees)  $60,000
+    Cr. Prepaid Implementation Costs                   $60,000
 ```
 
 ---
@@ -415,8 +426,8 @@ Dr. Operating Expense (same line as SaaS fees)  $75,000
 
 | Element | Distinct? | Recognition |
 |---------|-----------|-------------|
-| Software license | Yes | Point-in-time |
-| Implementation | No (integrated) | Combined with license |
+| Software license | No (implementation significantly customizes it) | Combined with implementation |
+| Implementation | No (integrated) | Combined with license; over the implementation period if an ASC 606-10-25-27 criterion is met, otherwise at completion |
 | PCS | Yes | Over 2 years |
 
 **Allocation:**
@@ -431,7 +442,7 @@ PCS: $1,000,000 × ($200,000 ÷ $1,050,000) = $190,476
 
 **Journal Entries:**
 
-*At delivery (license + implementation):*
+*License + implementation (cumulative amount once implementation is complete; recognize progressively if the over-time criteria are met):*
 ```
 Dr. Accounts Receivable                 $809,524
     Cr. Software Revenue                      $809,524
@@ -439,8 +450,8 @@ Dr. Accounts Receivable                 $809,524
 
 *Monthly PCS recognition:*
 ```
-Dr. Accounts Receivable                 $7,936
-    Cr. PCS Revenue                           $7,936
+Dr. Accounts Receivable                 $7,937
+    Cr. PCS Revenue                           $7,937
     ($190,476 ÷ 24 months)
 ```
 
@@ -518,16 +529,20 @@ Private companies should consider:
 | Approach | Consideration |
 |----------|---------------|
 | Expense all development | Simplicity (if immaterial) |
-| Shorter useful lives | Conservative, less tracking |
+| Useful life | Must reflect management's actual estimate; do not shorten it just to be conservative |
 | Detailed tracking | Required for significant investments |
 
 ---
 
 ## Recent Developments
 
+### ASU 2025-06 (Internal-Use Software)
+
+Issued September 2025 to fit iterative development. See [After Adopting ASU 2025-06](#after-adopting-asu-2025-06) for the new capitalization test and the effective date in the Overview.
+
 ### Agile Development
 
-Traditional technological feasibility model challenging for agile:
+Technological feasibility (ASC 985-20) is hard to pinpoint in agile projects:
 - Continuous development cycles
 - Minimum viable product approach
 - Consider working model criterion
@@ -544,11 +559,13 @@ Traditional technological feasibility model challenging for agile:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 985-20](https://asc.fasb.org/)
 - [FASB ASC 350-40](https://asc.fasb.org/)
-- [AICPA Software Revenue Recognition Guide](https://www.aicpa.org/)
-- [PwC: Software Revenue Recognition Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Software Revenue Recognition](https://www.iasplus.com/en-us)
+- [AICPA](https://www.aicpa.org/) — search for: Software Revenue Recognition Guide
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Software Revenue Recognition Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Software Revenue Recognition
 
 ---
 

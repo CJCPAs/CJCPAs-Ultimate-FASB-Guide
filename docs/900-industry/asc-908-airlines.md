@@ -6,7 +6,7 @@
 
 ASC 908 provides industry-specific guidance for airlines, addressing unique accounting issues including frequent flyer programs, aircraft acquisition and disposition, maintenance costs, and passenger revenue recognition. The airline industry has complex economics requiring specialized accounting treatment.
 
-> **Core Principle:** Airline accounting must address the unique challenges of deferred revenue from loyalty programs, high-value long-lived assets, and complex maintenance arrangements.
+> **Core Principle (paraphrased):** Airline accounting must address the unique challenges of deferred revenue from loyalty programs, high-value long-lived assets, and complex maintenance arrangements.
 
 ---
 
@@ -83,8 +83,8 @@ Airlines award miles/points to customers that can be redeemed for flights or oth
 ### Accounting Treatment (ASC 606)
 
 **Two Components:**
-1. **Deferred revenue** for miles earned from flights
-2. **Marketing expense** for miles earned from partners
+1. **Miles earned on flights:** a separate performance obligation; defer the allocated revenue until miles are redeemed (or expected to expire)
+2. **Miles sold to partners:** split the cash received between future travel (deferred) and marketing or other services (recognized as provided)
 
 ### Miles Earned on Flights
 
@@ -184,8 +184,10 @@ Major overhauls required by regulation every 6-10 years.
 |--------|-------------|
 | **Capitalize & depreciate** | Capitalize cost, depreciate to next overhaul |
 | **Deferral method** | Similar to capitalize |
-| **Direct expense** | Expense as incurred (rare) |
+| **Direct expense** | Expense as incurred (permitted and widely used) |
 | **Built-in overhaul** | Separate component at acquisition |
+
+**Not permitted:** accruing planned major maintenance in advance of the work.
 
 ### Capitalize and Depreciate Approach
 
@@ -215,6 +217,8 @@ Dr. Maintenance Expense                  $200,000
 
 ### Maintenance Reserves (Leased Aircraft)
 
+Record a deposit only to the extent it is probable the lessor will return it as reimbursement for maintenance. If part of the reserve is unlikely to be recovered, expense that part.
+
 **Monthly reserve payment:**
 ```
 Dr. Maintenance Deposit                  $50,000
@@ -233,10 +237,12 @@ Dr. Maintenance Expense                  $600,000
 
 ### Classification Under ASC 842
 
-Most aircraft leases are **finance leases** for lessees due to:
-- Long lease terms
-- Specialized nature of asset
-- High value
+Aircraft leases can be **operating or finance leases**. Apply the ASC 842 classification tests to each lease; high value alone does not make it a finance lease. Pay particular attention to:
+- Lease term compared with the aircraft's remaining economic life
+- Present value of payments compared with fair value
+- Purchase options, transfer of title, and whether the asset has an alternative use to the lessor
+
+Both types put a right-of-use asset and lease liability on the balance sheet.
 
 ### Sale-Leaseback Transactions
 
@@ -244,7 +250,7 @@ Common in airline industry for financing:
 
 **If qualifies as sale:**
 - Derecognize aircraft
-- Recognize gain/loss (limited by ASC 842)
+- Recognize the full gain/loss at the sale date, adjusted if the price or rents are off-market (ASC 842-40)
 - Record right-of-use asset and lease liability
 
 **If financing:**
@@ -259,8 +265,8 @@ Common in airline industry for financing:
 
 | Revenue Stream | Recognition |
 |----------------|-------------|
-| Baggage fees | When service provided |
-| Change fees | When processed |
+| Baggage fees | When the flight occurs |
+| Change fees | When the flight occurs (not distinct from travel; a contract modification) |
 | Seat selection | When flight occurs |
 | In-flight sales | When delivered |
 | Cargo | When transported |
@@ -286,13 +292,15 @@ Airlines hedge fuel costs using:
 
 **Cash flow hedge of forecasted fuel purchases:**
 
+> ASU 2025-09 makes targeted hedge accounting changes, including for forecasted purchases of nonfinancial assets. Effective for annual periods beginning after December 15, 2026 (public business entities) or December 15, 2027 (all others); early adoption permitted.
+
 **Hedge gain in OCI:**
 ```
 Dr. Derivative Asset                     $500,000
     Cr. OCI—Fuel Hedge Gain                     $500,000
 ```
 
-**Reclassify when fuel purchased:**
+**Reclassify when the hedged fuel is used (affects earnings):**
 ```
 Dr. OCI—Fuel Hedge Gain                 $500,000
     Cr. Fuel Expense                            $500,000
@@ -378,10 +386,12 @@ Dr. Frequent Flyer Deferred Revenue      $15
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 908](https://asc.fasb.org/)
-- [AICPA Airline Industry Guide](https://www.aicpa.org/)
-- [IATA Accounting Guidance](https://www.iata.org/)
-- [SEC Industry Guides](https://www.sec.gov/)
+- [AICPA](https://www.aicpa.org/) — search for: Airline Industry Guide
+- [IATA](https://www.iata.org/) — search for: Accounting Guidance
+- [SEC](https://www.sec.gov/) — search for: Industry Guides
 
 ---
 

@@ -6,8 +6,8 @@
 
 ASC 810 provides guidance on when a reporting entity should consolidate another entity in its financial statements. It establishes two primary consolidation models: the Variable Interest Entity (VIE) model and the Voting Interest Entity model.
 
-**Core Principle:**
-> "A reporting entity with a controlling financial interest in another entity should consolidate that entity."
+**Core Principle (paraphrased):**
+> A reporting entity with a controlling financial interest in another entity should consolidate that entity.
 
 ---
 
@@ -62,12 +62,12 @@ A legal entity that has **ANY** of the following characteristics:
 |----------------|-------------|
 | **Insufficient equity** | Equity investment at risk is insufficient to finance activities without additional subordinated financial support |
 | **Lack of control** | Equity holders as a group lack power to direct activities that most significantly impact economic performance |
-| **Non-proportionate economics** | Equity holders don't receive returns proportionate to voting rights (e.g., through special agreements) |
-| **Lack of risk** | Equity holders don't absorb expected losses proportionate to their interests |
+| **Lack of loss exposure or upside** | Equity holders are shielded from expected losses (e.g., by a guarantee) or their residual returns are capped |
+| **Non-substantive voting rights** | Some investors' voting rights are disproportionate to their economics **and** substantially all activities involve or are conducted for an investor with disproportionately few votes |
 
 ### Equity Sufficiency Test
 
-**Generally:** Equity < 10% of total assets = Rebuttable presumption of insufficient equity
+**Generally:** Equity < 10% of total assets = Rebuttable presumption of insufficient equity. The reverse is not true: 10% or more is **not** a safe harbor, and sufficiency must still be demonstrated.
 
 **Factors to consider:**
 - Entity's activities and assets
@@ -81,12 +81,12 @@ A legal entity that has **ANY** of the following characteristics:
 
 | Variable Interests | Not Variable Interests |
 |-------------------|------------------------|
-| Equity investments | Fixed-rate debt (generally) |
-| Subordinated debt | Trade payables/receivables at market |
+| Equity investments | The entity's own operating assets |
+| Debt the entity owes, especially subordinated (absorbs credit risk) | Trade payables/receivables at market |
 | Guarantees | Operating leases at market |
 | Certain service contracts | Fixed-price service contracts |
 | Residual value guarantees | Typical employee relationships |
-| Most derivatives with entity | Government grants |
+| Certain derivatives with entity (many plain swaps create, rather than absorb, variability) | |
 
 ### Primary Beneficiary Determination
 
@@ -113,11 +113,13 @@ The primary beneficiary is the party that has **BOTH**:
 If power is shared among multiple parties and both have economics:
 - Determine if a single party has power
 - Consider substantive participating rights
-- If no single party → No primary beneficiary
+- If no single party → No primary beneficiary, unless the parties are related: a related party group with both characteristics needs further analysis
 
 ### Reconsideration Events
 
-Reassess VIE status and primary beneficiary upon:
+**Primary beneficiary:** Reassess continuously, every reporting period.
+
+**VIE status:** Reassess only upon events such as:
 - Changes in governing documents or contracts
 - Changes in equity investment
 - Changes in relationships between variable interest holders
@@ -152,11 +154,12 @@ Rights that allow minority to participate in significant financial and operating
 
 ### Limited Partnerships
 
-**Special Rules:**
-- General partner presumed to control limited partnership
-- Presumption may be overcome if limited partners have substantive:
-  - Kick-out rights (can remove GP without cause), OR
+**Special Rules (after ASU 2015-02):**
+- The old presumption that the general partner controls a limited partnership was **eliminated**
+- A limited partnership (or similar entity) is a **VIE** unless limited partners with at-risk equity have substantive:
+  - Kick-out rights (a simple majority or less can remove the GP without cause), OR
   - Participating rights
+- If it is not a VIE, a limited partner holding a majority of the kick-out rights generally consolidates; the GP generally does not
 
 ---
 
@@ -167,7 +170,7 @@ Rights that allow minority to participate in significant financial and operating
 **At Acquisition Date:**
 
 1. Measure identifiable assets and liabilities at fair value
-2. Measure noncontrolling interest (NCI) at fair value or proportionate share
+2. Measure noncontrolling interest (NCI) at fair value
 3. Calculate goodwill or gain on bargain purchase
 4. Eliminate intercompany investments
 
@@ -222,10 +225,7 @@ Dr. Cost of Goods Sold              $XXX
 
 ### Measurement Options (at acquisition)
 
-| Method | Measurement |
-|--------|-------------|
-| **Fair value** | Full goodwill recognized |
-| **Proportionate share** | NCI at % of identifiable net assets |
+US GAAP requires **fair value** (full goodwill recognized). The proportionate share method is an IFRS choice and is not available under US GAAP.
 
 ### Changes in Parent's Ownership
 
@@ -258,9 +258,9 @@ Dr. Cost of Goods Sold              $XXX
 |-----------|--------|
 | Fair value of consideration received | $XXX |
 | Fair value of retained investment | XXX |
+| Carrying amount of NCI at deconsolidation (including its share of AOCI) | XXX |
 | **Total** | $XXX |
-| Less: Carrying amount of subsidiary's net assets | (XXX) |
-| Less: NCI at deconsolidation | (XXX) |
+| Less: Carrying amount of 100% of subsidiary's net assets | (XXX) |
 | **Gain (Loss)** | $XXX |
 
 ---
@@ -283,10 +283,10 @@ Dr. Cost of Goods Sold              $XXX
 
 | Characteristic | Analysis |
 |----------------|----------|
-| Insufficient equity? | $1M / $10M = 10% → Borderline |
+| Insufficient equity? | $1M / $10M = 10% → Not presumed insufficient, but not proven sufficient |
 | Equity lacks power? | YES—Company A directs activities |
-| Non-proportionate economics? | YES—Company A has upside through purchase option |
-| Equity lacks risk? | YES—Company A guarantees debt |
+| Equity's returns capped? | YES—investor gets a fixed preferred return; Company A has the upside through its purchase option |
+| Equity shielded from losses? | Analyze—the guarantee protects the lender, not necessarily the investor. One characteristic is enough, so the conclusion does not depend on this one |
 
 **Conclusion:** Entity B is a VIE
 
@@ -373,9 +373,9 @@ Dr. Additional Paid-in Capital      $15,000  (plug)
 |-----------|-------:|
 | Consideration received | $420,000 |
 | Fair value of retained interest | 180,000 |
+| Carrying amount of NCI (none; 100% owned) | 0 |
 | **Total** | **$600,000** |
 | Carrying amount of net assets | (500,000) |
-| NCI | (0) |
 | **Gain on deconsolidation** | **$100,000** |
 
 **Entry:**
@@ -390,24 +390,28 @@ Dr. Investment in Former Subsidiary $180,000
 
 ## Private Company Alternatives
 
-### VIE Simplification (ASU 2014-07)
+### VIE Alternative for Common Control (ASU 2018-17)
 
-Private companies may elect to not apply VIE guidance to:
-- Leasing arrangements with lessor under common control
-- If lessee (private company) and lessor are under common control
-- Substantially all activity is leasing to private company
-- Private company has explicitly guaranteed or provided collateral for lessor's debt
+[ASU 2018-17](https://storage.fasb.org/ASU%202018-17.pdf) replaced the older leasing-only alternative (ASU 2014-07). A private company may elect not to apply VIE guidance to a legal entity when **all** of these are met:
+- The reporting entity and the legal entity are under common control
+- The reporting entity and the legal entity are not under common control of a public business entity
+- The legal entity is not a public business entity
+- The reporting entity does not have a controlling financial interest in the legal entity under the **voting interest** model
+
+It is not limited to leasing, and no guarantee or lease condition applies.
 
 **If Elected:**
-- Use voting interest model instead
-- Additional disclosures required
+- Apply it to **all** qualifying entities under common control (all or nothing)
+- The voting interest model still applies
+- Give enhanced disclosures about involvement with, and exposure to, the entities not evaluated as VIEs
+- Effective for private companies for fiscal years beginning after December 15, 2020
 
-### Common Control Leasing Arrangements
+### Common Control Leasing Arrangements (Most Common Use)
 
 **Practical Impact:**
 - Avoids consolidating common-control lessors
 - Particularly helpful for real estate owned by related parties
-- Must disclose arrangement details
+- Must disclose arrangement details, and evaluate guarantees of the lessor's debt under ASC 460
 
 ---
 
@@ -453,7 +457,7 @@ If VIE assets can only be used to settle VIE obligations:
 - Ignoring related party relationships
 
 ### 3. Ongoing Reassessment
-- Not reassessing upon reconsideration events
+- Not reassessing the primary beneficiary every period, or VIE status upon reconsideration events
 - Missing changes that trigger reassessment
 - Improper documentation of conclusions
 
@@ -474,7 +478,8 @@ If VIE assets can only be used to settle VIE obligations:
 ### VIE Analysis with Related Parties
 
 When determining primary beneficiary, consider:
-- Related parties as a single party
+- Whether a related party group together has both power and economics (then determine whether one member is the primary beneficiary)
+- For decision-maker fees, indirect interests held through related parties under common control are weighed **proportionately** (ASU 2018-17)
 - De facto agents (parties acting on behalf of others)
 - Principal-agent relationships
 
@@ -482,21 +487,23 @@ When determining primary beneficiary, consider:
 
 | Indicator |
 |-----------|
-| Party cannot finance operations without support from decision maker |
-| Decision maker was involved in entity's design |
-| Party received interests as contribution from decision maker |
-| Interests held are disproportionately large relative to services |
+| Party cannot finance its operations without subordinated financial support from the reporting entity |
+| Party received its interests as a contribution or loan from the reporting entity |
+| Party is an officer, employee, or governing board member of the reporting entity |
+| Party cannot sell, transfer, or encumber its interests without the reporting entity's approval |
+| Party has a close business relationship, such as a professional service provider and a significant client |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 810](https://asc.fasb.org/)
-- [KPMG: Handbook—Consolidation](https://frv.kpmg.us/)
-- [PwC: Consolidation and Equity Method of Accounting Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Consolidation](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Consolidation](https://www.ey.com/)
-- [AICPA: VIE Accounting Guide](https://www.aicpa.org/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Consolidation
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Consolidation and Equity Method of Accounting Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Consolidation
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments—Consolidation
 
 ---
 

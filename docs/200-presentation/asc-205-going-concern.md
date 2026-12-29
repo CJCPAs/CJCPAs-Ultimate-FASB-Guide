@@ -4,10 +4,10 @@
 
 ## Overview
 
-ASC 205-40 (formerly ASU 2014-15) provides guidance on management's responsibility to evaluate whether there is substantial doubt about an entity's ability to continue as a going concern and to provide related disclosures. This standard shifted responsibility from auditors to management and established clear criteria for evaluation and disclosure.
+ASC 205-40 (added by ASU 2014-15) provides guidance on management's responsibility to evaluate whether there is substantial doubt about an entity's ability to continue as a going concern and to provide related disclosures. This standard put the evaluation and disclosure duty on management within GAAP itself. Auditors still have their own separate going concern responsibilities under auditing standards.
 
-**Core Principle:**
-> "Management should evaluate whether there are conditions or events that raise substantial doubt about the entity's ability to continue as a going concern within one year after the financial statements are issued."
+**Core Principle (paraphrased):**
+> Management should evaluate whether there are conditions or events that raise substantial doubt about the entity's ability to continue as a going concern within one year after the financial statements are issued (or available to be issued).
 
 ---
 
@@ -22,7 +22,7 @@ ASC 205-40 (formerly ASU 2014-15) provides guidance on management's responsibili
 ### Specific Guidance:
 - ASC 205-40 applies to all entities
 - Additional SEC guidance for public companies
-- PCAOB standards for auditor responsibilities
+- Auditor responsibilities come from PCAOB AS 2415 (issuers) or AU-C 570 (nonissuers), not from ASC 205-40
 
 ---
 
@@ -31,7 +31,7 @@ ASC 205-40 (formerly ASU 2014-15) provides guidance on management's responsibili
 ### Substantial Doubt
 
 **Substantial doubt exists when:**
-Conditions or events, considered in the aggregate, indicate it is **probable** that the entity will be unable to meet its obligations as they become due within one year after the financial statement issuance date.
+Conditions or events, considered in the aggregate, indicate it is **probable** that the entity will be unable to meet its obligations as they become due within one year after the date the financial statements are issued (or available to be issued).
 
 ### Probable
 
@@ -43,8 +43,8 @@ Consistent with ASC 450 (Contingencies):
 
 | Entity Type | Measurement Date |
 |-------------|------------------|
-| **SEC filers** | One year from issuance date |
-| **Non-SEC filers** | One year from date available to be issued |
+| **SEC filers, and conduit bond obligors with publicly traded debt** | One year from issuance date |
+| **All other entities** | One year from date available to be issued |
 
 ---
 
@@ -75,7 +75,7 @@ Consistent with ASC 450 (Contingencies):
 If substantial doubt exists before considering management's plans:
 - Evaluate feasibility and effectiveness of plans
 - Consider only plans that are:
-  - Approved by appropriate level of management
+  - Approved by management or others with authority before the statements are issued (or available to be issued)
   - Probable of being implemented
   - Probable of mitigating the conditions
 
@@ -166,7 +166,7 @@ Will the plan, if implemented, actually alleviate the conditions?
 ### Disclosure Location
 
 - Typically in notes to financial statements
-- May warrant emphasis paragraph in auditor's report
+- If substantial doubt remains, the auditor's report also carries going concern language
 - SEC filings may require MD&A discussion
 
 ---
@@ -187,14 +187,15 @@ Will the plan, if implemented, actually alleviate the conditions?
 - Management's plan: Refinance maturing debt
 - Plan is probable of implementation (commitment letter signed)
 - Plan will alleviate conditions (provides liquidity)
+- The commitment letter alone is not enough: consider its conditions and expiration, and whether the Company can meet the new terms
 
 **Disclosure (Note):**
 
 *Going Concern*
 
-*The Company has experienced recurring losses from operations and has a working capital deficiency of $2.0 million at December 31, 20XX. Additionally, the Company has $5.0 million of debt maturing in August 20XY. These conditions raised substantial doubt about the Company's ability to continue as a going concern.*
+*The Company has experienced recurring losses from operations and has a working capital deficiency of $2.0 million at December 31, 20XX. Additionally, the Company has $5.0 million of debt maturing in August 20XY. These conditions raised substantial doubt about the Company's ability to continue as a going concern before consideration of management's plans.*
 
-*Management has obtained a commitment letter from ABC Bank to refinance the maturing debt with a new 5-year term loan. The refinancing is expected to close in February 20XY. Based on management's plans, the Company believes it will have sufficient liquidity to meet its obligations as they become due over the next twelve months.*
+*Management has obtained a commitment letter from ABC Bank to refinance the maturing debt with a new 5-year term loan. The refinancing is expected to close in February 20XY. Management has concluded that it is probable the refinancing will be completed and will provide sufficient liquidity to meet the Company's obligations as they become due for one year after the date these financial statements are available to be issued, and that substantial doubt has therefore been alleviated.*
 
 ---
 
@@ -260,20 +261,21 @@ Will the plan, if implemented, actually alleviate the conditions?
 
 | Event | Action Required |
 |-------|-----------------|
-| **Annual reporting** | Evaluate at each balance sheet date |
-| **Interim reporting** | Evaluate if conditions change |
-| **Subsequent events** | Consider through issuance date |
+| **Annual reporting** | Evaluate every annual period |
+| **Interim reporting** | Evaluate every interim period for which GAAP statements are prepared (ASC 205-40-50-1), looking one year out from that issuance date |
+| **Subsequent events** | Consider everything known and reasonably knowable at the issuance (or available-to-be-issued) date |
 | **Reissuance** | Re-evaluate if financial statements reissued |
 
 ### Subsequent Events
 
 **Type I (Recognized):**
 - Conditions existing at balance sheet date
-- Consider in going concern evaluation
+- Adjust the financial statements, and consider in the going concern evaluation
 
 **Type II (Non-recognized):**
 - Conditions arising after balance sheet date
-- May require disclosure
+- Do not adjust the financial statements, but **still include in the going concern evaluation**, which is based on what is known at the issuance date
+- May also require subsequent event disclosure (ASC 855)
 
 ---
 
@@ -281,17 +283,13 @@ Will the plan, if implemented, actually alleviate the conditions?
 
 ### When Going Concern Basis Appropriate
 
-Even with substantial doubt, going concern basis usually appropriate:
-- Management believes entity can continue
-- Plans may still be executed
-- Liquidation not imminent
+GAAP keeps the going concern basis, even when substantial doubt exists, **until liquidation is imminent**. Substantial doubt changes disclosure, not the basis of accounting.
 
 ### When Liquidation Basis Required
 
-Apply ASC 205-30 (Liquidation Basis) when:
-- Liquidation is imminent
-- Court-approved liquidation plan
-- Management-approved liquidation plan with no realistic alternative
+Apply ASC 205-30 (Liquidation Basis) when liquidation is imminent, meaning either:
+- A liquidation plan has been approved by those with authority to make it effective, and it is remote that others will block it or that the entity will return from liquidation, or
+- Other forces impose a liquidation plan (for example, involuntary bankruptcy), and it is remote that the entity will return from liquidation
 
 ### Classification Effects
 
@@ -317,8 +315,8 @@ Substantial doubt may affect:
 
 | Situation | Report Impact |
 |-----------|---------------|
-| Substantial doubt alleviated | No modification required |
-| Substantial doubt exists | Emphasis-of-matter paragraph |
+| Substantial doubt alleviated | No going concern modification required; auditor may choose to emphasize the matter |
+| Substantial doubt exists | Going concern section or explanatory paragraph under the applicable auditing standard (AU-C 570 or PCAOB AS 2415). The opinion itself is not modified if disclosure is adequate |
 | Inadequate disclosure | Qualified or adverse opinion |
 | Liquidation appropriate but not used | Adverse opinion |
 
@@ -339,8 +337,8 @@ Substantial doubt may affect:
 
 **Acceptable Mitigation:**
 - Written commitment to provide capital
-- Subordination of related-party debt
-- Personal guarantee of entity debt
+- Subordination or deferral of related-party debt payments due within the evaluation period
+- Personal guarantee of entity debt, **only** if it makes a refinancing or waiver probable (a guarantee by itself does not give the entity cash to pay its obligations)
 
 **Documentation Needed:**
 - Written agreement
@@ -406,10 +404,10 @@ Substantial doubt may affect:
 
 ## Comparison: U.S. GAAP vs. IFRS
 
-| Aspect | U.S. GAAP (ASC 205-40) | IFRS (IAS 1) |
+| Aspect | U.S. GAAP (ASC 205-40) | IFRS (IAS 1; moves to IAS 8 when IFRS 18 takes effect in 2027) |
 |--------|----------------------|--------------|
 | **Who evaluates** | Management | Management |
-| **Time period** | 1 year from issuance | At least 12 months |
+| **Time period** | 1 year from issuance (or available to be issued) | At least 12 months from the end of the reporting period |
 | **Probability threshold** | "Probable" | "Material uncertainty" |
 | **Disclosure trigger** | Substantial doubt | Material uncertainty |
 
@@ -417,11 +415,13 @@ Substantial doubt may affect:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 205-40](https://asc.fasb.org/)
-- [AICPA Going Concern Toolkit](https://www.aicpa.org/)
-- [SEC Staff Guidance on Going Concern](https://www.sec.gov/)
-- [PCAOB AS 2415—Going Concern](https://pcaobus.org/)
-- [Deloitte: A Roadmap to Going Concern](https://www.iasplus.com/en-us)
+- [AICPA](https://www.aicpa.org/) — search for: Going concern
+- [SEC](https://www.sec.gov/) — search for: Going concern
+- [PCAOB](https://pcaobus.org/) — search for: AS 2415—Going Concern
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Going Concern
 
 ---
 

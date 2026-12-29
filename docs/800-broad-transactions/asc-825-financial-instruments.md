@@ -6,8 +6,8 @@
 
 ASC 825 provides guidance on financial instruments, including the fair value option for measuring certain financial assets and liabilities. It also establishes extensive disclosure requirements about fair value and provides guidance on concentrations of credit risk. This topic is central to understanding how entities account for and disclose their financial instrument portfolios.
 
-**Core Principle:**
-> "Financial instruments are contracts that create both a financial asset for one entity and a financial liability or equity instrument for another. Entities may elect fair value measurement for eligible items, with changes recognized in earnings."
+**Core Principle (paraphrased):**
+> Financial instruments include cash, ownership interests in an entity, and contracts to deliver or receive cash or other financial instruments. Entities may elect fair value measurement for eligible items, with changes recognized in earnings.
 
 ---
 
@@ -128,13 +128,13 @@ Disclose the approach used.
 
 | Instrument Type | Topic | Initial | Subsequent | Changes In |
 |-----------------|-------|---------|------------|------------|
-| **Loans receivable** | ASC 310/326 | Fair value | Amortized cost | Earnings (interest) |
+| **Loans receivable (originated)** | ASC 310/326 | Amount funded, adjusted for net deferred fees/costs | Amortized cost less allowance for credit losses | Earnings (interest, credit losses) |
 | **Loans with FVO** | ASC 825 | Fair value | Fair value | Earnings |
-| **HTM debt securities** | ASC 320 | Fair value | Amortized cost | Earnings (interest) |
-| **AFS debt securities** | ASC 320 | Fair value | Fair value | OCI (until sold) |
+| **HTM debt securities** | ASC 320 | Fair value | Amortized cost less allowance for credit losses | Earnings (interest, credit losses) |
+| **AFS debt securities** | ASC 320/326-30 | Fair value | Fair value | OCI (until sold); credit losses in earnings |
 | **Trading securities** | ASC 320 | Fair value | Fair value | Earnings |
 | **Equity securities** | ASC 321 | Fair value | Fair value | Earnings |
-| **Equity—practicability exception** | ASC 321 | Cost | Cost less impairment | Earnings (impairment) |
+| **Equity—practicability exception** | ASC 321 | Cost | Cost less impairment, plus or minus observable price changes for the identical or a similar investment | Earnings |
 | **Derivatives** | ASC 815 | Fair value | Fair value | Earnings or OCI |
 
 ---
@@ -143,21 +143,21 @@ Disclose the approach used.
 
 ### Required Disclosures
 
-**For all financial instruments:**
+**Public business entities only (ASC 825-10-50, as amended by ASU 2016-01):**
 
 | Disclosure | Content |
 |------------|---------|
-| **Fair value** | Fair value of all financial instruments |
+| **Fair value** | Fair value (exit price) of financial instruments measured at amortized cost |
 | **Carrying amount** | Book value for comparison |
 | **Level in hierarchy** | Level 1, 2, or 3 (per ASC 820) |
-| **Methods and assumptions** | How fair value determined |
-| **Changes in methods** | Explanation if methods changed |
+
+ASU 2016-01 removed the requirement for public business entities to disclose the methods and significant assumptions used for instruments carried at amortized cost.
 
 ### Disclosure Exemptions
 
-Certain entities may have reduced requirements:
-- Nonpublic entities have disclosure alternatives
-- Trade receivables/payables at carrying amount if approximately fair value
+- **Entities that are not public business entities** do not have to disclose the fair value of financial instruments measured at amortized cost
+- Trade receivables/payables due within one year, and demand deposits, are exempt for all entities
+- Items actually **measured** at fair value still need the ASC 820 disclosures, whoever the entity is
 
 ---
 
@@ -179,7 +179,7 @@ Certain entities may have reduced requirements:
 
 For liabilities measured under FVO:
 - Disclose changes in fair value attributable to instrument-specific credit risk
-- Present in OCI (not earnings) per ASU 2016-01
+- Present in OCI (not earnings) per ASU 2016-01, and reclassify to earnings if the liability is derecognized
 
 **Journal Entry:**
 ```
@@ -223,13 +223,17 @@ Entities must disclose concentrations of credit risk arising from:
 
 ### General Rule (ASC 210-20)
 
-Offsetting is permitted only when:
-1. Right of setoff exists
-2. Intent to settle net (or simultaneously)
+Offsetting is permitted only when all four conditions are met:
+1. Each of two parties owes the other determinable amounts
+2. The reporting party has the right to set off
+3. The reporting party intends to set off
+4. The right of setoff is enforceable at law
+
+Derivatives and qualifying repurchase agreements under master netting arrangements have exceptions to these conditions.
 
 ### Master Netting Arrangements
 
-**Disclosure Requirements:**
+**Disclosure Requirements** (derivatives, repurchase agreements, and securities lending only, per ASU 2013-01):
 
 | Element | Disclosure |
 |---------|------------|
@@ -316,7 +320,7 @@ from customers exceeding $500,000 in outstanding balances.
 
 ### Example 4: Fair Value Disclosure Table
 
-**Sample Presentation:**
+**Sample Presentation (public business entity):**
 
 ```
 FAIR VALUE OF FINANCIAL INSTRUMENTS
@@ -352,7 +356,7 @@ Hybrid instruments contain:
 Per ASC 815, bifurcate embedded derivative if:
 1. Not clearly and closely related to host
 2. Hybrid not measured at fair value through earnings
-3. Derivative would require separate accounting
+3. A separate instrument with the same terms would be a derivative
 
 ### FVO Election Alternative
 
@@ -374,10 +378,10 @@ Dr. Hybrid Instrument (at fair value)  $100,000
 
 ### Disclosure Alternatives
 
-Private companies may have reduced disclosure requirements for:
-- Fair value of certain items (loans, deposits)
-- Level hierarchy for non-recurring fair value
-- Certain concentrations
+Private companies:
+- Do not disclose the fair value of instruments carried at amortized cost (loans, deposits, debt)
+- Give reduced Level 3 information (see [ASC 820](asc-820-fair-value.md))
+- **Must still** disclose significant concentrations of credit risk
 
 ### Practical Expedients
 
@@ -392,7 +396,7 @@ Private companies may have reduced disclosure requirements for:
 
 1. **Fair value determinations** — May lack readily available data
 2. **Valuation specialists** — May be needed for complex instruments
-3. **Related party loans** — Must still determine fair value
+3. **Related party loans** — Evaluate stated terms, collectibility, and ASC 850 disclosure; loans between entities under common control are outside ASC 326-20
 4. **Loan covenants** — Understand impact of FVO on metrics
 
 ---
@@ -422,7 +426,7 @@ Private companies may have reduced disclosure requirements for:
 - All required disclosures present
 - Fair value methodology adequate
 - Concentration risks identified
-- Sensitivity analysis (if applicable)
+- Sensitivity narrative (recurring Level 3, public entities)
 
 ---
 
@@ -432,10 +436,9 @@ Private companies may have reduced disclosure requirements for:
 
 | Area | Disclosure |
 |------|------------|
-| **Fair value** | Of all financial instruments |
-| **Methods** | Valuation methodology |
-| **Concentrations** | Credit risk concentrations |
-| **Significant assumptions** | For Level 3 instruments |
+| **Concentrations** | Significant credit risk concentrations |
+| **Methods and inputs** | For instruments measured at fair value (Level 2 and 3) |
+| **Fair value of instruments at amortized cost** | Public business entities only |
 
 ### Entities with FVO Elections
 
@@ -452,9 +455,8 @@ Private companies may have reduced disclosure requirements for:
 | Area | Disclosure |
 |------|------------|
 | **Fair value hierarchy** | Level 1, 2, 3 classification |
-| **Transfers** | Between levels |
-| **Level 3 rollforward** | For significant Level 3 items |
-| **Valuation processes** | For Level 3 |
+| **Transfers** | Into and out of Level 3 |
+| **Level 3 rollforward** | Public entities; reduced version for nonpublic entities |
 
 ---
 
@@ -462,8 +464,9 @@ Private companies may have reduced disclosure requirements for:
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2022-03** | Fair Value of Equity with Restrictions | Clarifies measurement |
-| **ASU 2020-01** | Equity Securities and Equity Method | Transition guidance |
+| **ASU 2026-03** | Sale Restrictions, Investment Companies | Investment companies must reflect them; see [ASC 820](asc-820-fair-value.md) |
+| **ASU 2022-03** | Fair Value of Equity with Restrictions | Contractual sale restrictions not considered in fair value (all entities other than investment companies once ASU 2026-03 applies) |
+| **ASU 2020-01** | Equity Securities and Equity Method | Clarifies interaction of ASC 321, 323, and 815 |
 | **ASU 2019-04** | Codification Improvements | Financial instruments clarifications |
 | **ASU 2016-01** | Financial Instruments—Recognition and Measurement | Major changes to equity securities |
 | **ASU 2016-13** | Credit Losses | CECL model (ASC 326) |
@@ -488,15 +491,16 @@ Private companies may have reduced disclosure requirements for:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 825](https://asc.fasb.org/)
 - [FASB ASC 820 (Fair Value Measurement)](https://asc.fasb.org/)
 - [FASB ASC 815 (Derivatives and Hedging)](https://asc.fasb.org/)
-- [SEC Staff Accounting Bulletins](https://www.sec.gov/)
-- [AICPA Financial Instruments Guide](https://www.aicpa.org/)
-- [KPMG: Handbook—Financial Instruments](https://frv.kpmg.us/)
-- [PwC: Financial Instruments Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Financial Instruments](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Financial Instruments](https://www.ey.com/)
+- [SEC](https://www.sec.gov/) — search for: Staff Accounting Bulletins
+- [AICPA](https://www.aicpa.org/) — search for: Financial Instruments Guide
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Financial Instruments
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Instruments Guide
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments—Financial Instruments
 
 ---
 

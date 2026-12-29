@@ -6,8 +6,8 @@
 
 ASC 830 provides guidance on accounting for foreign currency transactions and translating foreign entity financial statements into the reporting currency. This topic addresses exchange rate changes, functional currency determination, transaction gains and losses, and translation adjustments. As businesses increasingly operate globally, foreign currency accounting has become essential knowledge.
 
-**Core Principle:**
-> "Foreign currency transactions should be remeasured into the functional currency, and foreign operations should be translated into the reporting currency, with appropriate recognition of exchange gains and losses."
+**Core Principle (paraphrased):**
+> Foreign currency transactions should be remeasured into the functional currency, and foreign operations should be translated into the reporting currency, with appropriate recognition of exchange gains and losses.
 
 ---
 
@@ -21,8 +21,7 @@ ASC 830 provides guidance on accounting for foreign currency transactions and tr
 
 ### Does NOT Apply To:
 - Derivatives (hedge accounting under ASC 815)
-- Highly inflationary economies (special rules within ASC 830)
-- Crypto assets (ASC 350)
+- Crypto assets (ASC 350-60; they are not foreign currency)
 
 ---
 
@@ -188,14 +187,26 @@ When foreign entity's functional currency is the parent's reporting currency:
 | **Common stock** | (200,000) | 1.00 (H) | (200,000) |
 | **Beginning R/E** | (300,000) | composite | (330,000) |
 | **Net income** | (100,000) | 1.12 (A) | (112,000) |
-| **CTA (plug)** | — | — | (48,000) |
+| **Cumulative CTA (plug)** | — | — | (48,000) |
 | **Total** | 0 | | 0 |
 
-### Journal Entry (Consolidation)
+The $48,000 is the **cumulative** balance in AOCI at year-end, not this year's adjustment.
+
+### Current-Year Translation Adjustment
+
+| Component | Calculation | Amount |
+|-----------|-------------|-------:|
+| Beginning net assets | €500,000 × ($1.15 − $1.10) | $25,000 |
+| Net income | €100,000 × ($1.15 − $1.12) | 3,000 |
+| **Current-year OCI** | | **$28,000** |
+| Beginning CTA balance | €500,000 × $1.10 − ($200,000 + $330,000) | 20,000 |
+| **Ending cumulative CTA** | | **$48,000** |
+
+### Journal Entry (Parent's Books)
 
 ```
-Dr. Investment in Subsidiary          $48,000
-    Cr. OCI—Cumulative Translation Adjustment     $48,000
+Dr. Investment in Subsidiary          $28,000
+    Cr. OCI—Translation Adjustment                $28,000
 (Translation adjustment for year)
 ```
 
@@ -236,17 +247,18 @@ An economy is highly inflationary if cumulative inflation ≈ 100% or more over 
 ### Special Treatment
 
 For entities operating in highly inflationary economies:
-- Functional currency is the **reporting currency** (not local)
+- Remeasure as if the functional currency were the **parent's reporting currency** (not local)
 - Use **remeasurement method**
 - Gains/losses go to **earnings** (not OCI)
 
-### Current Examples (as of 2024)
+### Current Examples (as of mid-2026)
 
-Countries periodically designated as highly inflationary:
-- Venezuela
-- Argentina
-- Turkey
-- Others—monitor inflation data
+The Center for Audit Quality's International Practices Task Force (IPTF) publishes inflation data twice a year. IAS Plus reports that its May 2026 document listed these countries with three-year cumulative inflation above 100%:
+- Argentina, Haiti, Iran, Lebanon, Malawi, Nigeria, South Sudan, Sudan, Turkey, Venezuela, Zimbabwe
+
+**Recheck for year-end 2026.** Status can change within months. For example, [PwC's December 2026 update](https://www.pwc.ch/en/insights/accounting/hyper-inflationary-economies-december-2026.html), written for IFRS reporters, treats Lebanon as leaving hyperinflation. Under US GAAP, dropping below 100% does not end the status automatically. Consider first whether the drop is only temporary ([Deloitte Roadmap 7.2](https://dart.deloitte.com/USDART/home/codification/broad-transactions/asc830-10/roadmap-foreign-currency-transactions-translations/chapter-7-highly-inflationary-economies/7-2-determining-a-highly-inflationary)).
+
+Management makes its own determination, and the list changes. Check the latest document before relying on it. Source: [IAS Plus, July 2026](https://www.iasplus.com/en/news/2026/07/hyperinflationary-economies).
 
 ---
 
@@ -272,7 +284,7 @@ Regular intercompany receivables/payables:
 
 Hedging the net investment in a foreign operation:
 - Designate as net investment hedge
-- Effective portion to OCI (same as translation adjustment)
+- If highly effective, gain/loss included in the effectiveness assessment goes to OCI (same as translation adjustment)
 - Reclassify to earnings upon sale/liquidation
 
 ### Hedging Foreign Currency Transactions
@@ -371,7 +383,9 @@ Dr. Accounts Payable (€)             $220,000
 | Sales | (800,000) | 1.40 | (1,120,000) |
 | COGS | 500,000 | 1.40 | 700,000 |
 | Operating Exp | 200,000 | 1.40 | 280,000 |
-| **CTA (plug)** | — | | **(65,000)** |
+| **Cumulative CTA (plug)** | — | | **(65,000)** |
+
+The $65,000 credit is the **cumulative** balance in AOCI. Of this, $50,000 is the current-year OCI: beginning net assets £450,000 × ($1.45 − $1.35) = $45,000, plus net income £100,000 × ($1.45 − $1.40) = $5,000. The other $15,000 is the opening balance: £450,000 × $1.35 − ($120,000 + $472,500).
 
 ---
 
@@ -404,7 +418,7 @@ Dr. Intercompany Loan Receivable      $50,000
 |------|---------------|
 | **Functional currency** | Often simpler if few foreign operations |
 | **Hedging** | May not elect hedge accounting |
-| **Disclosure** | May have reduced requirements |
+| **Disclosure** | Same ASC 830 disclosures as public companies |
 | **Translation** | Same requirements as public companies |
 
 ### Common Private Company Issues
@@ -476,15 +490,17 @@ Upon sale or complete/substantially complete liquidation:
 **Journal Entry:**
 ```
 Dr. Cash                           $2,000,000
-Dr. OCI—CTA                          $150,000
+Dr. AOCI—CTA (credit balance released) $150,000
     Cr. Investment in Subsidiary            $1,800,000
     Cr. Gain on Sale                          $350,000
 ```
 
 ### Partial Sales
 
-- If control lost: Release proportionate CTA
-- If control retained: No release (equity transaction)
+- **Control of the foreign entity is lost:** Release the **entire** CTA to earnings, even if a noncontrolling stake is kept (ASU 2013-05)
+- **Control is retained:** No release to earnings (equity transaction); reattribute a proportionate share of CTA to noncontrolling interest
+- **Partial sale of an equity method foreign entity:** Release a pro rata share of CTA
+- **Sale of a business or asset group *within* a foreign entity:** Release only if it is a complete or substantially complete liquidation of that foreign entity
 
 ---
 
@@ -492,23 +508,23 @@ Dr. OCI—CTA                          $150,000
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2023-01** | Leases—Common Control | Intercompany lease translation |
-| **ASU 2020-04** | Reference Rate Reform | Impact on hedging relationships |
-| **ASU 2018-02** | Stranded Tax Effects | CTA tax effects |
 | **ASU 2017-12** | Hedge Accounting | Net investment hedge improvements |
+| **ASU 2013-05** | Release of CTA | When CTA moves to earnings on a sale, partial sale, or liquidation |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 830](https://asc.fasb.org/)
 - [FASB ASC 815 (Derivatives and Hedging)](https://asc.fasb.org/)
 - [FASB ASC 220 (Comprehensive Income)](https://asc.fasb.org/)
-- [Federal Reserve Exchange Rates](https://www.federalreserve.gov/)
-- [KPMG: Handbook—Foreign Currency](https://frv.kpmg.us/)
-- [PwC: Foreign Currency Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Foreign Currency](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Foreign Currency](https://www.ey.com/)
+- [Federal Reserve](https://www.federalreserve.gov/) — search for: Exchange Rates
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Foreign Currency
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Foreign Currency Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Foreign Currency
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments—Foreign Currency
 
 ---
 

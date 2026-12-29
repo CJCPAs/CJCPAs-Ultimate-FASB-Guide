@@ -6,8 +6,8 @@
 
 ASC 250 provides guidance on accounting for and reporting different types of accounting changes and error corrections. The standard ensures that financial statements provide useful information about an entity's financial position and results by requiring appropriate treatment and disclosure of these items.
 
-**Core Principle:**
-> "Retrospective application is the preferred method for reporting a change in accounting principle, while changes in estimates are accounted for prospectively."
+**Core Principle (paraphrased):**
+> Retrospective application is the preferred method for reporting a change in accounting principle, while changes in estimates are accounted for prospectively.
 
 ---
 
@@ -31,11 +31,13 @@ ASC 250 provides guidance on accounting for and reporting different types of acc
 
 | Type | Treatment | Prior Periods |
 |------|-----------|---------------|
-| **Change in accounting principle** | Retrospective (generally) | Restate |
+| **Change in accounting principle** | Retrospective (generally) | Retrospectively adjust |
 | **Change in accounting estimate** | Prospective | No restatement |
 | **Change in estimate effected by change in principle** | Prospective | No restatement |
-| **Change in reporting entity** | Retrospective | Restate |
+| **Change in reporting entity** | Retrospective | Retrospectively adjust |
 | **Error correction** | Retrospective (restatement) | Restate |
+
+**Terminology:** "Restatement" means correcting an error. Use "retrospectively adjusted" for a voluntary or required change in principle, so readers do not think the earlier statements were wrong.
 
 ---
 
@@ -47,16 +49,18 @@ A change from one generally accepted accounting principle to another generally a
 - Two or more principles apply, OR
 - The principle previously used is no longer accepted
 
+A voluntary change is allowed only if the new principle is **preferable**. Moving from a non-GAAP method to GAAP is an **error correction**, not a change in principle.
+
 ### Examples
 
 | From | To |
 |------|-----|
-| FIFO inventory | LIFO inventory |
-| Completed contract | Percentage of completion |
+| LIFO inventory | FIFO inventory |
+| Full cost method (oil and gas) | Successful efforts method |
 | Cost model | Fair value model (if permitted) |
 | One depreciation method | Another depreciation method* |
 
-*May be considered change in estimate if useful life also changed.
+*A change in depreciation method is always a change in estimate effected by a change in principle: justify preferability, but apply it prospectively (see below).
 
 ### Treatment: Retrospective Application
 
@@ -95,8 +99,8 @@ Dr. Inventory                       $50,000
 
 **Follow transition guidance in the new standard:**
 - Some require retrospective (full or modified)
-- Some require prospective (cumulative catch-up)
-- Modified retrospective may not require full restatement
+- Some require prospective application (new transactions or periods only, no catch-up)
+- Modified retrospective usually means a cumulative-effect adjustment to opening retained earnings in the year of adoption, with prior periods left as reported
 
 ---
 
@@ -112,7 +116,7 @@ A change that occurs as a result of new information or experience. Does not resu
 |----------|
 | Useful lives of depreciable assets |
 | Salvage values |
-| Allowance for doubtful accounts |
+| Allowance for credit losses |
 | Warranty obligations |
 | Obsolete inventory |
 | Fair value estimates |
@@ -170,6 +174,7 @@ A change that is inseparable from a change in accounting principle because the c
 
 - Apply the new method prospectively
 - No retrospective application
+- Must still be justified as preferable
 - Disclose as change in estimate
 
 ---
@@ -190,7 +195,7 @@ A change that results in financial statements that are effectively those of a di
 
 ### Treatment: Retrospective
 
-- Restate all prior periods presented
+- Retrospectively adjust all prior periods presented
 - As if new reporting entity had always existed
 - Disclose nature and reason for change
 
@@ -241,7 +246,7 @@ Dr. Deferred Tax Asset              $5,000
 |------|---------|
 | **Restatement** | Correction of material error; prior periods restated |
 | **Revision** | Correction of immaterial error; prior periods may be revised |
-| **Out-of-period adjustment** | Correction in current period (when prior period correction impracticable or immaterial) |
+| **Out-of-period adjustment** | Correction in current period (only when immaterial to both the prior and the current period) |
 
 ### Little r vs. Big R (SEC Registrants)
 
@@ -249,6 +254,8 @@ Dr. Deferred Tax Asset              $5,000
 |------|-----------|--------|
 | **Big R Restatement** | Prior period materially misstated | Amend prior filings (10-K/A, 10-Q/A) |
 | **Little r Revision** | Prior immaterial, but would be material if corrected in current period | Revise comparatives in current filing |
+
+Both types can trigger a compensation recovery analysis under exchange-listed companies' clawback policies (SEC Rule 10D-1).
 
 ---
 
@@ -280,8 +287,12 @@ Dr. Deferred Tax Asset              $3,750
 ```
 
 **Recast 20X1:**
-- Reduce COGS by $5,000 (inventory change: $120K - $100K) - ($100K - $85K) = $5,000 less under W/A
-- Adjust income tax accordingly
+- Weighted-average inventory is $15,000 lower at the start of the year and $20,000 lower at the end, so COGS is **$5,000 higher** under W/A ($20,000 − $15,000)
+- Income tax expense is $1,250 lower ($5,000 × 25%), so 20X1 net income is $3,750 lower
+- Retained earnings at the end of 20X1 is $15,000 lower in total ($11,250 + $3,750), which equals $20,000 × (1 − 0.25)
+
+**20X2 (year of change):**
+- The inventory difference grows from $20,000 to $25,000, so COGS is another $5,000 higher under W/A than under FIFO
 
 ---
 
@@ -360,8 +371,9 @@ $750,000 / 20 years = $37,500/year
 | Nature of error |
 | Effect on each prior period presented |
 | Effect on retained earnings at beginning of earliest period |
-| Cumulative effect of change |
-| If restatement impracticable, reasons why |
+| Effect on each affected line item and any per-share amounts |
+
+**There is no impracticability exception for errors.** ASC 250 allows one for changes in accounting principle; it does not let an entity skip correcting a material error because the work is hard.
 
 ---
 
@@ -460,12 +472,14 @@ Is there an error in prior financial statements?
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 250](https://asc.fasb.org/)
-- [SEC SAB 99—Materiality](https://www.sec.gov/)
-- [SEC SAB 108—Considering the Effects of Prior Year Misstatements](https://www.sec.gov/)
-- [KPMG: Handbook—Accounting Changes and Error Corrections](https://frv.kpmg.us/)
-- [PwC: Financial Statement Presentation Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Accounting Changes and Error Corrections](https://www.iasplus.com/en-us)
+- [SEC](https://www.sec.gov/) — search for: SAB 99—Materiality
+- [SEC](https://www.sec.gov/) — search for: SAB 108—Considering the Effects of Prior Year Misstatements
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Accounting Changes and Error Corrections
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Accounting Changes and Error Corrections
 
 ---
 

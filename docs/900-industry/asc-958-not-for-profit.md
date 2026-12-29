@@ -6,8 +6,8 @@
 
 ASC 958 provides guidance on accounting and financial reporting for not-for-profit entities, including the presentation of financial statements, revenue recognition for contributions, and accounting for split-interest agreements. The standard was significantly updated by ASU 2016-14, which improved the usefulness of financial statements.
 
-**Core Principle:**
-> "Not-for-profit financial statements should provide information about the amount and nature of net assets, how resources are used, and how an organization obtains and spends cash."
+**Core Principle (summary, not a quotation):**
+> Not-for-profit financial statements should provide information about the amount and nature of net assets, how resources are used, and how an organization obtains and spends cash.
 
 ---
 
@@ -55,14 +55,14 @@ Shows changes in net assets by classification:
 
 ### Statement of Cash Flows
 
-Same as for-profit entities under ASC 230:
+Same categories as for-profit entities under ASC 230:
 - Operating activities
 - Investing activities
-- Financing activities
+- Financing activities (includes cash gifts restricted for long-term purposes, such as endowment or capital assets)
 
 ### Statement of Functional Expenses
 
-**Required for:** All not-for-profits (expanded by ASU 2016-14)
+**Required for:** All not-for-profits must present an **analysis** of expenses by function and nature (ASU 2016-14). It may appear on the statement of activities, in the notes, or in a separate statement. A separate statement is not itself mandatory.
 
 **Presentation:** Matrix format showing expenses by:
 - **Function** (columns): Program services, management/general, fundraising
@@ -168,7 +168,9 @@ Dr. Professional Services Expense         $XXX
 
 ## Contributed Nonfinancial Assets (In-Kind)
 
-### ASU 2020-07 Enhanced Disclosures
+### ASU 2020-07 Presentation and Disclosures
+
+**Presentation:** Show contributed nonfinancial assets as a separate line item in the statement of activities, apart from contributions of cash and other financial assets.
 
 **Required Disclosures for Each Category:**
 - Description of contributed nonfinancial assets
@@ -202,13 +204,13 @@ For property: Fair value typically from appraisal
 
 | Type | Principal | Earnings |
 |------|-----------|----------|
-| **True (donor) endowment** | Permanently restricted | May be restricted or unrestricted |
-| **Board-designated endowment** | Unrestricted (board can reverse) | Unrestricted |
-| **Term endowment** | Restricted until time/event | May be restricted or unrestricted |
+| **True (donor) endowment** | With donor restrictions (held in perpetuity) | With donor restrictions until appropriated for spending and any purpose restriction is met |
+| **Board-designated endowment** | Without donor restrictions (board can reverse) | Without donor restrictions |
+| **Term endowment** | With donor restrictions until time/event | With donor restrictions until appropriated, unless the donor specifies otherwise |
 
 ### UPMIFA (Uniform Prudent Management of Institutional Funds Act)
 
-Many states have adopted UPMIFA, which allows spending from endowments based on prudent considerations rather than historical dollar value.
+Nearly every state has adopted UPMIFA (Pennsylvania uses its own law), which allows spending from endowments based on prudent considerations rather than historical dollar value.
 
 ### Underwater Endowments
 
@@ -235,7 +237,7 @@ When fair value < original gift amount:
 **Creating Board Designation:**
 Not a change in net asset classification—remains "without donor restrictions"
 
-**Disclosure:** Board-designated amounts within unrestricted net assets
+**Disclosure:** Amounts and purposes of board designations within net assets without donor restrictions
 
 ### Expirations/Satisfactions
 
@@ -255,27 +257,37 @@ Same entry when funds spent for designated purpose
 ### Example 1: Multi-Year Pledge
 
 **Facts:**
-- Donor pledges $300,000 over 3 years ($100,000/year)
-- Unrestricted purpose
+- Donor pledges $300,000 over 3 years ($100,000/year), first installment paid at the pledge date and the others one and two years later
+- No purpose restriction
 - Discount rate: 3%
-- Present value: $291,347
+- Present value: $100,000 + $97,087 + $94,260 = $291,347
 
 **At Pledge Date:**
 ```
 Dr. Pledges Receivable                   $300,000
     Cr. Discount on Pledges Receivable            $8,653
-    Cr. Contribution Revenue—With Restrictions   $291,347
+    Cr. Contribution Revenue—Without Restrictions $100,000
+    Cr. Contribution Revenue—With Restrictions   $191,347
+
+Dr. Cash (first installment)             $100,000
+    Cr. Pledges Receivable                       $100,000
 ```
 
-**Classification:** With donor restrictions (time restriction)
+**Classification:** The installments due in later years carry an implied time restriction, so they are with donor restrictions. The installment received now is not restricted.
 
-**Year 2—Amortize Discount:**
+**Amortize Discount:**
 ```
-Dr. Discount on Pledges Receivable        $2,740
-    Cr. Contribution Revenue                      $2,740
-```
+Year 1: $191,347 × 3% = $5,740
+Dr. Discount on Pledges Receivable        $5,740
+    Cr. Contribution Revenue—With Restrictions    $5,740
 
-**When Cash Received Each Year:**
+Year 2: ($191,347 + $5,740 − $100,000) × 3% = $2,913
+Dr. Discount on Pledges Receivable        $2,913
+    Cr. Contribution Revenue—With Restrictions    $2,913
+```
+Total amortization: $5,740 + $2,913 = $8,653
+
+**When Each Later Installment Is Received:**
 ```
 Dr. Cash                                 $100,000
     Cr. Pledges Receivable                       $100,000
@@ -292,6 +304,7 @@ Dr. Net Assets—With Donor Restrictions   $100,000
 - Foundation awards $500,000 grant
 - Condition: Must provide matched funds of $100,000
 - Condition: Must serve 1,000 clients
+- Full amount is paid in advance; unearned amounts must be returned
 
 **At Grant Award (conditions not met):**
 ```
@@ -391,7 +404,7 @@ If organization has variance power or discretion:
 |------------|
 | Net asset composition by type of restriction |
 | Liquidity disclosures (qualitative and quantitative) |
-| Board designations within unrestricted net assets |
+| Board designations within net assets without donor restrictions |
 | Endowment composition and policies |
 | Expenses by function and nature |
 | Methods of allocating costs among functions |
@@ -403,6 +416,20 @@ If organization has variance power or discretion:
 **Required Information:**
 - Qualitative: How organization manages liquidity
 - Quantitative: Financial assets available within one year to meet cash needs
+
+---
+
+## Accounting Alternatives Available to Not-for-Profits
+
+Some alternatives first written for private companies are also open to not-for-profits. See the [PCC Alternatives Guide](../pcc-alternatives.md).
+
+| Alternative | Source |
+|-------------|--------|
+| Amortize goodwill; fold certain customer-related and noncompete intangibles into goodwill | ASU 2019-06 |
+| Evaluate goodwill triggering events only at the end of each reporting period | ASU 2021-03 |
+| Use written terms for common control leases (not available to conduit bond obligors) | ASU 2023-01, Issue 1 |
+
+The government grant model in ASU 2025-10 applies to business entities. Not-for-profits continue to apply ASC 958-605.
 
 ---
 
@@ -437,11 +464,13 @@ If organization has variance power or discretion:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 958](https://asc.fasb.org/)
-- [AICPA Not-for-Profit Entities Guide](https://www.aicpa.org/)
-- [KPMG: Handbook—Not-for-Profit Entities](https://frv.kpmg.us/)
-- [PwC: Not-for-Profit Guide](https://viewpoint.pwc.com/)
-- [Deloitte: Not-for-Profit Accounting Resources](https://www.iasplus.com/en-us)
+- [AICPA](https://www.aicpa.org/) — search for: Not-for-Profit Entities Guide
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Not-for-Profit Entities
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Not-for-Profit Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Not-for-Profit Accounting Resources
 
 ---
 

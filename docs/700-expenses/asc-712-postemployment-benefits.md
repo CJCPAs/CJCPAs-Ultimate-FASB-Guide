@@ -6,8 +6,8 @@
 
 ASC 712 addresses the accounting for postemployment benefits other than retirement benefits. These include severance pay, disability benefits, continuation of health coverage, and other benefits provided to former or inactive employees. This guidance bridges the gap between active employment benefits and retirement benefits.
 
-**Core Principle:**
-> "An employer shall accrue a liability for postemployment benefits if the obligation is attributable to employees' services already rendered, rights vest or accumulate, payment is probable, and the amount can be reasonably estimated."
+**Core Principle (paraphrased):**
+> An employer shall accrue a liability for postemployment benefits if the obligation is attributable to employees' services already rendered, rights vest or accumulate, payment is probable, and the amount can be reasonably estimated.
 
 ---
 
@@ -48,7 +48,7 @@ ASC 712 addresses the accounting for postemployment benefits other than retireme
 |------|-------------|
 | **Contractual** | Specified in employment contract |
 | **Policy-based** | Per company policy or practice |
-| **Statutory** | Required by law (e.g., WARN Act) |
+| **Statutory** | Required by law (e.g., back pay for failing to give WARN Act notice; the Act requires notice, not severance) |
 | **Negotiated** | Individual termination agreements |
 
 ### 2. Disability Benefits
@@ -85,6 +85,7 @@ Accrue if **ALL** conditions are met:
 
 | Situation | Treatment |
 |-----------|-----------|
+| Benefits do not vest or accumulate (for example, a flat disability benefit) | Apply ASC 450-20: accrue when the event occurs and payment is probable and estimable (ASC 712-10-25-5) |
 | 1-2 met, 3-4 not met | Disclose if material |
 | Amount not estimable | Disclose inability to estimate |
 | Remote likelihood | No accrual or disclosure |
@@ -105,7 +106,7 @@ Measure using:
 |-----------|-----------|
 | **Base severance** | Include |
 | **Employer payroll taxes** | Include |
-| **Benefit continuation** | Present value of future costs |
+| **Benefit continuation** | Estimated future costs (present value if long-dated) |
 | **Outplacement services** | Estimated cost |
 
 ### Discounting
@@ -113,7 +114,7 @@ Measure using:
 | Duration | Discount? |
 |----------|-----------|
 | **Payment within 12 months** | Generally no |
-| **Payment beyond 12 months** | Yes—use appropriate rate |
+| **Payment beyond 12 months** | Common for long-dated benefits such as LTD; ASC 712 does not specify a method, so apply a consistent, disclosed policy |
 
 ---
 
@@ -200,20 +201,20 @@ Dr. Severance Expense                $64,590
 - Employee disabled at age 50
 - LTD benefit: $3,000/month until age 65
 - Probability of remaining disabled: 80%
-- Discount rate: 5%
+- Discount rate: 5% (0.41667% per month)
 
 **Calculation:**
 ```
 Monthly benefit: $3,000
 Months until age 65: 180 (15 years × 12)
-PV of annuity factor (5%, 180 months): 118.5
-Expected PV: $3,000 × 118.5 × 80% = $284,400
+PV of annuity factor (5%/12, 180 months): 126.455
+Expected PV: $3,000 × 126.455 × 80% = $303,492
 ```
 
 **Journal Entry:**
 ```
-Dr. LTD Expense                      $284,400
-    Cr. LTD Liability                        $284,400
+Dr. LTD Expense                      $303,492
+    Cr. LTD Liability                        $303,492
 ```
 
 ---
@@ -276,7 +277,7 @@ Dr. Severance and Benefits Expense   $550,600
 - Employee becomes permanently disabled
 - Company self-insures disability
 - Monthly benefit: $4,000
-- Expected payment period: 10 years
+- Expected payment period: 10 years (annual payments assumed at year-end for simplicity)
 - Discount rate: 4%
 
 **Calculation:**
@@ -290,6 +291,12 @@ PV of benefits: $48,000 × 8.1109 = $389,323
 ```
 Dr. Disability Expense               $389,323
     Cr. Disability Liability                 $389,323
+```
+
+**Year 1 Interest Accretion ($389,323 × 4%):**
+```
+Dr. Disability Expense                $15,573
+    Cr. Disability Liability                  $15,573
 ```
 
 **Annual Payment:**
@@ -430,19 +437,20 @@ for the years ended December 31, 20X1 and 20X0, respectively.
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2017-07** | Retirement Benefits | Presentation guidance |
-| **ASU 2016-02** | Leases | May affect benefit arrangements |
+| **ASU 2017-07** | Retirement Benefits | Presentation guidance for ASC 715 costs; does not change ASC 712 recognition |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 712](https://asc.fasb.org/)
 - [FASB ASC 420 (Exit Costs)](https://asc.fasb.org/)
 - [FASB ASC 710 (Compensation)](https://asc.fasb.org/)
 - [Department of Labor COBRA Resources](https://www.dol.gov/)
-- [KPMG: Handbook—Employee Benefits](https://frv.kpmg.us/)
-- [PwC: Employee Benefits Guide](https://viewpoint.pwc.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Employee Benefits
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Employee Benefits Guide
 
 ---
 
