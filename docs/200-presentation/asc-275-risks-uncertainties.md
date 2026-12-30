@@ -1,5 +1,7 @@
 # ASC 275: Risks and Uncertainties
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Disclosure requirements for nature of operations, significant estimates, and concentrations of risk.
 
 ## Overview

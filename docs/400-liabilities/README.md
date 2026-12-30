@@ -1,5 +1,7 @@
 # ASC 400-499: Liabilities
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Recognition, measurement, and presentation of liabilities including debt, leases, and contingencies.
 
 ## Topic Overview

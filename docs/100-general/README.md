@@ -1,5 +1,7 @@
 # ASC 100-199: General Standards
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > What counts as authoritative U.S. GAAP.
 
 ## Topic Overview

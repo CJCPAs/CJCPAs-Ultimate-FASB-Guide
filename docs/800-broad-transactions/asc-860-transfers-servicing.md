@@ -1,5 +1,7 @@
 # ASC 860: Transfers and Servicing
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Comprehensive guidance on determining when transfers of financial assets qualify as sales versus secured borrowings.
 
 ## Overview

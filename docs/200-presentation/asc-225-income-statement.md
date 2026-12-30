@@ -1,5 +1,7 @@
 # ASC 225: Income Statement
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > A guide to reporting an entity's operating performance and results.
 
 > ⚠️ **Do not cite Topic 225 in current work.** Income statement guidance is now in **ASC 220, Income Statement—Reporting Comprehensive Income**: unusual or infrequent items are in **ASC 220-20** and expense disaggregation (public business entities) is in **ASC 220-40**. See [KPMG, Financial statement presentation handbook (2024)](https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2024/handbook-financial-statement-presentation.pdf). This page keeps its old number so existing links still work.

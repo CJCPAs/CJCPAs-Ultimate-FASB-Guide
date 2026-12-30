@@ -1,5 +1,7 @@
 # ASC 848: Reference Rate Reform
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting relief and guidance for transitioning from LIBOR to alternative reference rates.
 
 > **EXPIRED:** The optional relief in ASC 848 ended on **December 31, 2024** ([ASU 2022-06](https://storage.fasb.org/ASU%202022-06.pdf)). It cannot be elected for contract modifications made, or hedging relationships entered into or evaluated, after that date. Account for new changes under ASC 470-50, ASC 310-20, ASC 842, and ASC 815. This page is kept for periods and modifications that fell within the relief window.

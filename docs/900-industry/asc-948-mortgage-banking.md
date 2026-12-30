@@ -1,5 +1,7 @@
 # ASC 948: Financial Services—Mortgage Banking
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting for mortgage banking activities including loan origination, sales, and servicing.
 
 ## Overview

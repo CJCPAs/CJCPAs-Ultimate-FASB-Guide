@@ -1,5 +1,7 @@
 # ASC 705: Cost of Sales and Services
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Guidance on recognizing and presenting costs directly associated with generating revenue.
 
 ## Overview

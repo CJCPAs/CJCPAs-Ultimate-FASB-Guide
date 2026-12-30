@@ -1,5 +1,7 @@
 # ASC 712: Compensation—Nonretirement Postemployment Benefits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for benefits provided to former or inactive employees after employment but before retirement.
 
 ## Overview

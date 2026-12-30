@@ -1,5 +1,7 @@
 # ASC 300-399: Assets
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Recognition, measurement, and presentation of various asset categories.
 
 ## Topic Overview

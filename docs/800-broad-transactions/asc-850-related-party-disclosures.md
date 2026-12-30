@@ -1,5 +1,7 @@
 # ASC 850: Related Party Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Essential guidance for identifying and disclosing transactions with parties that may not be at arm's length.
 
 ## Overview

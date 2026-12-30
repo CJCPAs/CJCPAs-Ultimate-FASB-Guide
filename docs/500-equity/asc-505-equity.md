@@ -1,5 +1,7 @@
 # ASC 505: Equity
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The foundational standard for accounting and reporting of stockholders' equity transactions.
 
 ## Overview

@@ -1,5 +1,7 @@
 # ASC 940: Financial Services—Brokers and Dealers
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting guidance for securities broker-dealers operating in capital markets.
 
 ## Overview

@@ -1,5 +1,7 @@
 # ASC 270: Interim Reporting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Guidance on preparing and presenting financial information for periods shorter than a full fiscal year.
 
 ## Overview

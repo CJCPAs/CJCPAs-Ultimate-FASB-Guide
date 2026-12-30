@@ -1,5 +1,7 @@
 # ASC 410: Asset Retirement and Environmental Obligations
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for legal obligations to retire tangible long-lived assets and environmental remediation liabilities.
 
 ## Overview

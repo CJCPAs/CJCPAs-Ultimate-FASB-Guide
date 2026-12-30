@@ -1,5 +1,7 @@
 # ASC 460: Guarantees
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Recognition, measurement, and disclosure of guarantee obligations and warranty liabilities.
 
 ## Overview

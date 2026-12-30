@@ -1,5 +1,7 @@
 # ASC 280: Segment Reporting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for disclosing information about operating segments in annual and interim financial reports.
 
 ## Overview

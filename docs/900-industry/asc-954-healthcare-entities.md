@@ -1,5 +1,7 @@
 # ASC 954: Health Care Entities
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for accounting and financial reporting by healthcare organizations.
 
 ## Overview

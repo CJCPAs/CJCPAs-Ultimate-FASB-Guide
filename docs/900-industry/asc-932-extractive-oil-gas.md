@@ -1,5 +1,7 @@
 # ASC 932: Extractive Activities—Oil and Gas
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting for oil and gas exploration, development, and production.
 
 ## Overview

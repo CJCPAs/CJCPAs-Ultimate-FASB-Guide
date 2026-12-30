@@ -1,5 +1,7 @@
 # ASC 235: Notes to Financial Statements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Disclosure of significant accounting policies and the foundation of financial statement transparency.
 
 ## Overview

@@ -1,5 +1,7 @@
 # ASC 855: Subsequent Events
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Critical guidance for evaluating and disclosing events occurring after the balance sheet date.
 
 ## Overview

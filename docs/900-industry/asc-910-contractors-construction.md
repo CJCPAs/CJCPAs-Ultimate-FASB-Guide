@@ -1,5 +1,7 @@
 # ASC 910: Contractors—Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting for construction contractors including long-term contracts and project accounting.
 
 ## Overview

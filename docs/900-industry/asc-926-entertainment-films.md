@@ -1,5 +1,7 @@
 # ASC 926: Entertainment—Films
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting for motion picture production, distribution, and revenue participation.
 
 ## Overview

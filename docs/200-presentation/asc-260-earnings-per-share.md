@@ -1,5 +1,7 @@
 # ASC 260: Earnings Per Share
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for calculating and presenting basic and diluted earnings per share.
 
 ## Overview

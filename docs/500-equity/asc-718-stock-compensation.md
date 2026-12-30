@@ -1,5 +1,7 @@
 # ASC 718: Compensation—Stock Compensation
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for share-based payment transactions with employees and nonemployees.
 
 ## Overview

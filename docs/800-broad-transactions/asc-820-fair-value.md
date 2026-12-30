@@ -1,5 +1,7 @@
 # ASC 820: Fair Value Measurement
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The framework for measuring fair value and required disclosures about fair value measurements.
 
 ## Overview

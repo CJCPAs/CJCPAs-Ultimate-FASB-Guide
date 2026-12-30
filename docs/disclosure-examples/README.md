@@ -1,5 +1,7 @@
 # Financial Statement Disclosure Examples
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 [← Back to Main Guide](../../README.md)
 
 > **Note:** These templates are for informational purposes only and are intended as starting points. Disclosure requirements vary based on specific facts and circumstances. Always verify current requirements with the [FASB Codification](https://asc.fasb.org/) and consult with qualified professionals for your specific situation.

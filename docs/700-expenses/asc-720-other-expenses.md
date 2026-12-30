@@ -1,5 +1,7 @@
 # ASC 720: Other Expenses
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Guidance on advertising costs, start-up activities, contributions, and other specific expense topics.
 
 ## Overview

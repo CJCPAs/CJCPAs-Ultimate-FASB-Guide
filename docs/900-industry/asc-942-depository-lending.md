@@ -1,5 +1,7 @@
 # ASC 942: Financial Services—Depository and Lending
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting guidance for banks, credit unions, and other depository and lending institutions.
 
 ## Overview

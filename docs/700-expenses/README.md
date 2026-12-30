@@ -1,5 +1,7 @@
 # ASC 700-799: Expenses
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for costs, expenses, and cost allocation across various categories.
 
 ## Topic Overview

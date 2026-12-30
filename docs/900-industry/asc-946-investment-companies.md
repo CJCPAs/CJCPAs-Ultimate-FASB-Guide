@@ -1,5 +1,7 @@
 # ASC 946: Financial Services—Investment Companies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting guidance for entities that pool investor funds to invest in securities and other assets.
 
 ## Overview

@@ -1,5 +1,7 @@
 # Private Company Council (PCC) Alternatives Guide
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 [← Back to Main Guide](../README.md)
 
 > **Note:** This guide is for informational purposes only. Always verify current requirements with the [FASB Codification](https://asc.fasb.org/) and consult with qualified professionals for your specific situation.

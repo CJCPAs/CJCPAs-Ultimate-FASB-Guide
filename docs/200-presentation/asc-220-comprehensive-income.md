@@ -1,5 +1,7 @@
 # ASC 220: Comprehensive Income
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Reporting all changes in equity from non-owner sources—the complete picture of financial performance.
 
 ## Overview

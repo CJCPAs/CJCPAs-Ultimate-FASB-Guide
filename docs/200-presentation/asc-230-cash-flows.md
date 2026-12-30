@@ -1,5 +1,7 @@
 # ASC 230: Statement of Cash Flows
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for preparing and presenting the statement of cash flows.
 
 ## Overview

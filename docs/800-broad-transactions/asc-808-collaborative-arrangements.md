@@ -1,5 +1,7 @@
 # ASC 808: Collaborative Arrangements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for joint operating activities conducted without creating a separate legal entity.
 
 ## Overview

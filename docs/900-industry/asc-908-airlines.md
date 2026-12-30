@@ -1,5 +1,7 @@
 # ASC 908: Airlines
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting for the airline industry including frequent flyer programs, aircraft, and maintenance.
 
 ## Overview

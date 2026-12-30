@@ -1,5 +1,7 @@
 # ASC 715: Compensation—Retirement Benefits
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for accounting for defined benefit pension plans and other postretirement benefits.
 
 ## Overview

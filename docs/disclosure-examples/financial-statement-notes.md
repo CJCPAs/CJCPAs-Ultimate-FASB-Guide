@@ -1,5 +1,7 @@
 # Sample Notes to Financial Statements: Private Company
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 [← Back to Disclosure Examples](README.md) | [← Back to Main Guide](../../README.md)
 
 > **Note:** These samples are for informational purposes only. They are starting points, not a complete set of required disclosures. Verify every note against the [FASB Codification](https://asc.fasb.org/), run a current disclosure checklist, and consult a qualified professional before using any of this wording in issued financial statements.

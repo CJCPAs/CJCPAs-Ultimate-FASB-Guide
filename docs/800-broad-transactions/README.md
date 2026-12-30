@@ -1,5 +1,7 @@
 # ASC 800-899: Broad Transactions
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for complex transactions that span multiple areas: business combinations, consolidation, derivatives, and fair value.
 
 ## Topic Overview

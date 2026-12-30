@@ -1,5 +1,7 @@
 # ASC 825: Financial Instruments
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Comprehensive guidance on financial instrument recognition, measurement, and disclosure—including the fair value option.
 
 ## Overview

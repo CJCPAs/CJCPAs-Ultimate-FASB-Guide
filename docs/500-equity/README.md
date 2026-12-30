@@ -1,5 +1,7 @@
 # ASC 500-599: Equity
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for stockholders' equity, stock compensation, and related transactions.
 
 ## Topic Overview

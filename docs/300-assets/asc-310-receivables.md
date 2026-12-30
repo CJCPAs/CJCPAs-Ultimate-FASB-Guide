@@ -1,5 +1,7 @@
 # ASC 310: Receivables
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Comprehensive guidance on recognition, measurement, and presentation of receivables—one of the most common assets on any balance sheet.
 
 ## Overview

@@ -1,5 +1,7 @@
 # ASC 740: Income Taxes
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for accounting for income taxes using the asset and liability method.
 
 ## Overview

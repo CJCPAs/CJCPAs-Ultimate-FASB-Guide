@@ -1,5 +1,7 @@
 # ASC 326: Credit Losses (CECL)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The Current Expected Credit Loss model for measuring expected credit losses on financial assets.
 
 ## Overview

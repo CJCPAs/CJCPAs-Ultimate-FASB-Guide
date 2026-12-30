@@ -1,5 +1,7 @@
 # ASU Effective Date Tracker (2022 to 2026)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../README.md#%EF%B8%8F-important-disclaimer).*
+
 [← Back to Main Guide](../README.md)
 
 > **Note:** This tracker is for informational purposes only. Confirm every date in the [FASB effective dates table](https://www.fasb.org/standards/accounting-standard-updated-effective-date) and read the ASU itself before you rely on it.
