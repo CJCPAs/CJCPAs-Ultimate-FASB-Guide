@@ -1,13 +1,15 @@
 # ASC 850: Related Party Disclosures
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Essential guidance for identifying and disclosing transactions with parties that may not be at arm's length.
 
 ## Overview
 
 ASC 850 establishes requirements for disclosing related party relationships and transactions. Related party transactions are significant because they may not be conducted at arm's length—the terms might differ from those that would exist between unrelated parties. Understanding and properly disclosing these relationships is critical for financial statement transparency.
 
-**Core Principle:**
-> "Financial statements shall include disclosures of material related party transactions, except compensation arrangements, expense allowances, and other similar items in the ordinary course of business."
+**Core Principle (paraphrased):**
+> Financial statements shall include disclosures of material related party transactions, except compensation arrangements, expense allowances, and other similar items in the ordinary course of business.
 
 ---
 
@@ -120,6 +122,8 @@ Disclose related party transactions if:
 | **Terms and manner of settlement** | Payment terms, conditions |
 | **Other information** | Necessary for understanding |
 
+**Arm's-length statements:** Do not say that related party terms are equivalent to arm's-length terms unless that can be **substantiated** (ASC 850-10-50-5). The sample wording below that calls terms "comparable" or "consistent" with unrelated vendors may be used only with support on file.
+
 ### Disclosure Even Without Transactions
 
 **Control relationships** must be disclosed even if no transactions occurred:
@@ -167,7 +171,7 @@ LEASE ARRANGEMENTS
 The Company leases its headquarters facility from Smith Properties,
 LLC, an entity controlled by the Company's CEO. Annual rent is
 $240,000, and the lease expires December 31, 20X8. Future minimum
-lease payments total $720,000.
+lease payments total $1,680,000 (seven years).
 ```
 
 ---
@@ -181,7 +185,7 @@ lease payments total $720,000.
 - Market rate: 6%
 
 **Analysis:**
-Per ASC 835-30, impute interest at market rate.
+Impute interest at a market rate under ASC 835-30, with the difference treated as a capital contribution. ASC 835-30 does **not** apply to loans between a parent and its subsidiaries or between subsidiaries of a common parent, so those loans are often carried at face and disclosed.
 
 **Present Value Calculation:**
 - PV = $500,000 / (1.06)^5 = $373,629
@@ -218,7 +222,7 @@ Dr. Interest Expense                  $22,418
 - Lease term: 10 years
 
 **Analysis:**
-The above-market rent may represent additional compensation to the CEO.
+ASC 842 accounts for a related party lease on its legally enforceable terms, not at market rent (a private company may elect to use the written terms for common control leases under ASU 2023-01). The off-market element is dealt with mainly by disclosure. A 10-year lease also requires an ROU asset and lease liability; the entries below show only the period cost.
 
 **Journal Entry (Monthly):**
 ```
@@ -226,7 +230,7 @@ Dr. Rent Expense                      $15,000
     Cr. Cash                                   $15,000
 ```
 
-**Alternative Treatment (if appropriate):**
+**Alternative Treatment (only if the facts show the excess is payment for something other than the lease, such as the CEO's services):**
 ```
 Dr. Rent Expense                      $12,000
 Dr. Compensation Expense               $3,000
@@ -244,17 +248,20 @@ Dr. Compensation Expense               $3,000
 **Facts:**
 - Parent company sells inventory to subsidiary
 - Transfer price: $1,000,000 (cost: $700,000)
-- Subsidiary holds $200,000 at year-end
+- Subsidiary still holds $200,000 of the goods (at transfer price) at year-end; the rest was sold to outsiders
+- Profit margin: $300,000 ÷ $1,000,000 = 30%; unrealized profit: $200,000 × 30% = $60,000
 
 **Consolidation Entries:**
 
 **Eliminate intercompany sale:**
 ```
 Dr. Sales—Parent                   $1,000,000
-    Cr. Cost of Sales—Parent                 $700,000
-    Cr. Inventory—Subsidiary                 $300,000
+    Cr. Cost of Sales                        $940,000
+    Cr. Inventory—Subsidiary                  $60,000
 (Eliminate intercompany sale; defer unrealized profit)
 ```
+
+**Proof:** Consolidated cost of sales is $700,000 + $800,000 − $940,000 = $560,000, which is the original cost of the 80% sold ($700,000 × 80%). Inventory is $140,000, the original cost of the 20% still on hand.
 
 **Note:** While eliminated in consolidation, may require disclosure in subsidiary's standalone statements.
 
@@ -265,7 +272,8 @@ Dr. Sales—Parent                   $1,000,000
 ### Variable Interest Entities (VIEs)
 
 Related party analysis is critical for VIE determination:
-- Related party groups may be considered single decision maker
+- Related party groups may together have power and economics
+- Private companies may elect not to apply VIE guidance to qualifying common control entities (ASU 2018-17)
 - Requires careful analysis of relationships
 - See ASC 810 for consolidation guidance
 
@@ -432,23 +440,24 @@ with those available from unrelated suppliers.
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2023-01** | Leases—Common Control | New guidance for related party leases |
-| **ASU 2018-17** | VIE Amendments | Related party considerations in VIE |
+| **ASU 2023-01** | Leases—Common Control | Written-terms expedient (private companies and certain NFPs); leasehold improvement rule (all entities). Fiscal years beginning after 12/15/2023 |
+| **ASU 2018-17** | VIE Amendments | Private company common control alternative; proportionate treatment of common control indirect interests |
 | **ASU 2015-02** | Consolidation Amendments | Related party impact on VIE |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 850](https://asc.fasb.org/)
 - [FASB ASC 810 (Consolidation)](https://asc.fasb.org/)
 - [FASB ASC 835 (Interest)](https://asc.fasb.org/)
-- [SEC Regulation S-K, Item 404](https://www.sec.gov/)
-- [AICPA Audit Guide—Related Parties](https://www.aicpa.org/)
-- [KPMG: Handbook—Consolidation](https://frv.kpmg.us/)
-- [PwC: Related Party Transactions Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Related Parties](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments](https://www.ey.com/)
+- [SEC](https://www.sec.gov/) — search for: Regulation S-K, Item 404
+- [AICPA](https://www.aicpa.org/) — search for: AU-C Section 550, Related Parties
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Consolidation
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation Guide
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments
 
 ---
 

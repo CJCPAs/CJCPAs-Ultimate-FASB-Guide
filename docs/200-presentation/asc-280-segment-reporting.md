@@ -1,31 +1,31 @@
 # ASC 280: Segment Reporting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for disclosing information about operating segments in annual and interim financial reports.
 
 ## Overview
 
 ASC 280 requires public entities to report financial and descriptive information about their reportable operating segments. The standard uses the "management approach"—segments are based on how management organizes the entity for making operating decisions and assessing performance.
 
-**Core Principle:**
-> "Segment information shall be reported on the basis that is used internally for evaluating segment performance and deciding how to allocate resources to segments."
+**Core Principle (paraphrased):**
+> Segment information shall be reported on the basis that is used internally for evaluating segment performance and deciding how to allocate resources to segments.
 
 ---
 
 ## Scope
 
 ### Applies To:
-- Public business entities (SEC registrants)
-- Entities required to file financial statements with SEC
-- Entities that have issued debt or equity securities traded in public markets
+- **Public entities** as ASC 280 defines them (this is not the same term as "public business entity"): entities with debt or equity securities traded in a public market, required to file financial statements with the SEC, or filing for a public offering
 
 ### Does NOT Apply To:
-- Private companies
+- Private companies (they may provide segment information voluntarily)
 - Not-for-profit organizations
 - Employee benefit plans
 
 ### Interim Periods
 
-Certain disclosures required in interim periods (less extensive than annual).
+Since ASU 2023-07, nearly all annual disclosures about segment profit or loss and assets are also required in interim periods.
 
 ---
 
@@ -185,9 +185,8 @@ Generally, more than 10 segments suggests too much detail—consider aggregating
 ### ASU 2023-07 Enhanced Requirements (Effective 2024/2025)
 
 **Significant Segment Expenses:**
-- Disclose significant expense categories regularly provided to CODM
-- Disclose expenses included in segment profit/loss
-- New requirement for enhanced transparency
+- Disclose, by segment, significant expense categories that are **both** regularly provided to the CODM **and** included in reported segment profit or loss
+- Disclose "other segment items" by amount, with a description of what they contain
 
 **CODM Information:**
 - Identify title and position of CODM
@@ -237,6 +236,8 @@ Generally, more than 10 segments suggests too much detail—consider aggregating
 
 ## Reconciliation Example
 
+Segment D is reportable because it meets the profit/loss test in Example 2, even though it fails the revenue test in Example 1.
+
 **Segment Revenue to Consolidated Revenue:**
 
 | | Amount |
@@ -244,7 +245,8 @@ Generally, more than 10 segments suggests too much detail—consider aggregating
 | Segment A revenue | $450,000 |
 | Segment B revenue | $330,000 |
 | Segment C revenue | $220,000 |
-| All other segments | $100,000 |
+| Segment D revenue | $80,000 |
+| All other segments (Segment E) | $20,000 |
 | Elimination of intersegment revenue | ($100,000) |
 | **Consolidated revenue** | **$1,000,000** |
 
@@ -255,7 +257,7 @@ Generally, more than 10 segments suggests too much detail—consider aggregating
 | Segment A profit | $100,000 |
 | Segment B profit | $50,000 |
 | Segment C loss | ($30,000) |
-| All other segments loss | ($80,000) |
+| Segment D loss | ($80,000) |
 | Corporate expenses | ($25,000) |
 | Elimination of intersegment profit | ($5,000) |
 | Interest expense—corporate | ($10,000) |
@@ -294,7 +296,9 @@ Generally, more than 10 segments suggests too much detail—consider aggregating
 | Intersegment revenues |
 | Segment profit or loss |
 | Significant expense categories (ASU 2023-07) |
-| Total assets (if significant change) |
+| Segment assets, if provided to the CODM (ASU 2023-07) |
+| Other annual profit/loss items, such as depreciation and interest (ASU 2023-07) |
+| CODM title and position, and how the CODM uses the measure (ASU 2023-07) |
 | Changes in basis of segmentation |
 | Reconciliation to consolidated amounts |
 
@@ -311,14 +315,18 @@ Generally, more than 10 segments suggests too much detail—consider aggregating
 | **CODM title** | Identify CODM by title and position |
 | **CODM measure** | Describe measure of profit/loss used by CODM |
 | **Interim disclosures** | Extend significant expense disclosure to interim periods |
-| **Single segment** | All disclosures apply to single-segment entities |
+| **Single segment** | All disclosures apply to public entities with a single reportable segment |
+| **Multiple measures** | More than one segment profit/loss measure may be reported; at least one must be the measure most consistent with GAAP |
 
 ### Effective Dates
 
 | Entity Type | Effective Date |
 |-------------|----------------|
 | Public companies (annual) | Fiscal years beginning after December 15, 2023 |
-| Public companies (interim) | Fiscal years beginning after December 15, 2024 |
+| Public companies (interim) | Interim periods within fiscal years beginning after December 15, 2024 |
+| Private companies | Not applicable at any date |
+
+Sources: [FASB project page](https://www.fasb.org/projects/recently-completed-projects/segment-reporting); [KPMG handbook, post-ASU 2023-07](https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2024/handbook-segment-reporting-post-asu-2023-07.pdf). Apply retrospectively to all periods presented.
 
 ### Example: Significant Expenses Disclosure
 
@@ -330,8 +338,8 @@ Generally, more than 10 segments suggests too much detail—consider aggregating
 | Cost of goods sold | (200,000) |
 | Employee compensation | (75,000) |
 | Depreciation | (25,000) |
-| Segment profit | $150,000 |
-| Other segment items | ($50,000) |
+| Revenue less significant expenses (subtotal) | $150,000 |
+| Other segment items (describe what they include) | ($50,000) |
 | **Reported segment profit** | **$100,000** |
 
 ---
@@ -365,7 +373,7 @@ Generally, more than 10 segments suggests too much detail—consider aggregating
 
 The Company has three reportable segments: Consumer Products, Commercial Solutions, and Technology Services. Segments are based on the Company's management structure and internal reporting.
 
-The Chief Executive Officer is the CODM and evaluates segment performance based on segment operating income, which excludes corporate expenses, interest, and income taxes.
+The Chief Executive Officer is the CODM. The CODM evaluates segment performance based on segment operating income, which excludes corporate expenses, interest, and income taxes, and uses it to compare actual results with budget when deciding how to allocate capital and personnel.
 
 **Segment Data (Year Ended December 31, 20X2):**
 
@@ -435,12 +443,14 @@ The Chief Executive Officer is the CODM and evaluates segment performance based 
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 280](https://asc.fasb.org/)
-- [SEC Staff Guidance on Segment Reporting](https://www.sec.gov/)
-- [KPMG: Handbook—Segment Reporting](https://frv.kpmg.us/)
-- [PwC: Financial Statement Presentation Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Segment Reporting](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Segment Reporting](https://www.ey.com/)
+- [SEC](https://www.sec.gov/) — search for: Segment reporting
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Segment Reporting
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Segment Reporting
+- [EY](https://www.ey.com/) — search for: Segment Reporting
 
 ---
 

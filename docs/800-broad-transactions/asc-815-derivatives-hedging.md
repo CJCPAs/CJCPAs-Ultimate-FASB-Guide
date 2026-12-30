@@ -1,13 +1,15 @@
 # ASC 815: Derivatives and Hedging
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for accounting for derivative instruments and hedging activities.
 
 ## Overview
 
 ASC 815 requires all derivatives to be recognized on the balance sheet at fair value. Depending on the purpose for which the derivative is held and whether it qualifies for hedge accounting, changes in fair value are recognized either in earnings or in other comprehensive income.
 
-**Core Principle:**
-> "All derivative instruments shall be recognized as either assets or liabilities in the statement of financial position and measured at fair value."
+**Core Principle (paraphrased):**
+> All derivative instruments shall be recognized as either assets or liabilities in the statement of financial position and measured at fair value.
 
 ---
 
@@ -25,6 +27,7 @@ ASC 815 requires all derivatives to be recognized on the balance sheet at fair v
 - Certain financial guarantee contracts (ASC 460)
 - Certain contracts indexed to entity's own stock (ASC 815-40)
 - Certain loan commitments (ASC 825)
+- Certain non-exchange-traded contracts with underlyings based on the operations or activities of one of the parties ([ASU 2025-07](https://www.crowe.com/insights/take-into-account/fasb-issues-derivatives-scope-refinements); annual periods beginning after December 15, 2026, all entities)
 
 ---
 
@@ -117,7 +120,7 @@ Formal documentation must include:
 - Prospective assessment that hedge will be highly effective
 
 **Ongoing:**
-- Assess at each reporting date (or when financial statements issued)
+- Assess whenever financial statements or earnings are reported, and at least every three months (see private company timing relief below)
 - If hedge ceases to be highly effective → Discontinue hedge accounting
 
 ### Qualifying Hedged Items
@@ -130,7 +133,7 @@ Formal documentation must include:
 
 ### Qualifying Hedging Instruments
 
-- Written options only if combined with purchased options or if time value excluded
+- Net written options qualify only if they pass the written-option test in ASC 815-20-25-94
 - Proportion of derivative may be designated (but not partial term)
 - Compound derivatives may qualify
 
@@ -150,7 +153,7 @@ Formal documentation must include:
 - Company issues $10,000,000 fixed-rate debt at 5%
 - Company enters interest rate swap: pay floating/receive fixed
 - Objective: Convert fixed-rate exposure to floating-rate
-- Year 1: Interest rates rise; swap fair value = $200,000 asset
+- Year 1: Interest rates fall; swap fair value = $200,000 asset, and the debt's fair value rises by the same amount
 
 **Journal Entries—Year 1:**
 
@@ -172,7 +175,7 @@ Dr. Loss on Hedge (Income)         $200,000
 
 The adjustment to the hedged item becomes part of its carrying amount and is:
 - Amortized over remaining life (for debt/assets with finite lives)
-- Considered in impairment testing (for equity securities, inventory)
+- Included in the carrying amount when the hedged item is tested for impairment or write-down (e.g., inventory)
 
 ---
 
@@ -181,8 +184,8 @@ The adjustment to the hedged item becomes part of its carrying amount and is:
 ### Mechanics
 
 1. Record derivative at fair value
-2. Effective portion of gain/loss → OCI
-3. Ineffective portion → Earnings immediately
+2. If the hedge is highly effective, the **entire** gain/loss included in the effectiveness assessment → OCI
+3. No ineffectiveness is separately recorded in earnings (ASU 2017-12 removed that step)
 4. Reclassify from OCI to earnings when hedged item affects earnings
 
 ### Example: Cash Flow Hedge of Forecasted Purchase
@@ -199,23 +202,31 @@ Dr. Derivative Asset—Forward       $50,000
     Cr. OCI—Cash Flow Hedge                 $50,000
 ```
 
-**When Inventory Purchased:**
+**When Inventory Purchased (at the market price):**
 ```
 Dr. Inventory                      $XXX
     Cr. Cash                                $XXX
 
-Dr. OCI—Cash Flow Hedge            $50,000
-    Cr. Inventory                           $50,000
+Dr. Cash                           $50,000
+    Cr. Derivative Asset—Forward            $50,000
+```
+The $50,000 gain **stays in AOCI**. US GAAP does not allow it to be moved into the cost of inventory (that "basis adjustment" is IFRS 9 treatment).
+
+**When Inventory Is Sold:**
+```
+Dr. AOCI—Cash Flow Hedge           $50,000
+    Cr. Cost of Goods Sold                  $50,000
 ```
 
-**Result:** Inventory recorded at locked-in price
+**Result:** Cost of goods sold reflects the locked-in price in the period of sale
 
 ### Discontinued Cash Flow Hedges
 
 | Reason for Discontinuance | Accounting |
 |---------------------------|------------|
 | Hedge no longer effective | OCI remains until forecasted transaction affects earnings |
-| Forecasted transaction no longer probable | Immediately reclassify OCI to earnings |
+| Forecasted transaction no longer probable, but still reasonably possible | Stop hedge accounting going forward; OCI remains until the transaction affects earnings |
+| **Probable that the forecasted transaction will not occur** (by the end of the specified period or within two months after) | Immediately reclassify OCI to earnings |
 | Hedging relationship dedesignated | OCI remains until forecasted transaction affects earnings |
 
 ---
@@ -225,7 +236,7 @@ Dr. OCI—Cash Flow Hedge            $50,000
 ### Mechanics
 
 1. Hedge of foreign currency exposure of net investment in foreign operation
-2. Effective portion → CTA (component of OCI)
+2. If highly effective, the entire gain/loss included in the effectiveness assessment → CTA (component of OCI)
 3. Reclassify to earnings upon sale or substantial liquidation of foreign operation
 
 ### Qualifying Instruments
@@ -278,9 +289,9 @@ If critical terms of hedging instrument and hedged item match:
 
 For interest rate swaps hedging debt, may assume perfect effectiveness if **ALL** criteria met:
 - Notional = Principal
-- Fair value of swap at inception is zero
-- Fixed rate on swap = fixed rate on debt
-- Other specific criteria in ASC 815
+- Fair value of swap at inception is zero (with limited exceptions)
+- Net settlements are computed the same way for each settlement period
+- Other specific criteria in ASC 815-20-25-104 to -106
 
 ---
 
@@ -302,9 +313,8 @@ A derivative embedded within a host contract.
 
 | Host Contract | Embedded Derivative | Bifurcate? |
 |---------------|---------------------|------------|
-| Fixed-rate debt | Interest rate cap | No (related) |
-| Debt in functional currency | Conversion to stock | No (indexed to own stock—ASC 815-40) |
-| Debt denominated in foreign currency | Currency component | May require analysis |
+| Variable-rate debt | Interest rate cap at or out of the money when issued | Generally no (closely related) |
+| Debt denominated in foreign currency | Currency component | Generally no (specific exception, ASC 815-15-15-10) |
 | Lease with variable rent based on sales | No underlying price/rate risk | No |
 | Debt with equity conversion feature | Conversion option | Analyze under ASC 815-40 |
 
@@ -323,21 +333,26 @@ A derivative embedded within a host contract.
 **Receive-Variable, Pay-Fixed Swaps (ASU 2014-03):**
 
 Private companies may elect simplified hedge accounting for swaps that:
-- Have specified terms
-- Are designated as hedging variable-rate borrowings
-- Meet simplified effectiveness requirements
+- Use the same index and reset period as the borrowing
+- Have typical terms, with no floor or cap unless the borrowing has a comparable one
+- Match the borrowing's repricing and settlement dates, or differ by no more than a few days
+- Have a fair value at or near zero at inception
+- Have a notional amount that does not exceed the borrowing's principal
+- Have a term that does not extend past the borrowing's term
 
-**Benefit:** Combined instrument approach—no bifurcation, simplified measurement
+The swap and the loan do **not** have to be with the same counterparty.
 
-### Last-of-Layer Hedging (ASU 2017-12)
+**Benefit:** Assume no ineffectiveness; may measure the swap at settlement value instead of fair value; documentation is due by the date the first annual statements after inception are available to be issued. The swap and debt are still recorded separately. [ASU 2014-03](https://storage.fasb.org/ASU%202014-03.pdf)
 
-Allows fair value hedging of a stated amount of a closed portfolio of prepayable assets (last layer not expected to be prepaid).
+### Portfolio Layer Method (formerly Last-of-Layer)
 
-**Benefit:** Hedge bottom layer of portfolio that is unlikely to prepay
+Allows fair value hedging of a stated amount of a closed portfolio that is not expected to be affected by prepayments, defaults, or other events. ASU 2017-12 introduced it for prepayable assets; ASU 2022-01 renamed it, allowed multiple layers, and extended it to nonprepayable assets (fiscal years beginning after December 15, 2022 for PBEs, December 15, 2023 for all others).
+
+**Benefit:** Hedge a stable layer of a portfolio that is unlikely to prepay
 
 ### Partial-Term Hedging
 
-May hedge only a portion of the time period of a hedged item (not just full term).
+May hedge only a portion of the time period of a hedged item (not just full term) in a fair value hedge of interest rate risk.
 
 ### Excluded Components
 
@@ -363,6 +378,14 @@ May exclude certain components from effectiveness assessment:
 | **Partial-term hedging** | Explicitly permitted |
 | **Presentation** | Derivatives in same line as hedged item |
 | **Disclosures** | Enhanced tabular disclosures |
+
+### More Recent Changes
+
+| ASU | Change | Effective (annual periods beginning after) |
+|-----|--------|--------------------------------------------|
+| **ASU 2025-09** | Five hedge accounting improvements, including similar-risk assessment for groups of forecasted transactions, choose-your-rate debt, and nonfinancial forecasted transactions | 12/15/2026 (PBEs); 12/15/2027 (all others). [BDO summary](https://arch.bdo.com/FASB-Improves-Hedge-Accounting-2025) |
+| **ASU 2025-07** | New derivative scope exception (see Scope above) | 12/15/2026 (all) |
+| **ASU 2022-01** | Portfolio layer method | 12/15/2022 (PBEs); 12/15/2023 (all others) |
 
 ### Presentation Requirements
 
@@ -400,7 +423,7 @@ Dr. Interest Expense               $12,500   (Net swap payment)
     Cr. Cash—Swap Settlement                 $12,500
 ```
 
-*Record swap fair value change (effective portion to OCI):*
+*Record swap fair value change (hedge is highly effective, so all to OCI):*
 ```
 Dr. OCI—Cash Flow Hedge            $25,000
     Cr. Derivative Liability—Swap           $25,000
@@ -413,13 +436,13 @@ Dr. OCI—Cash Flow Hedge            $25,000
 ### Example 2: Forward Contract—Fair Value Hedge of Firm Commitment
 
 **Facts:**
-- Company commits to sell 10,000 units at $50/unit in 6 months
-- Enters forward contract to buy 10,000 units at $48/unit (hedging commodity price risk)
+- Company has a firm commitment to sell 10,000 units at $50/unit in 6 months and does not yet own the units
+- Enters forward contract to buy 10,000 units at $48/unit (hedging commodity price risk); $48 is the forward price on that date
 - At settlement date: Market price = $55
 - Forward contract gain = 10,000 × ($55 - $48) = $70,000
-- Firm commitment loss (locked in at lower price) = 10,000 × ($50 - $55) = ($50,000)
+- Change in value of firm commitment since the hedge began = 10,000 × ($48 - $55) = ($70,000)
 
-**Note:** Mismatch because hedge ratio not 1:1 (selling 10K, bought forward for 10K but at different strike)
+**Note:** The commitment is measured by the change in the forward price since inception of the hedge, not by comparing the $50 contract price with market. The two changes offset. (Time value of money is ignored.)
 
 **Journal Entries:**
 
@@ -431,17 +454,28 @@ Dr. Derivative Asset—Forward       $70,000
 
 *Firm commitment adjustment:*
 ```
-Dr. Loss on Hedge (Income)         $50,000
-    Cr. Firm Commitment Liability           $50,000
+Dr. Loss on Hedge (Income)         $70,000
+    Cr. Firm Commitment Liability           $70,000
 ```
 
-*Settle forward:*
+*Settle forward by taking delivery:*
 ```
-Dr. Inventory                      $480,000  (10K × $48)
-Dr. Cash                           $70,000   (Forward settlement)
+Dr. Inventory                      $550,000  (10K × $55 market)
     Cr. Derivative Asset—Forward            $70,000
-    Cr. Cash                                $480,000
+    Cr. Cash                                $480,000  (10K × $48)
 ```
+
+*Deliver under the sales commitment:*
+```
+Dr. Cash                           $500,000  (10K × $50)
+Dr. Firm Commitment Liability      $70,000
+    Cr. Revenue                             $570,000
+
+Dr. Cost of Goods Sold             $550,000
+    Cr. Inventory                           $550,000
+```
+
+**Result:** Gross profit of $20,000, the margin locked in when the hedge began: 10,000 × ($50 - $48)
 
 ---
 
@@ -501,10 +535,10 @@ Present fair value hedge gains/losses, cash flow hedge amounts in OCI, and amoun
 ### 2. Effectiveness Testing
 - Not testing at required intervals
 - Using inappropriate methods
-- Ignoring ineffectiveness
+- Continuing hedge accounting after a hedge is no longer highly effective
 
 ### 3. Forecasted Transaction Issues
-- Transaction no longer probable
+- Reclassifying AOCI too early: required only when it is probable the transaction will **not** occur
 - Timing changes affecting hedge relationship
 - Not monitoring forecast probability
 
@@ -527,12 +561,14 @@ Present fair value hedge gains/losses, cash flow hedge amounts in OCI, and amoun
 **Qualifying Swaps:**
 - Receive-variable, pay-fixed
 - Designated as hedging variable-rate debt
-- Certain term requirements
+- Meet the criteria listed under [Private Company Practical Expedient](#private-company-practical-expedient)
 
 **Benefits:**
-- No effectiveness testing
-- Combined accounting with debt
-- Simplified documentation
+- Hedge assumed to have no ineffectiveness
+- Income statement charge for interest close to a fixed-rate loan
+- Extended documentation deadline
+
+**Timing relief for other hedges (ASU 2017-12):** Private companies that are not financial institutions may complete certain hedge documentation and quarterly effectiveness assessments by the date the next interim (if applicable) or annual financial statements are available to be issued. The hedging relationship, hedged risk, and hedged item must still be documented at inception.
 
 ### Cost-Benefit of Hedge Accounting
 
@@ -545,11 +581,13 @@ Many private companies choose to:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 815](https://asc.fasb.org/)
-- [KPMG: Handbook—Derivatives and Hedging](https://frv.kpmg.us/)
-- [PwC: Derivatives and Hedging Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Accounting for Derivative Instruments and Hedging Activities](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Derivatives and Hedging](https://www.ey.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Derivatives and Hedging
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Derivatives and Hedging Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Accounting for Derivative Instruments and Hedging Activities
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments—Derivatives and Hedging
 
 ---
 

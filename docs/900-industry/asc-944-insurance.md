@@ -1,13 +1,15 @@
 # ASC 944: Financial Services—Insurance
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting guidance for insurance and reinsurance entities.
 
 ## Overview
 
 ASC 944 provides comprehensive accounting guidance for insurance entities, covering life and property/casualty insurance contracts, reinsurance, and related activities. Insurance accounting is highly specialized with unique concepts for loss reserving, premium recognition, and deferred acquisition costs.
 
-**Core Principle:**
-> "Insurance contracts create obligations to provide coverage and services, with premiums recognized over the coverage period and liabilities established for future policy benefits and claims."
+**Core Principle (summary, not a quotation):**
+> Insurance contracts create obligations to provide coverage and services, with premiums recognized over the coverage period and liabilities established for future policy benefits and claims.
 
 ---
 
@@ -91,7 +93,7 @@ Dr. Unearned Premium                $1,000
 | **Traditional life** | Over premium-paying period |
 | **Universal life** | As amounts assessed |
 | **Annuities (deferred)** | Not revenue (deposit) |
-| **Annuities (immediate)** | Over payout period |
+| **Annuities (immediate, life-contingent)** | Premium when due; profit in excess of net premium is deferred and recognized over the payout period |
 
 ---
 
@@ -157,9 +159,9 @@ Dr. Benefit Expense               $100,000
 
 | Cost Type | Capitalize? |
 |-----------|-------------|
-| **Agent commissions** | Yes |
-| **Underwriting costs** | Yes (direct) |
-| **Policy issuance** | Yes (direct) |
+| **Agent commissions** | Yes, if incremental to a successfully acquired contract |
+| **Underwriting costs** | Yes, direct costs of successful contracts only |
+| **Policy issuance** | Yes, direct costs of successful contracts only |
 | **Advertising** | Generally no |
 | **General overhead** | No |
 
@@ -172,7 +174,8 @@ Amortize over policy coverage period (with premium)
 
 **Long-Duration:**
 ```
-Amortize over benefit period or premium-paying period
+After ASU 2018-12 (LDTI): constant level basis over the expected
+term of the related contracts. No interest accrues on the balance.
 ```
 
 ### Journal Entries
@@ -232,8 +235,8 @@ Dr. Reinsurance Recoverable       $75,000
 
 | Area | Change |
 |------|--------|
-| **Liability measurement** | Updated assumptions |
-| **DAC amortization** | Simplified—straight-line |
+| **Liability measurement** | Cash flow assumptions reviewed at least annually; discount rate (upper-medium-grade fixed-income yield) updated each reporting date through OCI |
+| **DAC amortization** | Simplified—constant level basis over expected contract term |
 | **Market risk benefits** | Fair value |
 | **Disclosures** | Enhanced |
 
@@ -241,9 +244,11 @@ Dr. Reinsurance Recoverable       $75,000
 
 | Entity Type | Effective |
 |-------------|-----------|
-| **SEC filers (large)** | 2023 |
-| **Other SEC filers** | 2025 |
-| **All others** | 2025 |
+| **SEC filers, excluding smaller reporting companies** | Fiscal years beginning after December 15, 2022 (calendar 2023) |
+| **Smaller reporting companies** | Fiscal years beginning after December 15, 2024 (calendar 2025) |
+| **All others, including private companies** | Fiscal years beginning after December 15, 2024 (calendar 2025); interim periods within fiscal years beginning after December 15, 2025 |
+
+Source: [Deloitte Heads Up on LDTI and ASU 2022-05](https://dart.deloitte.com/USDART/home/publications/deloitte/heads-up/2022/insurance-derecognized-contracts)
 
 ---
 
@@ -279,7 +284,7 @@ Dr. Amortization Expense            $1,250
 
 **Facts—Auto Insurance Portfolio:**
 
-| Development Year | Paid Losses | Case Reserves | Ultimate Est. |
+| Accident Year | Paid Losses | Case Reserves | Ultimate Est. |
 |------------------|-------------|---------------|---------------|
 | 2020 | $800,000 | $50,000 | $875,000 |
 | 2021 | $1,000,000 | $150,000 | $1,250,000 |
@@ -292,6 +297,8 @@ Dr. Amortization Expense            $1,250
 2022: $1,500,000 - $600,000 = $900,000
 Total Reserve: $1,225,000
 ```
+
+Of that total, case reserves are $600,000 and IBNR (including expected development on known claims) is $625,000.
 
 ---
 
@@ -362,11 +369,11 @@ EQUITY
 | **Investments** | Various | Mostly amortized cost |
 | **Reinsurance** | Asset | Offset allowed |
 | **Non-admitted assets** | Included | Excluded |
-| **Policy reserves** | Net premium | Gross premium |
+| **Policy reserves** | Net premium method, updated assumptions | Prescribed statutory methods (for example, CRVM or principle-based reserving) |
 
-### Reconciliation Required
+### Statutory Disclosures
 
-Insurance companies typically reconcile GAAP equity to statutory surplus.
+GAAP statements disclose statutory capital and surplus and related restrictions (ASC 944-505-50). Many insurers also prepare a reconciliation of GAAP equity to statutory surplus.
 
 ---
 
@@ -419,18 +426,21 @@ Insurance companies typically reconcile GAAP equity to statutory surplus.
 |-----|-------|--------|
 | **ASU 2018-12** | LDTI | Major long-duration changes |
 | **ASU 2019-09** | LDTI Effective Date | Deferred adoption |
-| **ASU 2020-11** | LDTI Amendments | Targeted improvements |
+| **ASU 2020-11** | LDTI Effective Date | One-year deferral and early application relief |
+| **ASU 2022-05** | LDTI Transition for Sold Contracts | Optional relief for contracts derecognized before the effective date |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 944](https://asc.fasb.org/)
-- [NAIC Statutory Accounting Principles](https://www.naic.org/)
+- [NAIC](https://www.naic.org/) — search for: Statutory Accounting Principles
 - [Casualty Actuarial Society](https://www.casact.org/)
 - [Society of Actuaries](https://www.soa.org/)
-- [KPMG: Insurance Accounting Guide](https://frv.kpmg.us/)
-- [PwC: Insurance Industry Guide](https://viewpoint.pwc.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Insurance Accounting Guide
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Insurance Industry Guide
 - [Deloitte: Insurance Industry Updates](https://www.deloitte.com/)
 
 ---

@@ -1,5 +1,7 @@
 # ASC 835: Interest
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Imputation of interest, capitalization of interest, and interest income recognition.
 
 ## Overview
@@ -9,7 +11,7 @@ ASC 835 provides guidance on three key aspects of interest accounting:
 2. **Capitalization of interest** on assets constructed for own use
 3. **Interest income and expense** recognition
 
-> **Core Principle:** Economic substance should prevail over form—transactions should reflect a realistic interest component even when not explicitly stated.
+> **Core Principle (paraphrased):** Economic substance should prevail over form—transactions should reflect a realistic interest component even when not explicitly stated.
 
 ---
 
@@ -20,7 +22,7 @@ ASC 835 provides guidance on three key aspects of interest accounting:
 Capitalize interest on assets:
 - Constructed or produced for an entity's **own use**
 - Constructed or produced for **sale or lease** as discrete projects
-- **Equity method investments** when investee is using funds for qualifying assets
+- **Equity method investments** when investee has activities in progress to begin its planned principal operations and is using funds for qualifying assets
 
 ### Qualifying Assets
 
@@ -123,9 +125,13 @@ Do NOT impute interest for:
 
 **Use in order of preference:**
 
-1. **Established exchange price** of goods/services
-2. **Market rate** for similar instruments
-3. **Imputed rate** that discounts to FV of goods/services
+1. **Established exchange price** of the goods/services (the discount is the difference from face, and the rate follows)
+2. **Market value of the note**, if more clearly evident
+3. **Imputed rate:** the rate the debtor would pay for similar financing from an independent lender at that date
+
+**Sales to customers:** A significant financing component in an ASC 606 contract follows ASC 606-10-32-15 to -20, using the rate of a separate financing transaction at contract inception.
+
+**Related parties:** ASC 835-30 does not apply to transactions between a parent and its subsidiaries or between subsidiaries of a common parent.
 
 ### Example—Zero-Interest Note
 
@@ -175,17 +181,17 @@ Interest = Carrying Amount × Effective Rate × Time
 
 **Amortization Schedule Example:**
 
-Note: $100,000 face, $95,000 proceeds, 5% stated rate, 6% effective rate, 5 years
+Note: $100,000 face, $95,788 proceeds, 5% stated rate, 6% effective rate, 5 years, annual payments
 
 | Year | Beginning Balance | Interest (6%) | Cash (5%) | Amortization | Ending Balance |
 |------|------------------|---------------|-----------|--------------|----------------|
-| 1 | $95,000 | $5,700 | $5,000 | $700 | $95,700 |
-| 2 | $95,700 | $5,742 | $5,000 | $742 | $96,442 |
-| 3 | $96,442 | $5,787 | $5,000 | $787 | $97,229 |
-| 4 | $97,229 | $5,834 | $5,000 | $834 | $98,063 |
-| 5 | $98,063 | $5,937* | $5,000 | $937 | $100,000 |
+| 1 | $95,788 | $5,747 | $5,000 | $747 | $96,535 |
+| 2 | $96,535 | $5,792 | $5,000 | $792 | $97,327 |
+| 3 | $97,327 | $5,840 | $5,000 | $840 | $98,167 |
+| 4 | $98,167 | $5,890 | $5,000 | $890 | $99,057 |
+| 5 | $99,057 | $5,943 | $5,000 | $943 | $100,000 |
 
-*Rounded to reach face value
+$95,788 is the present value at 6% of the $100,000 face and five $5,000 payments.
 
 ---
 
@@ -197,6 +203,7 @@ Note: $100,000 face, $95,000 proceeds, 5% stated rate, 6% effective rate, 5 year
 |------|--------------|
 | Discount on notes receivable | Contra-asset (deducted from notes) |
 | Discount on notes payable | Contra-liability (deducted from notes) |
+| Debt issuance costs | Contra-liability (deducted from the related debt), amortized to interest expense; costs of a line of credit may be shown as an asset |
 | Capitalized interest | Part of asset cost |
 
 ### Income Statement
@@ -239,9 +246,11 @@ If activities on qualifying asset are suspended:
 
 ### Equity Method Investments
 
-Capitalize interest on additional investment when:
-- Investee has activities in progress for qualifying assets
-- Investee is capitalizing interest
+The investment itself is a qualifying asset only while:
+- The investee has activities in progress necessary to begin its planned principal operations, and
+- The investee is using the funds to acquire qualifying assets
+
+Capitalization stops when the investee's planned principal operations begin. It does not depend on whether the investee capitalizes interest.
 
 ---
 
@@ -296,9 +305,6 @@ Capitalize interest on additional investment when:
 ## External Resources
 
 - [FASB ASC 835](https://asc.fasb.org/)
-- [AICPA Practice Aid: Interest Capitalization](https://www.aicpa.org/)
-- [SEC Staff Accounting Bulletin: Interest Capitalization](https://www.sec.gov/)
-- [KPMG: Handbook—Interest](https://frv.kpmg.us/)
 
 ---
 

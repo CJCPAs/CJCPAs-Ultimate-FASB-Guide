@@ -1,13 +1,15 @@
 # ASC 405: Liabilities
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > General guidance on liability recognition, measurement, and extinguishment.
 
 ## Overview
 
 ASC 405 provides general guidance on liability accounting, focusing on when and how liabilities should be derecognized (extinguished). This topic establishes the framework for understanding when an entity is relieved of its obligation and addresses in-substance defeasance and other extinguishment scenarios.
 
-**Core Principle:**
-> "A liability should be derecognized when and only when it has been extinguished—either by the debtor paying the creditor, or by the debtor being legally released from being the primary obligor."
+**Core Principle (paraphrased):**
+> A liability should be derecognized when and only when it has been extinguished—either by the debtor paying the creditor, or by the debtor being legally released from being the primary obligor.
 
 ---
 
@@ -30,7 +32,7 @@ ASC 405 provides general guidance on liability accounting, focusing on when and 
 
 | Term | Definition |
 |------|------------|
-| **Liability** | Probable future sacrifice of economic benefits arising from present obligations |
+| **Liability** | Present obligation of an entity to transfer an economic benefit (current Concepts Statement 8 definition) |
 | **Extinguishment** | Debtor is relieved of obligation, either by payment or legal release |
 | **In-Substance Defeasance** | Placing assets in trust to service debt (generally does not result in extinguishment) |
 | **Legal Defeasance** | Debtor legally released from obligation |
@@ -51,9 +53,7 @@ A debtor shall derecognize a liability if and only if:
 
 ### In-Substance Defeasance
 
-**Key Rule:** Placing assets in an irrevocable trust to service debt does **NOT** result in extinguishment unless:
-- Debtor is legally released, OR
-- Meets specific criteria for certain government obligations
+**Key Rule:** Placing assets in an irrevocable trust to service debt does **NOT** result in extinguishment by itself. The debt stays on the balance sheet until the creditor is paid or the debtor is legally released as primary obligor.
 
 **Journal Entry (In-Substance Defeasance—No Extinguishment):**
 ```
@@ -112,9 +112,9 @@ Dr. Loss on Extinguishment            $75,000
 
 ## Troubled Debt Restructuring (Historical)
 
-**Note:** For entities that have adopted ASU 2022-02, TDR guidance is eliminated. Below is historical reference.
+**Note:** Only the **creditor** side of TDR accounting is historical. [ASU 2022-02](https://storage.fasb.org/ASU%202022-02.pdf) eliminated it for lenders. **Debtors (borrowers) still apply the TDR guidance in ASC 470-60**, summarized below and in [ASC 470: Debt](asc-470-debt.md). A borrower in financial difficulty that receives a concession must evaluate TDR before applying the 10% test.
 
-### Pre-ASU 2022-02 Treatment
+### Debtor (Borrower) Accounting: Still in Effect
 
 When creditor grants concession to debtor in financial difficulty:
 
@@ -124,13 +124,13 @@ When creditor grants concession to debtor in financial difficulty:
 |-------------------|-----------|
 | **Asset transfer** | Record asset at FV; recognize gain |
 | **Equity issuance** | Record equity at FV; recognize gain |
-| **Term modification** | Compare future cash flows to carrying amount |
+| **Term modification** | Compare total undiscounted future cash payments to carrying amount; gain only if payments are lower |
 
-### Post-ASU 2022-02
+### Creditor (Lender) Accounting After ASU 2022-02
 
-- TDR accounting eliminated
-- Evaluate modifications under general modification guidance
-- Enhanced disclosure requirements for modifications to borrowers with financial difficulty
+- Creditor TDR recognition and measurement eliminated (fiscal years beginning after 12/15/2022, or on adoption of CECL)
+- Creditors evaluate modifications under the general loan refinancing guidance (ASC 310-20)
+- Creditors disclose modifications made to borrowers experiencing financial difficulty
 
 ---
 
@@ -150,10 +150,12 @@ When liability terms are modified (not TDR):
 
 **If modification (< 10%):**
 ```
-Dr. Debt Issuance Costs (new)         $25,000
+Dr. Debt Discount (fees paid to lender)  $25,000
     Cr. Cash                                    $25,000
-(Capitalize new costs; adjust effective rate prospectively)
+(Defer lender fees; adjust effective rate prospectively)
 ```
+
+Costs paid to **third parties** (legal, appraisal) in a modification are expensed as incurred. The treatment is reversed in an extinguishment: lender fees go into the gain or loss, and third-party costs are deferred as issuance costs of the new debt.
 
 ### Extinguishment Accounting
 
@@ -162,7 +164,7 @@ Dr. Debt Issuance Costs (new)         $25,000
 Dr. Old Debt                       $1,000,000
 Dr. Loss on Extinguishment            $30,000
     Cr. New Debt                             $1,000,000
-    Cr. Cash (fees)                             $30,000
+    Cr. Cash (fees to lender)                   $30,000
 (New debt at fair value; old costs written off)
 ```
 
@@ -244,7 +246,7 @@ Dr. Accounts Payable                $100,000
 
 ### Overview
 
-Some mortgage arrangements include lender participation in:
+This topic is codified in ASC 470-30, not ASC 405. Some mortgage arrangements include lender participation in:
 - Property appreciation
 - Property cash flows
 - Both
@@ -254,8 +256,8 @@ Some mortgage arrangements include lender participation in:
 | Element | Treatment |
 |---------|-----------|
 | **Base loan** | Standard liability accounting |
-| **Participation feature** | May be separate liability or combined |
-| **Contingent amounts** | Accrue when determinable |
+| **Participation in appreciation** | Record the fair value of the participation feature as a liability at origination, with a corresponding debt discount; adjust each reporting date |
+| **Participation in operations** | Charge amounts due to the lender to interest expense as incurred |
 
 ---
 
@@ -264,9 +266,9 @@ Some mortgage arrangements include lender participation in:
 ### Premium-Based Assessments
 
 Recognize liability when:
-- Assessment relates to insured event in current/prior period
+- An assessment has been imposed, or information indicates it is probable that one will be
+- The obligating event has occurred on or before the balance sheet date
 - Amount is reasonably estimable
-- Obligating event has occurred
 
 ### Loss-Based Assessments
 
@@ -340,20 +342,22 @@ Many private company debt modifications are straightforward:
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2022-02** | TDR and Vintage | Eliminated TDR; new modification disclosures |
+| **ASU 2022-04** | Supplier Finance Programs (405-50) | Buyers disclose key terms, amounts outstanding, and a rollforward; all entities, fiscal years beginning after 12/15/2022 (rollforward after 12/15/2023) |
+| **ASU 2022-02** | TDR and Vintage | Eliminated TDR accounting for creditors only; new creditor modification disclosures. Debtor guidance unchanged |
 | **ASU 2020-06** | Convertible Instruments | Impacts debt carrying amounts |
-| **ASU 2017-07** | Presentation of Pension Costs | Impacts certain liabilities |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 405](https://asc.fasb.org/)
 - [FASB ASC 470 (Debt)](https://asc.fasb.org/)
 - [FASB ASC 860 (Transfers)](https://asc.fasb.org/)
-- [KPMG: Handbook—Debt and Equity Financing](https://frv.kpmg.us/)
-- [PwC: Financing Transactions Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Debt](https://www.iasplus.com/en-us)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Debt and Equity Financing
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financing Transactions Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Debt
 
 ---
 

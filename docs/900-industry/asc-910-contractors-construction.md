@@ -1,12 +1,14 @@
 # ASC 910: Contractors—Construction
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting for construction contractors including long-term contracts and project accounting.
 
 ## Overview
 
 ASC 910 provides industry-specific guidance for construction contractors, supplementing the general revenue recognition guidance in ASC 606. Construction contracts often span multiple reporting periods and involve significant estimates, making proper accounting critical.
 
-> **Core Principle:** Construction contractors recognize revenue over time when they create or enhance an asset the customer controls, or create an asset with no alternative use and have an enforceable right to payment.
+> **Core Principle (paraphrased):** Construction contractors recognize revenue over time when they create or enhance an asset the customer controls, or create an asset with no alternative use and have an enforceable right to payment.
 
 ---
 
@@ -74,12 +76,14 @@ Revenue Recognized = (Costs Incurred to Date / Total Estimated Costs) × Total C
 - Revenue: 30% × $10,000,000 = $3,000,000
 - Gross profit: $3,000,000 − $2,400,000 = $600,000
 
-**Journal Entry:**
+**Journal Entries (assuming $2,500,000 billed to date):**
 ```
-Dr. Contract Asset (Costs Incurred)      $2,400,000
-Dr. Accounts Receivable                   $500,000
+Dr. Accounts Receivable (billed)         $2,500,000
+Dr. Contract Asset (unbilled)              $500,000
     Cr. Revenue                                $3,000,000
-    (Progress billings assumed)
+
+Dr. Contract Costs (Cost of Revenue)     $2,400,000
+    Cr. Cash/Accounts Payable                  $2,400,000
 ```
 
 ### Example 2: Change in Estimate
@@ -114,8 +118,8 @@ Dr. Accounts Receivable                   $500,000
 | Cost Type | Treatment |
 |-----------|-----------|
 | **Bid costs** | Expense as incurred |
-| **Costs incurred in anticipation** | Expense unless contract is probable |
-| **Mobilization costs** | May be setup activities (capitalize) |
+| **Costs incurred in anticipation** | Expense unless all ASC 340-40-25-5 criteria are met: relate directly to an existing or specifically anticipated contract, generate or enhance resources for future performance, and are expected to be recovered |
+| **Mobilization costs** | Often setup activities; capitalize as fulfillment costs only if the same three criteria are met |
 
 ### Cost Incurred Journal Entry
 
@@ -132,13 +136,13 @@ Dr. Contract Costs                       $500,000
 
 | Type | Description | Treatment |
 |------|-------------|-----------|
-| **Change order** | Customer-requested change | Modify if approved/probable |
-| **Claim** | Additional compensation sought | Recognize if probable and estimable |
+| **Change order** | Change in scope, price, or both | Account for as a modification once enforceable (ASC 606-10-25-10); estimate the price if it is still open |
+| **Claim** | Additional compensation sought | Include only if there is an enforceable right, and only the amount that passes the variable consideration constraint |
 | **Back charges** | Charges to subcontractors | Reduce contract costs |
 
 ### Change Order Accounting
 
-**When approved or probable:**
+**When the change is approved, or the right to payment is otherwise enforceable:**
 
 *Adjust transaction price:*
 ```
@@ -150,12 +154,12 @@ Revised Contract Price = Original Price + Change Order
 ### Claims
 
 **Recognition criteria:**
-- Work performed
-- Claim amount determinable
-- Collection is probable
-- Evidence supports claim
+- The contract or law gives an enforceable right to the additional amount
+- The amount can be estimated (expected value or most likely amount)
+- It is **probable** that including it will not cause a significant reversal of cumulative revenue (ASC 606-10-32-11)
+- Evidence supports the claim
 
-**Conservative approach:** Recognize only amount highly probable of collection
+**Note:** US GAAP uses "probable"; "highly probable" is IFRS 15 wording. The test is about reversal of revenue, not collection.
 
 ---
 
@@ -163,7 +167,7 @@ Revised Contract Price = Original Price + Change Order
 
 ### When Estimated Costs Exceed Contract Price
 
-**Recognize total loss immediately** when identified:
+**Recognize total loss immediately** when identified (ASC 605-35-25-45 to 25-47, which survived when ASC 606 replaced the rest of ASC 605-35):
 
 ```
 Expected Loss = Total Estimated Costs − Total Contract Price
@@ -176,13 +180,18 @@ Expected Loss = Total Estimated Costs − Total Contract Price
 **Expected loss:** $500,000
 
 **Costs incurred to date:** $2,000,000
-**Revenue recognized to date:** $1,818,182 (at percentage of 36.4%)
+**Revenue recognized to date:** $1,818,182 (36.36% × $5,000,000)
+**Loss already in the income statement:** $2,000,000 − $1,818,182 = $181,818
 
-**Journal Entry—Recognize Full Loss:**
+**Provision still needed:** $500,000 − $181,818 = **$318,182**, which equals $500,000 × (1 − 36.36%)
+
+**Journal Entry—Accrue the Remaining Loss:**
 ```
-Dr. Loss on Construction Contract         $500,000
-    Cr. Contract Liability                       $500,000
+Dr. Contract Costs (Provision for Loss)   $318,182
+    Cr. Provision for Contract Losses            $318,182
 ```
+
+Total loss recognized to date is then $181,818 + $318,182 = $500,000. Accruing the full $500,000 on top of the loss already recognized would double count.
 
 ---
 
@@ -224,14 +233,19 @@ Portion of progress billing withheld by customer until contract completion.
 
 ### Accounting
 
-**At billing:**
+**Classify first:**
+- If payment depends on further performance, completion, or customer acceptance, retainage is **not** a receivable. It is part of the net contract asset or contract liability for that contract, even though it has been billed.
+- If only the passage of time remains, it is a receivable (ASC 606-10-45-4).
+- See the [FASB Staff Educational Paper on retainage (April 2025)](https://storage.fasb.org/FASB%20Staff%20Educational%20Paper%E2%80%94Topic%20606%E2%80%94Presentation%20and%20Disclosure%20of%20Retainage%20for%20Construction%20Contractors.pdf). It did not change GAAP.
+
+**At billing (unconditional retainage; use Contract Asset in place of Retainage Receivable if conditional):**
 ```
 Dr. Retainage Receivable                 $100,000
 Dr. Accounts Receivable                  $900,000
     Cr. Progress Billings                      $1,000,000
 ```
 
-**At contract completion:**
+**On collection:**
 ```
 Dr. Cash                                 $100,000
     Cr. Retainage Receivable                   $100,000
@@ -239,8 +253,8 @@ Dr. Cash                                 $100,000
 
 ### Balance Sheet Presentation
 
-- **Current** if expected within one year
-- **Noncurrent** if collection beyond one year
+- **Current** if expected within one year or the operating cycle, if longer
+- **Noncurrent** if collection is expected beyond that
 
 ---
 
@@ -258,17 +272,14 @@ Dr. Cash                                 $100,000
 
 ### Combining Contracts
 
-Combine contracts negotiated as a package if:
-- Negotiated as single package
-- Single commercial objective
-- Performed concurrently or sequentially
+Under ASC 606-10-25-9, combine contracts entered into at or near the same time with the same customer (or its related parties) if **any one** of these is met:
+- Negotiated as a package with a single commercial objective
+- Consideration in one contract depends on the price or performance of the other
+- The promised goods or services are a single performance obligation
 
 ### Segmenting Contracts
 
-Segment a single contract if:
-- Separate proposals for each segment
-- Separate negotiations
-- Distinct components with separate pricing
+The old ASC 605-35 segmenting criteria are superseded. Under ASC 606, split a contract by identifying its **performance obligations**: goods or services that are capable of being distinct and are distinct within the context of the contract. Separate proposals or pricing alone do not decide it.
 
 ---
 
@@ -306,16 +317,20 @@ Segment a single contract if:
 4. **Significant judgments** — estimates, changes
 5. **Contract costs** — capitalized amounts
 
+### Private Company Relief
+
+Nonpublic entities may elect to omit several items, including quantitative disaggregation (ASC 606-10-50-7), most contract balance detail (50-11), remaining performance obligations or backlog (50-16), and contract cost disclosures (340-40-50-4). Opening and closing receivables, contract assets, and contract liabilities are still required.
+
 ### Construction-Specific Disclosures
 
 1. Methods of measuring progress
-2. Backlog of uncompleted contracts
+2. Backlog of uncompleted contracts (optional for nonpublic entities)
 3. Claims and change orders
 4. Loss contract provisions
 
 ### Example Disclosure
 
-> **Revenue Recognition:** The Company recognizes revenue from construction contracts over time using the cost-to-cost method to measure progress. Under this method, revenue is recognized in proportion to actual costs incurred relative to total estimated costs. Contract modifications are included in the transaction price when approved by the customer or when approval is probable.
+> **Revenue Recognition:** The Company recognizes revenue from construction contracts over time using the cost-to-cost method to measure progress. Under this method, revenue is recognized in proportion to actual costs incurred relative to total estimated costs. Contract modifications are included in the transaction price when they are approved or otherwise create enforceable rights and obligations. Unpriced change orders and claims are included only to the extent it is probable that a significant reversal of cumulative revenue will not occur.
 >
 > The Company had contract assets of $X million and contract liabilities of $X million as of December 31, 20XX. Contract assets represent revenue recognized in excess of billings, while contract liabilities represent billings in excess of revenue recognized.
 
@@ -334,8 +349,9 @@ Segment a single contract if:
 
 1. Develop robust estimate process
 2. Document percentage-of-completion calculations
-3. Monitor for loss contracts
-4. Track change orders and claims
+3. Consider the ASU 2025-05 credit loss expedient for current receivables and contract assets (annual periods beginning after December 15, 2025; see [ASC 326](../300-assets/asc-326-credit-losses.md))
+4. Monitor for loss contracts
+5. Track change orders and claims
 
 ---
 
@@ -356,19 +372,21 @@ Segment a single contract if:
 
 | Aspect | Legacy (ASC 605-35) | Current (ASC 606) |
 |--------|---------------------|-------------------|
-| Methods | Percentage-of-completion, Completed contract | Cost-to-cost (primarily) |
+| Methods | Percentage-of-completion, Completed contract | Over time (commonly measured cost-to-cost) or point in time; no completed-contract method |
 | Criteria | Different for each method | Uniform over-time criteria |
-| Losses | Immediate recognition | Same |
+| Losses | Immediate recognition | Same (ASC 605-35-25-45 to 25-47 retained) |
 | Modifications | Various approaches | Specific guidance |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 910](https://asc.fasb.org/)
-- [AICPA Construction Contractors Guide](https://www.aicpa.org/)
+- [AICPA](https://www.aicpa.org/) — search for: Construction Contractors Guide
 - [Construction Financial Management Association](https://www.cfma.org/)
-- [KPMG: Revenue for Construction](https://frv.kpmg.us/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Revenue for Construction
 
 ---
 

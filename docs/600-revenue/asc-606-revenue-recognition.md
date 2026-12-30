@@ -1,13 +1,15 @@
 # ASC 606: Revenue from Contracts with Customers
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive revenue recognition standard for virtually all industries.
 
 ## Overview
 
 ASC 606 establishes a single, principles-based framework for recognizing revenue from contracts with customers. It replaced most industry-specific guidance and applies to all entities that enter into contracts to transfer goods or services to customers.
 
-**Core Principle:**
-> "An entity shall recognize revenue to depict the transfer of promised goods or services to customers in an amount that reflects the consideration to which the entity expects to be entitled in exchange for those goods or services."
+**Core Principle (paraphrased):**
+> Recognize revenue so that it depicts the transfer of promised goods or services to customers, in the amount the entity expects to be entitled to in exchange for them (ASC 606-10-10-2).
 
 ---
 
@@ -15,14 +17,14 @@ ASC 606 establishes a single, principles-based framework for recognizing revenue
 
 ### Applies To:
 - Contracts with customers for transfer of goods or services
-- Most sales of nonfinancial assets (if not a customer contract)
+- By reference from ASC 610-20: most sales of nonfinancial assets to parties that are not customers use ASC 606 principles for contract existence, control, and price
 
 ### Does NOT Apply To:
 - Lease contracts (ASC 842)
 - Insurance contracts (ASC 944)
 - Financial instruments (ASC 310, 320, 470, etc.)
-- Guarantees (ASC 460)
-- Nonmonetary exchanges between entities in the same line of business
+- Guarantees other than product or service warranties (ASC 460)
+- Nonmonetary exchanges between entities in the same line of business to facilitate sales to customers
 
 ---
 
@@ -31,7 +33,7 @@ ASC 606 establishes a single, principles-based framework for recognizing revenue
 | Entity Type | Effective Date |
 |-------------|----------------|
 | Public business entities | Fiscal years beginning after 12/15/2017 |
-| All other entities | Fiscal years beginning after 12/15/2018 |
+| All other entities | Fiscal years beginning after 12/15/2018; optional one-year deferral to fiscal years beginning after 12/15/2019 under ASU 2020-05 for entities that had not issued statements by 6/3/2020 |
 
 **Note:** These effective dates have passed. All entities should now be applying ASC 606.
 
@@ -102,8 +104,8 @@ A series of distinct goods/services that are substantially the same with the sam
 | Element | Description |
 |---------|-------------|
 | **Variable consideration** | Discounts, rebates, refunds, price concessions, incentives, bonuses, penalties |
-| **Constraining variable consideration** | Include only to extent significant reversal is not probable |
-| **Significant financing component** | Adjust for time value of money if > 1 year |
+| **Constraining variable consideration** | Include only to extent it is probable that a significant reversal of cumulative revenue will **not** occur |
+| **Significant financing component** | Adjust for time value of money if significant; expedient allows ignoring it when performance and payment are one year or less apart |
 | **Noncash consideration** | Measure at fair value |
 | **Consideration payable to customer** | Reduce transaction price (or apply as expense if for distinct goods/services) |
 
@@ -116,6 +118,8 @@ A series of distinct goods/services that are substantially the same with the sam
 
 **Variable Consideration Constraint:**
 Include in transaction price only to extent it's probable that a significant reversal won't occur when uncertainty is resolved.
+
+U.S. GAAP uses **"probable"** (likely to occur). "Highly probable" is the IFRS 15 term. ASC 606 sets no percentage, and the test is about reversal of revenue, not collection.
 
 **Factors increasing likelihood of reversal:**
 - Susceptible to factors outside entity's influence
@@ -215,15 +219,16 @@ Revenue recognized before physical delivery if ALL met:
 
 **Types of Licenses:**
 
-| Type | When to Recognize |
-|------|-------------------|
-| **Right to access** (dynamic IP) | Over time | Entity continues to be involved with IP |
-| **Right to use** (static IP) | Point in time | Customer can use IP as it exists at grant date |
+| Type of IP | When to Recognize | Why |
+|------|-------------------|-----|
+| **Symbolic IP** (brands, team names, logos, franchise rights) | Over time | Right to access: value depends on the entity's ongoing support of the IP |
+| **Functional IP** (software, drug formulas, completed films and music) | Point in time, no earlier than when the customer can use and benefit from it | Right to use: IP has significant standalone functionality |
 
-**Dynamic IP (over time) if ALL met:**
-1. Entity will undertake activities that significantly affect the IP
-2. Customer is exposed to effects of those activities
-3. Activities do not transfer a good/service to customer as they occur
+**Functional IP moves to over time only if BOTH are met (ASC 606-10-55-62):**
+1. The entity's activities, which do not themselves transfer a good or service, are expected to substantively change the functionality of the IP
+2. The customer is contractually or practically required to use the updated IP
+
+**Sales- or usage-based royalties** promised for a license of IP are recognized at the later of the sale or usage and satisfaction of the related performance obligation.
 
 ---
 
@@ -239,6 +244,8 @@ Capitalize if:
 1. Directly relate to a contract (or anticipated contract)
 2. Generate or enhance resources to satisfy future performance obligations
 3. Expected to be recovered
+
+Costs that relate to **satisfied or partially satisfied** performance obligations are expensed as incurred. Ordinary labor, materials, and subcontract costs on an over-time contract are cost of revenue, not a capitalized fulfillment cost. The one-year expedient covers costs to obtain only.
 
 ---
 
@@ -256,6 +263,18 @@ Capitalize if:
 2. **Contract balances** — Opening/closing receivables, contract assets, contract liabilities
 3. **Performance obligations** — Aggregate transaction price allocated to remaining obligations
 4. **Significant changes** — In contract balances, remaining performance obligations
+
+### Nonpublic Entity Elections
+
+| Paragraph | Relief |
+|-----------|--------|
+| ASC 606-10-50-7 | Skip quantitative disaggregation, but still split revenue by timing of transfer and explain economic factors |
+| ASC 606-10-50-11 | Skip most contract balance detail, but still give opening and closing receivables, contract assets, and contract liabilities |
+| ASC 606-10-50-16 | Omit remaining performance obligations (backlog) entirely |
+| ASC 606-10-50-21 | Omit some judgments, but not the methods used to apply the constraint |
+| ASC 340-40-50-4 | Omit contract cost disclosures |
+
+Source: [Deloitte Roadmap 16.2](https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-16-nonpublic-entity-elections/16-2-disclosure-elections)
 
 ---
 
@@ -303,6 +322,7 @@ Dr. Deferred Revenue             $145.83
 - Fixed price: $5,000,000
 - Estimated total costs: $4,000,000
 - Costs incurred to date: $1,600,000
+- Billed to date: $1,600,000 (no conditional retainage)
 
 **Analysis:**
 - Satisfies over-time criterion (no alternative use + right to payment)
@@ -322,6 +342,8 @@ Dr. Contract Costs               $1,600,000
     Cr. Cash/Payables                    $1,600,000
 ```
 
+**Loss contracts:** if estimated total costs exceed the contract price, provide for the entire remaining expected loss at once (ASC 605-35-25-45 and 25-46). The provision equals the total expected loss times (1 − percent complete), because the rest has already gone through earnings. See the [construction contractor guide](../industry-guides/construction-contractors.md).
+
 ---
 
 ### Example 3: Variable Consideration
@@ -332,11 +354,13 @@ Dr. Contract Costs               $1,600,000
 - Based on history, 70% probability of achieving volume threshold
 
 **Analysis:**
-Use expected value method: $10,000 × 70% = $7,000 estimated rebate
+There are only two possible outcomes (rebate or no rebate), so use the **most likely amount**: the $10,000 rebate.
 
-**Transaction Price:** $100,000 - $7,000 = $93,000
+**Transaction Price:** $100,000 - $10,000 = $90,000
 
-**Constraint Assessment:** Is it probable that significant reversal won't occur? Consider factors and document conclusion.
+**Constraint Assessment:** Is it probable that significant reversal won't occur? Assuming the full rebate means no rebate-related reversal is possible. If the threshold is missed, the $10,000 is added to revenue then.
+
+**When expected value fits:** With many similar customers on the same program, the expected rebate would be $10,000 × 70% = $7,000 per contract, for a $93,000 average price, subject to the same constraint.
 
 ---
 
@@ -381,7 +405,7 @@ Use expected value method: $10,000 × 70% = $7,000 estimated rebate
 
 ### 5. Disclosures
 - Insufficient disaggregation
-- Missing remaining performance obligation disclosures
+- Missing remaining performance obligation disclosures (public entities; nonpublic entities may omit them)
 
 ---
 
@@ -404,13 +428,15 @@ Use expected value method: $10,000 × 70% = $7,000 estimated rebate
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 606](https://asc.fasb.org/)
-- [FASB Revenue Recognition Transition Resource Group (TRG) Memos](https://www.fasb.org/)
-- [AICPA Revenue Recognition Guide](https://www.aicpa.org/)
-- [KPMG: Handbook—Revenue Recognition](https://frv.kpmg.us/)
-- [PwC: Revenue from Contracts with Customers Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Applying the New Revenue Recognition Standard](https://www.iasplus.com/en-us)
-- [EY: Revenue from Contracts with Customers](https://www.ey.com/)
+- [FASB](https://www.fasb.org/) — search for: Revenue Recognition Transition Resource Group (TRG) Memos
+- [AICPA](https://www.aicpa.org/) — search for: Revenue Recognition Guide
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Revenue Recognition
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Revenue from Contracts with Customers Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Applying the New Revenue Recognition Standard
+- [EY](https://www.ey.com/) — search for: Revenue from Contracts with Customers
 
 ---
 

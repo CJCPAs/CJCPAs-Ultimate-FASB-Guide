@@ -1,13 +1,15 @@
 # ASC 470: Debt
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for accounting for debt instruments, modifications, and extinguishments.
 
 ## Overview
 
 ASC 470 provides guidance on the recognition, measurement, and disclosure of debt instruments, including initial recognition, ongoing measurement, modifications, extinguishments, and troubled debt restructurings. The standard also addresses classification of debt as current or noncurrent and specific guidance for convertible instruments.
 
-**Core Principle:**
-> "Debt shall be presented in the balance sheet at amounts reflecting its contractual obligations, with proper classification between current and noncurrent based on contractual maturities and available refinancing arrangements."
+**Core Principle (paraphrased):**
+> Debt shall be presented in the balance sheet at amounts reflecting its contractual obligations, with proper classification between current and noncurrent based on contractual maturities and available refinancing arrangements.
 
 ---
 
@@ -39,7 +41,15 @@ ASC 470 provides guidance on the recognition, measurement, and disclosure of deb
 | Beneficial conversion feature | Separate equity component | No separation—single liability |
 | Cash conversion feature | Separate equity component | No separation—single liability |
 | Treasury stock method for EPS | Used for certain convertibles | If-converted method required |
-| **Effective dates** | Public: 2022; Private: 2024 | |
+| **Effective dates** | SEC filers other than smaller reporting companies: fiscal years beginning after 12/15/2021 | All others, including private companies: fiscal years beginning after 12/15/2023 |
+
+### ASU 2024-04: Induced Conversions
+
+Clarifies when a settlement of convertible debt, including debt with cash conversion features, is an induced conversion rather than an extinguishment. Effective for all entities for annual periods beginning after 12/15/2025, including interim periods. Source: [FASB effective dates](https://www.fasb.org/standards/accounting-standard-updated-effective-date).
+
+### Not Yet GAAP
+
+FASB has active projects on debt modifications (including the 10% test and borrower TDR guidance) and a December 17, 2026 proposal on subjective acceleration clauses and default disclosures (comments due February 16, 2027). Nothing in these projects changes the guidance below until a final ASU is issued. Source: [FASB exposure documents](https://fasb.org/archive/exposure-documents).
 
 ---
 
@@ -106,7 +116,7 @@ Dr. Debt Issuance Costs            $20,000
 
 **Facts:**
 - Face: $1,000,000
-- Issued at: $950,000
+- Issued at: $957,876 (the present value of the payments at 6%)
 - Stated rate: 5%
 - Effective rate: 6%
 - Term: 5 years
@@ -115,18 +125,18 @@ Dr. Debt Issuance Costs            $20,000
 
 | Component | Amount |
 |-----------|-------:|
-| Interest expense | $950,000 × 6% = $57,000 |
+| Interest expense | $957,876 × 6% = $57,473 |
 | Cash interest | $1,000,000 × 5% = $50,000 |
-| Discount amortization | $57,000 − $50,000 = $7,000 |
+| Discount amortization | $57,473 − $50,000 = $7,473 |
 
 **Journal Entry:**
 ```
-Dr. Interest Expense               $57,000
-    Cr. Debt Discount                        $7,000
+Dr. Interest Expense               $57,473
+    Cr. Debt Discount                        $7,473
     Cr. Cash                                 $50,000
 ```
 
-**New carrying amount:** $950,000 + $7,000 = $957,000
+**New carrying amount:** $957,876 + $7,473 = $965,349
 
 ---
 
@@ -143,14 +153,15 @@ Dr. Interest Expense               $57,000
 
 | Exception | Requirements |
 |-----------|--------------|
-| **Refinancing with long-term debt** | Agreement in place at B/S date; ability and intent to refinance |
+| **Refinancing with long-term debt** | Intent to refinance, plus ability shown by an actual long-term refinancing or a qualifying financing agreement completed after the B/S date but before the statements are issued (or available to be issued) |
 | **Unused long-term credit facility** | Available for refinancing; intent to use |
-| **Waiver of covenant violation** | Waiver covers > 12 months from B/S date |
+| **Waiver of covenant violation** | Waiver covers more than one year (or operating cycle) from B/S date, and a later violation within that period is not probable |
 
 ### Subjective Acceleration Clauses
 
 If lender can demand repayment based on subjective evaluation (e.g., material adverse change):
-- Classify as current if circumstances make acceleration probable
+- For long-term debt, classify as current if circumstances (recurring losses, liquidity problems) make acceleration probable
+- For a revolver with **both** a subjective acceleration clause and a lockbox that applies collections to the balance, classify as current
 - Disclose clause existence even if current classification not required
 
 ### Covenant Violations
@@ -158,7 +169,7 @@ If lender can demand repayment based on subjective evaluation (e.g., material ad
 | Situation | Classification |
 |-----------|----------------|
 | Violation exists at B/S date, no waiver | Current (cross-default provisions may affect other debt) |
-| Violation waived for > 12 months | May remain noncurrent |
+| Violation waived for more than one year | May remain noncurrent, unless a violation at a later test date within the year is probable |
 | Violation cured by B/S date | May remain noncurrent |
 | Probable future violation | Generally noncurrent (disclose) |
 
@@ -167,6 +178,8 @@ If lender can demand repayment based on subjective evaluation (e.g., material ad
 ## Debt Modifications and Exchanges
 
 ### Modification vs. Extinguishment
+
+**First:** If the debtor is experiencing financial difficulty and the creditor grants a concession, apply the TDR guidance below instead of the 10% test.
 
 **Key Question:** Is the transaction a modification (continuation of existing debt) or an extinguishment (old debt replaced by new)?
 
@@ -184,7 +197,8 @@ If lender can demand repayment based on subjective evaluation (e.g., material ad
 Include in cash flows:
 - Principal payments
 - Interest payments
-- Fees (paid to creditor)
+- Fees paid to (or received from) the creditor, as a day-one cash flow
+- Prepayment options, assuming exercise and non-exercise, whichever gives the smaller change
 
 **Discount rate:** Original effective interest rate
 
@@ -197,7 +211,7 @@ Include in cash flows:
 | Carrying amount of old debt | Derecognize |
 | New debt | Record at fair value |
 | Difference | Gain or loss in earnings |
-| Third-party costs | Expense immediately |
+| Third-party costs | Defer as issuance costs of the new debt |
 | Creditor fees | Include in gain/loss calculation |
 
 **Journal Entry—Extinguishment with Gain:**
@@ -307,10 +321,10 @@ Dr. Debt Issuance Costs            $40,000
 
 | Method | Description |
 |--------|-------------|
-| **Book value method** | Most common—carrying amount becomes equity |
-| **Market value method** | Rarely used—recognize gain/loss |
+| **Book value method** | Required for conversions under the instrument's conversion terms: carrying amount becomes equity, no gain or loss |
+| **Extinguishment** | Used when the settlement is not under the conversion terms: recognize gain/loss |
 
-**Journal Entry—Book Value Method:**
+**Journal Entry—Book Value Method ($1 par, no unamortized issuance costs):**
 ```
 Dr. Convertible Notes Payable      $1,000,000
     Cr. Common Stock                         $20,000
@@ -320,7 +334,7 @@ Dr. Convertible Notes Payable      $1,000,000
 ### Induced Conversions
 
 If additional consideration given to induce conversion:
-- Recognize expense for fair value of additional consideration
+- Recognize expense for fair value of additional consideration (the excess over what the holder would receive under the existing conversion terms)
 
 ---
 
@@ -337,7 +351,7 @@ Entities may elect to measure debt at fair value (ASC 825):
 
 Changes in fair value due to changes in entity's own credit risk:
 - Recognized in OCI
-- Not reclassified to earnings
+- The accumulated amount is recognized in earnings when the liability is derecognized (ASC 825-10-45-6). IFRS 9 differs: it never reclassifies these amounts to earnings. Source: [Deloitte Roadmap 12.6](https://dart.deloitte.com/USDART/home/codification/broad-transactions/asc820-10/roadmap-fair-value-measurements-disclosures/chapter-12-fair-value-option/12-6-comparison-us-gaap-ifrs)
 
 ---
 
@@ -355,15 +369,16 @@ Changes in fair value due to changes in entity's own credit risk:
 
 | Cash Flows | Old Terms | New Terms |
 |------------|----------:|----------:|
+| Day one (creditor fee) | — | $20,000 |
 | Year 1 | $60,000 | $50,000 |
 | Year 2 | $60,000 | $50,000 |
 | Year 3 | $1,060,000 | $50,000 |
 | Year 4 | — | $1,050,000 |
-| **PV at 6%** | **$1,000,000** | **$?** |
+| **PV at 6%** | **$1,000,000** | **$985,349** |
 
-PV of new cash flows at 6%: $50,000/1.06 + $50,000/1.06² + $50,000/1.06³ + $1,050,000/1.06⁴ = ~$966,000
+PV of new cash flows at 6%: $50,000/1.06 + $50,000/1.06² + $50,000/1.06³ + $1,050,000/1.06⁴ = $965,349, plus the $20,000 day-one creditor fee = $985,349
 
-**Difference:** ($1,000,000 − $966,000) / $1,000,000 = 3.4%
+**Difference:** ($1,000,000 − $985,349) / $1,000,000 = 1.5%
 
 **Conclusion:** < 10% = **Modification** (not extinguishment)
 
@@ -387,6 +402,7 @@ New effective rate calculated prospectively.
   - Reduce principal to $400,000
   - Reduce interest to 3%
   - Extend term to 5 years
+- The debtor is in financial difficulty and received a concession, so TDR guidance applies
 
 **Calculate future payments:**
 - Annual interest: $400,000 × 3% = $12,000
@@ -466,7 +482,7 @@ Dr. Convertible Notes Payable      $2,000,000
 - Improper treatment of costs
 
 ### 3. Effective Interest Method
-- Using straight-line when not materially different
+- Using straight-line when the difference from the effective interest method is material
 - Calculation errors with complex instruments
 - Not including all components in amortization
 
@@ -488,7 +504,7 @@ Dr. Convertible Notes Payable      $2,000,000
 
 | Area | Consideration |
 |------|---------------|
-| **Variable-rate debt** | May use simplified hedge accounting (ASU 2017-12) |
+| **Variable-rate debt** | May use the simplified hedge accounting approach for qualifying receive-variable, pay-fixed swaps ([ASU 2014-03](https://storage.fasb.org/ASU%202014-03.pdf); see [private company alternatives](../pcc-alternatives.md)) |
 | **Related-party debt** | Consider stated vs. imputed interest |
 | **Closely-held entities** | Debt vs. equity classification critical |
 
@@ -547,12 +563,14 @@ If arrangement is in substance a financing:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 470](https://asc.fasb.org/)
-- [KPMG: Handbook—Debt and Equity Financing](https://frv.kpmg.us/)
-- [PwC: Financing Transactions Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Debt and Equity](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Debt](https://www.ey.com/)
-- [AICPA: Debt Accounting Guide](https://www.aicpa.org/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Debt and Equity Financing
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financing Transactions Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Debt and Equity
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments—Debt
+- [AICPA](https://www.aicpa.org/) — search for: Debt Accounting Guide
 
 ---
 

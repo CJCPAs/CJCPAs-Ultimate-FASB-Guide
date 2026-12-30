@@ -1,5 +1,7 @@
 # ASC 800-899: Broad Transactions
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for complex transactions that span multiple areas: business combinations, consolidation, derivatives, and fair value.
 
 ## Topic Overview
@@ -12,14 +14,16 @@ The 800 series covers significant transactions and accounting concepts that appl
 | [ASC 808](asc-808-collaborative-arrangements.md) | **Collaborative Arrangements** | Joint operating activities |
 | [ASC 810](asc-810-consolidation.md) | **Consolidation** | Variable interest entities, voting interest |
 | [ASC 815](asc-815-derivatives-hedging.md) | **Derivatives and Hedging** | Hedge accounting |
+| ASC 818 | Environmental Credits and Environmental Credit Obligations | New Topic added by [ASU 2026-02](https://storage.fasb.org/ASU%202026-02.pdf) |
 | [ASC 820](asc-820-fair-value.md) | **Fair Value Measurement** | Fair value hierarchy |
 | [ASC 825](asc-825-financial-instruments.md) | **Financial Instruments** | Fair value option |
 | [ASC 830](asc-830-foreign-currency.md) | **Foreign Currency** | Translation, transactions |
 | [ASC 835](asc-835-interest.md) | **Interest** | Imputation of interest |
+| ASC 832 | Government Assistance | Disclosures now; recognition model under [ASU 2025-10](https://storage.fasb.org/ASU%202025-10.pdf) |
 | ASC 840 | Leases (Superseded) | See ASC 842 in [400s](../400-liabilities/README.md) |
 | ASC 842 | Leases | (See [400s](../400-liabilities/README.md)) |
 | [ASC 845](asc-845-nonmonetary-transactions.md) | **Nonmonetary Transactions** | Exchanges of nonfinancial assets |
-| [ASC 848](asc-848-reference-rate-reform.md) | **Reference Rate Reform** | LIBOR transition |
+| [ASC 848](asc-848-reference-rate-reform.md) | **Reference Rate Reform** | LIBOR transition (relief expired December 31, 2024) |
 | [ASC 850](asc-850-related-party-disclosures.md) | **Related Party Disclosures** | Related party transactions |
 | [ASC 852](asc-852-reorganizations.md) | **Reorganizations** | Bankruptcy |
 | [ASC 855](asc-855-subsequent-events.md) | **Subsequent Events** | Post-balance sheet events |
@@ -42,7 +46,7 @@ ASC 805 requires the acquisition method for all business combinations.
 **Key Steps:**
 1. **Identify the acquirer** — Entity that obtains control
 2. **Determine acquisition date** — Date control is obtained
-3. **Recognize and measure assets/liabilities** — At fair value
+3. **Recognize and measure assets/liabilities** — Generally at fair value, with listed exceptions
 4. **Recognize and measure goodwill** — Residual amount
 
 **Acquisition Method Formula:**
@@ -96,8 +100,8 @@ See detailed guide: [ASC 815: Derivatives and Hedging](asc-815-derivatives-hedgi
 | Hedge Type | What's Being Hedged | Treatment |
 |------------|---------------------|-----------|
 | **Fair Value Hedge** | Exposure to changes in fair value | Derivative and hedged item at fair value in earnings |
-| **Cash Flow Hedge** | Exposure to variable cash flows | Effective portion in OCI, ineffective in earnings |
-| **Net Investment Hedge** | Foreign currency exposure of investment in foreign operation | Effective portion in CTA |
+| **Cash Flow Hedge** | Exposure to variable cash flows | Entire change in the derivative included in the effectiveness assessment goes to OCI, then to earnings when the hedged item affects earnings (ASU 2017-12 ended separate recognition of ineffectiveness) |
+| **Net Investment Hedge** | Foreign currency exposure of investment in foreign operation | Change in the derivative included in the effectiveness assessment goes to CTA |
 
 **Documentation Requirements:**
 - Formal designation at inception
@@ -178,34 +182,44 @@ See detailed guide: [ASC 820: Fair Value Measurement](asc-820-fair-value.md)
 | **Non-recognized** | Conditions arose after balance sheet date | Disclose only |
 
 **Evaluation Period:**
-- Through the date financial statements are issued (public)
-- Through the date financial statements are available to be issued (private)
+- Through the date financial statements are issued (SEC filers and conduit bond obligors)
+- Through the date financial statements are available to be issued (all other entities)
 
 ---
 
-## Recent Updates (2024-2025)
+## Recent Updates (2023-2026)
+
+All ASUs since 2022 are in the [ASU Effective Date Tracker](../asu-effective-dates.md).
 
 | ASU | Topic | Effective Date | Summary |
 |-----|-------|----------------|---------|
-| ASU 2024-02 | Crypto Assets | Dec 2024 | Fair value measurement for certain crypto assets |
-| ASU 2023-05 | Joint Venture Formations | Jan 2025 | New basis accounting for contributed assets |
-| ASU 2020-04 | Reference Rate Reform | Dec 2024 | Optional expedients for LIBOR transition |
-| ASU 2017-01 | Business Definition | 2018 | Narrowed definition of business |
+| ASU 2026-03 | Fair Value: Sale Restrictions (Investment Companies) | Beginning after 12/15/2027, all | Investment companies (ASC 946) must reflect contractual sale restrictions on equity securities |
+| ASU 2026-02 | Environmental Credits (ASC 818) | Beginning after 12/15/2027 (public); 12/15/2028 (others) | New recognition and measurement guidance |
+| ASU 2025-10 | Government Grants (ASC 832) | Beginning after 12/15/2028 (public); 12/15/2029 (others) | First GAAP recognition model for grants to business entities |
+| ASU 2025-09 | Hedge Accounting | Beginning after 12/15/2026 (public); 12/15/2027 (others) | Five targeted improvements |
+| ASU 2025-07 | Derivatives Scope | Beginning after 12/15/2026, all | Scope exception for contracts based on a party's own operations or activities |
+| ASU 2025-03 | Accounting Acquirer in VIE Acquisitions | Beginning after 12/15/2026, all | Who the acquirer is when the legal acquiree is a VIE and equity is exchanged |
+| ASU 2023-08 | Crypto Assets (ASC 350-60) | Beginning after 12/15/2024, all | Fair value measurement for certain crypto assets |
+| ASU 2023-05 | Joint Venture Formations (ASC 805-60) | Formed on or after 1/1/2025, all | Joint venture records contributed net assets at fair value |
 
-### ASU 2024-02: Crypto Assets
+Dates are for annual periods; interim dates can differ. Source: [FASB effective dates table](https://www.fasb.org/standards/accounting-standard-updated-effective-date).
 
-**Scope:** Crypto assets that meet all criteria:
-- Created/residing on distributed ledger
+### ASU 2023-08: Crypto Assets
+
+**Scope:** Intangible assets that meet all criteria:
+- Give the holder no enforceable rights to or claims on underlying goods, services, or other assets
+- Created/residing on a distributed ledger (blockchain)
 - Secured through cryptography
 - Fungible
-- Not created or issued by reporting entity
-- Not a financial instrument
+- Not created or issued by the reporting entity or its related parties
 
 **Accounting:** Measure at fair value with changes in net income
 
 **Disclosure:**
 - Name, cost basis, fair value for significant holdings
 - Annual roll-forward of activity
+
+Source: [ASU 2023-08](https://storage.fasb.org/ASU%202023-08.pdf). (ASU 2024-02, sometimes cited for this change, only removes references to the Concepts Statements.)
 
 ---
 
@@ -226,7 +240,7 @@ Dr. Goodwill                     $2,000,000
 
 **Scenario:** Company has fixed-rate debt and enters swap to receive fixed/pay variable to hedge fair value exposure.
 
-**At Period End (rates decline, swap has negative fair value of $50,000):**
+**At Period End (rates rise, swap has negative fair value of $50,000):**
 ```
 Dr. Loss on Hedge                $50,000
     Cr. Derivative Liability             $50,000
@@ -260,10 +274,10 @@ Dr. Cash                         $115,000
 
 | Topic | Private Company Alternative |
 |-------|---------------------------|
-| **Goodwill** | Amortize over 10 years; simplified impairment |
-| **Business Combinations** | Subsume certain intangibles into goodwill |
-| **VIEs** | Alternative consolidation guidance under common control |
-| **Derivatives** | Simplified hedge accounting |
+| **Goodwill** | Amortize over 10 years or less; simplified impairment (ASU 2014-02) |
+| **Business Combinations** | Subsume certain intangibles into goodwill; requires the goodwill alternative (ASU 2014-18) |
+| **VIEs** | Need not apply VIE guidance to qualifying entities under common control (ASU 2018-17) |
+| **Derivatives** | Simplified hedge accounting for certain swaps (ASU 2014-03) |
 
 ### Practical Expedients
 
@@ -297,22 +311,24 @@ Dr. Cash                         $115,000
 
 ### ASC 820 Fair Value
 - [ ] Fair value measurements by level
-- [ ] Transfers between levels
-- [ ] Level 3 reconciliation
+- [ ] Transfers into and out of Level 3
+- [ ] Level 3 reconciliation (nonpublic entities: transfers, purchases and issues only)
 - [ ] Valuation techniques and inputs
-- [ ] Sensitivity analysis for significant Level 3 measurements
+- [ ] Narrative on sensitivity of recurring Level 3 measurements (public entities)
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 800 Topics](https://asc.fasb.org/)
-- [KPMG: Handbook—Business Combinations](https://frv.kpmg.us/)
-- [KPMG: Handbook—Derivatives and Hedging](https://frv.kpmg.us/)
-- [PwC: Business Combinations and Noncontrolling Interests](https://viewpoint.pwc.com/)
-- [PwC: Fair Value Measurements](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Accounting for Business Combinations](https://www.iasplus.com/en-us)
-- [EY: Fair Value Measurement](https://www.ey.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Business Combinations
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Derivatives and Hedging
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Business Combinations and Noncontrolling Interests
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Fair Value Measurements
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Accounting for Business Combinations
+- [EY](https://www.ey.com/) — search for: Fair Value Measurement
 
 ---
 

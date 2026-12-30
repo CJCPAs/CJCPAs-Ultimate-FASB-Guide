@@ -1,13 +1,15 @@
 # ASC 505: Equity
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The foundational standard for accounting and reporting of stockholders' equity transactions.
 
 ## Overview
 
 ASC 505 provides guidance on the accounting and reporting for equity transactions, including issuance of stock, treasury stock transactions, dividends, stock splits, and equity-based arrangements other than share-based compensation. Understanding equity accounting is fundamental to properly presenting an entity's financial position.
 
-**Core Principle:**
-> "Equity represents the residual interest in the assets of an entity after deducting all liabilities. Transactions affecting equity should be classified and presented to distinguish between contributions from owners, distributions to owners, and other changes in equity."
+**Core Principle (paraphrased):**
+> Equity represents the residual interest in the assets of an entity after deducting all liabilities. Transactions affecting equity should be classified and presented to distinguish between contributions from owners, distributions to owners, and other changes in equity.
 
 ---
 
@@ -120,8 +122,12 @@ Dr. Cash                              $500,000
 ### Preferred Stock with Multiple Features
 
 **Convertible Preferred:**
-- Under current U.S. GAAP, convertible preferred is typically recorded entirely as equity
-- No bifurcation required (unlike some debt instruments)
+- Under current U.S. GAAP (after ASU 2020-06), equity-classified convertible preferred is typically recorded as one instrument, with no separate beneficial conversion feature
+- Still evaluate embedded features under ASC 815 and redemption features under ASC 480 (and mezzanine presentation for SEC registrants)
+
+### Paid-in-Kind Dividends (ASU 2026-01)
+
+Dividends on equity-classified preferred stock that are paid in more preferred stock are initially measured using the PIK dividend rate stated in the preferred stock agreement. Effective for all entities for annual periods beginning after 12/15/2026, with early adoption permitted. Source: [ASU 2026-01](https://storage.fasb.org/ASU%202026-01.pdf).
 
 ---
 
@@ -338,11 +344,11 @@ Dr. APIC—Preferred Stock              $50,000
 
 ### Induced Conversion
 
-If additional consideration provided to induce conversion:
+If additional consideration is provided to induce conversion of **equity-classified preferred stock**, the excess is a return to the preferred holder (a deemed dividend), not an expense. It reduces income available to common stockholders for EPS. (For convertible **debt**, inducement consideration is an expense under ASC 470-20.)
 ```
 Dr. Preferred Stock                  $100,000
 Dr. APIC—Preferred Stock              $50,000
-Dr. Inducement Expense                $15,000
+Dr. Retained Earnings (deemed dividend)  $15,000
     Cr. Common Stock                          $20,000
     Cr. APIC—Common Stock                    $130,000
     Cr. Cash                                   $15,000
@@ -382,7 +388,7 @@ Dr. Discount on Bonds Payable       $100,000
 Dr. Cash                              $40,000
     Cr. Common Stock                           $4,000
     Cr. APIC—Common Stock                     $36,000
-(Rights exercised at $40/share; $4 par)
+(1,000 rights exercised at $40/share; $4 par)
 ```
 
 ### Warrant/Right Expiration
@@ -415,9 +421,12 @@ Stockholders' Equity:
 
 ### Transactions with NCI
 
+Adjust the NCI carrying amount for the interest bought or sold; the difference from the cash goes to the parent's APIC.
+
 **Parent Acquires Additional NCI (no change in control):**
 ```
-Dr. APIC (or Retained Earnings)       $25,000
+Dr. Noncontrolling Interest (carrying)  $20,000
+Dr. APIC                                 $5,000
     Cr. Cash                                   $25,000
 (Equity transaction—no gain or loss)
 ```
@@ -425,7 +434,8 @@ Dr. APIC (or Retained Earnings)       $25,000
 **Parent Sells Interest to NCI (retains control):**
 ```
 Dr. Cash                              $30,000
-    Cr. APIC                                   $30,000
+    Cr. Noncontrolling Interest (carrying)     $24,000
+    Cr. APIC                                    $6,000
 (Equity transaction—no gain or loss)
 ```
 
@@ -530,7 +540,7 @@ Dr. Retained Earnings               $500,000
 | **Related party** | Document fair value for stock issued to related parties |
 | **Compensation** | Stock to employees may be ASC 718 |
 | **Redemption features** | May require liability classification (ASC 480) |
-| **Buy-sell agreements** | Evaluate whether creates redemption obligation |
+| **Buy-sell agreements** | Evaluate whether creates redemption obligation. Many are scoped out of liability classification for private companies that are not SEC registrants (ASC 480-10-15-7A; see [ASC 480](../400-liabilities/asc-480-liabilities-equity.md)) |
 
 ### Valuation Challenges
 
@@ -555,7 +565,7 @@ Private company stock valuation considerations:
 
 | Issue | Risk |
 |-------|------|
-| **Redeemable preferred** | Should be liability or mezzanine |
+| **Redeemable preferred** | Liability if mandatorily redeemable (subject to the private company scope exception); mezzanine if holder-redeemable and an SEC registrant |
 | **Contingent equity** | Evaluate probability and classification |
 | **Conversion features** | May require bifurcation |
 
@@ -609,16 +619,17 @@ If stock ownership concentrated:
 
 | Feature | Likely Equity | Likely Liability |
 |---------|---------------|------------------|
-| Redemption at holder's option | | X |
-| Mandatory redemption | | X |
+| Redemption at holder's option (feature of the share itself) | X (mezzanine for SEC registrants) | |
+| Freestanding written put on own shares | | X |
+| Mandatory redemption | | X (see private company scope exception, ASC 480-10-15-7A) |
 | Obligation to deliver cash | | X |
-| Settlement in variable shares | | X |
+| Settlement in a variable number of shares worth a fixed or indexed amount | | X |
 | No redemption feature | X | |
 | Perpetual | X | |
 
 ### Mezzanine Equity
 
-Securities not clearly equity may be presented between liabilities and equity:
+SEC registrants present securities redeemable outside the issuer's control between liabilities and equity (ASC 480-10-S99-3A). Private companies may follow this but are not required to:
 ```
 Total liabilities                   $1,000,000
 
@@ -636,8 +647,9 @@ Stockholders' equity:
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2023-01** | Leases—Common Control | May affect equity for related party arrangements |
-| **ASU 2022-03** | Fair Value of Equity Securities | Measurement with sale restrictions |
+| **ASU 2026-01** | Paid-in-Kind Dividends on Preferred Stock | Initial measurement at the stated PIK rate; all entities, annual periods beginning after 12/15/2026 |
+| **[ASU 2025-12](https://storage.fasb.org/ASU%202025-12.pdf)** | Codification Improvements | 33 issues, including treasury stock retirements; all entities, annual periods beginning after 12/15/2026 |
+| **ASU 2023-01** | Leases—Common Control | Remaining leasehold improvements transfer through equity when a common control lessee gives up use of the asset |
 | **ASU 2020-06** | Convertible Instruments | Simplified conversion accounting |
 | **ASU 2017-11** | Complex Equity Instruments | Down-round features |
 
@@ -645,15 +657,17 @@ Stockholders' equity:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 505](https://asc.fasb.org/)
 - [FASB ASC 480 (Distinguishing Liabilities from Equity)](https://asc.fasb.org/)
 - [FASB ASC 260 (Earnings Per Share)](https://asc.fasb.org/)
-- [SEC Regulation S-X](https://www.sec.gov/)
-- [AICPA Audit and Accounting Guide](https://www.aicpa.org/)
-- [KPMG: Handbook—Equity](https://frv.kpmg.us/)
-- [PwC: Financing Transactions Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Equity](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Equity](https://www.ey.com/)
+- [SEC](https://www.sec.gov/) — search for: Regulation S-X
+- [AICPA](https://www.aicpa.org/) — search for: Audit and Accounting Guide
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Equity
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financing Transactions Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Equity
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments—Equity
 
 ---
 

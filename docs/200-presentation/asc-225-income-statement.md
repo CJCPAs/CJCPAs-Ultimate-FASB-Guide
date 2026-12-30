@@ -1,13 +1,17 @@
 # ASC 225: Income Statement
 
-> The authoritative guide to reporting an entity's operating performance and results.
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
+> A guide to reporting an entity's operating performance and results.
+
+> ⚠️ **Do not cite Topic 225 in current work.** Income statement guidance is now in **ASC 220, Income Statement—Reporting Comprehensive Income**: unusual or infrequent items are in **ASC 220-20** and expense disaggregation (public business entities) is in **ASC 220-40**. See [KPMG, Financial statement presentation handbook (2024)](https://kpmg.com/kpmg-us/content/dam/kpmg/frv/pdf/2024/handbook-financial-statement-presentation.pdf). This page keeps its old number so existing links still work.
 
 ## Overview
 
-ASC 225 provides guidance on the presentation of income and expenses in the income statement (statement of operations). It addresses the classification of items, extraordinary items (now eliminated), unusual items, and the reporting of expenses by nature or function. The income statement is a critical financial statement showing an entity's profitability over a period.
+This page covers the presentation of income and expenses in the income statement (statement of operations), including the classification of items, extraordinary items (now eliminated), unusual items, and the reporting of expenses by nature or function. The income statement is a critical financial statement showing an entity's profitability over a period.
 
-**Core Principle:**
-> "The income statement reports the results of operations for a period, presenting revenues, expenses, gains, and losses in a manner that facilitates analysis of the entity's operating performance."
+**Core Principle (paraphrased):**
+> The income statement reports the results of operations for a period, presenting revenues, expenses, gains, and losses in a manner that facilitates analysis of the entity's operating performance.
 
 ---
 
@@ -97,17 +101,17 @@ Operating expenses:
   Selling expenses                      $  300,000
   General and administrative               400,000
   Research and development                 100,000
+  Gain on sale of equipment                (25,000)
                                         ----------
-Total operating expenses                               800,000
+Total operating expenses, net                          775,000
                                                     ----------
-Operating income                                       200,000
+Operating income                                       225,000
 
 Other income (expense):
   Interest income                           15,000
   Interest expense                         (50,000)
-  Gain on sale of equipment                 25,000
                                         ----------
-Total other income (expense)                           (10,000)
+Total other income (expense)                           (35,000)
                                                     ----------
 Income before income taxes                             190,000
 Income tax expense                                      47,500
@@ -129,8 +133,13 @@ Net income                                          $  142,500
 | **Operating expenses** | SG&A, R&D, depreciation | Within operating section |
 | **Other income** | Interest income, dividend income | Below operating income |
 | **Other expenses** | Interest expense, other financing costs | Below operating income |
-| **Gains** | Asset sales, lawsuit settlements | Other income or separate |
-| **Losses** | Asset impairments, lawsuit losses | Other expense or separate |
+| **Gains/losses on sale of long-lived assets** | Equipment, buildings (not a discontinued operation) | Include in operating income if that subtotal is presented (ASC 360-10-45-5) |
+| **Long-lived asset impairments** | PP&E, amortizing intangibles | Include in operating income if that subtotal is presented (ASC 360-10-45-4) |
+| **Exit and restructuring costs** | Severance, plant closure | Include in operating income if that subtotal is presented (ASC 420-10-45-3) |
+| **Investment gains/losses, debt extinguishment** | Sale of securities, early payoff | Usually below operating income |
+| **Lawsuit settlements** | Gains or losses | Depends on whether the dispute relates to operations |
+
+Sources: Deloitte on [disposal gains and losses](https://dart.deloitte.com/USDART/home/codification/presentation/asc205-20/roadmap-disposals-long-lived-assets-discontinued-operations/chapter-6-presentation-disclosure-requirements-for/6-3-income-statement-presentation-for) and [impairment losses](https://dart.deloitte.com/USDART/home/codification/presentation/asc205-20/roadmap-disposals-long-lived-assets-discontinued-operations/chapter-2-long-lived-assets-classified/2-9-presentation-an-impairment-loss); Weaver on [exit and disposal costs](https://weaver.com/resources/exit-and-disposal-cost-accounting-and-reporting).
 
 ### Nature vs. Function Classification
 
@@ -163,8 +172,8 @@ Other expenses                      100,000
 
 ### Current Requirements
 
-Unusual or infrequently occurring items should be:
-- Reported as **separate line items** within continuing operations
+Unusual or infrequently occurring items (ASC 220-20-45-1, 220-20-50-1) should be:
+- Reported as **separate line items** within continuing operations, or disclosed in the notes
 - Disclosed as to their **nature and financial effects**
 - **NOT** presented net of tax
 
@@ -188,15 +197,20 @@ Unusual or infrequently occurring items should be:
 ### Presentation
 
 ```
-Operating income                                    $500,000
+Gross profit                                      $1,500,000
+
+Operating expenses:
+  Selling, general, and administrative            (1,000,000)
+  Restructuring charges (Note X)                   (150,000)
+  Hurricane damage loss (Note Y)                   (200,000)
+                                                   --------
+Operating income                                    150,000
 
 Other income (expense):
   Interest expense                                  (75,000)
   Gain on sale of investments                        25,000
-  Restructuring charges (Note X)                   (150,000)
-  Hurricane damage loss (Note Y)                   (200,000)
                                                    --------
-Total other expense                                (400,000)
+Total other expense                                 (50,000)
                                                    --------
 Income before income taxes                         $100,000
 ```
@@ -322,7 +336,8 @@ Net income                                         $375,000
 Disclose in notes:
 - Current tax expense (federal, state, foreign)
 - Deferred tax expense
-- Rate reconciliation
+- Rate reconciliation: tabular for public business entities; other entities describe significant differences qualitatively (ASC 740, as amended by ASU 2023-09)
+- Income taxes paid, split federal, state, and foreign (all entities; annual periods beginning after December 15, 2025 for private companies)
 
 ---
 
@@ -355,17 +370,17 @@ Gross profit                                        2,000,000
 Operating expenses:
   Selling, general, and administrative   $800,000
   Research and development                200,000
+  Restructuring charges                   150,000
+  Gain on sale of building                (75,000)
                                         ---------
-Total operating expenses                            1,000,000
+Total operating expenses, net                       1,075,000
                                                    ----------
-Operating income                                    1,000,000
+Operating income                                      925,000
 
 Other income (expense):
   Interest expense                       (100,000)
-  Gain on sale of building                 75,000
-  Restructuring charges                  (150,000)
                                         ---------
-Total other expense                                  (175,000)
+Total other expense                                  (100,000)
                                                    ----------
 Income before income taxes                            825,000
 Income tax expense                                    206,250
@@ -426,6 +441,9 @@ Dr. Sales Returns and Allowances     $5,000
 Dr. Restructuring Charges            $150,000
     Cr. Accrued Restructuring Liability        $100,000
     Cr. Accumulated Depreciation                $50,000
+(Severance and closure costs $100,000; accelerated depreciation or
+impairment of plant assets $50,000. Record each cost only when its own
+recognition test is met: ASC 420, 712, or 360.)
 ```
 
 **Recording income tax provision:**
@@ -479,7 +497,7 @@ Many private companies include:
 | Issue | Requirement |
 |-------|-------------|
 | Missing unusual item disclosure | Nature and amount required |
-| Incomplete tax disclosure | Rate reconciliation needed |
+| Incomplete tax disclosure | Rate reconciliation (tabular for public business entities, qualitative for others) |
 | No discontinued operations notes | Detailed disclosure required |
 
 ### Materiality Considerations
@@ -500,7 +518,7 @@ Many private companies include:
 | **Unusual items** | Nature, amount, and impact |
 | **Restructuring** | Detailed rollforward and nature |
 | **Discontinued operations** | Comprehensive disclosure (ASC 205-20) |
-| **Income taxes** | Components, rate reconciliation |
+| **Income taxes** | Components, rate reconciliation (qualitative for private companies), cash taxes paid |
 
 ### Encouraged Disclosures
 
@@ -514,9 +532,9 @@ Many private companies include:
 
 ### Requirements
 
-- Prior period(s) should be presented for comparison
-- Restate for discontinued operations
-- Restate for accounting changes (when required)
+- Prior period(s) are desirable for comparison; SEC registrants must present them, private companies are not required to by GAAP
+- Recast prior periods for discontinued operations
+- Retrospectively adjust for accounting changes (when required)
 - Consistency in classification
 
 ### Reclassifications
@@ -532,25 +550,30 @@ When reclassifying prior periods:
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2024-02** | Codification Improvements | Minor clarifications |
-| **ASU 2023-08** | Crypto Assets | New measurement and presentation |
-| **ASU 2021-10** | Government Assistance | New disclosure requirements |
+| **[ASU 2025-10](https://storage.fasb.org/ASU%202025-10.pdf)** | Government Grants (832) | First recognition model for grants to business entities. Annual periods beginning after 12/15/2028 (public business entities) or 12/15/2029 (others); early adoption allowed |
+| **ASU 2024-03 / [ASU 2025-01](https://storage.fasb.org/ASU%202025-01.pdf)** | Expense Disaggregation (220-40) | Public business entities only: tabular note breakdown of expense captions. Annual periods beginning after 12/15/2026; interim periods within years beginning after 12/15/2027 |
+| **[ASU 2023-08](https://storage.fasb.org/ASU%202023-08.pdf)** | Crypto Assets (350-60) | In-scope crypto assets at fair value through net income. Annual periods beginning after 12/15/2024, all entities |
+| **ASU 2021-10** | Government Assistance (832) | Annual disclosures for business entities |
 | **ASU 2020-06** | Convertible Debt | Impact on interest expense |
 | **ASU 2015-01** | Extraordinary Items | Eliminated classification |
+
+Dates: [FASB effective dates](https://www.fasb.org/standards/accounting-standard-updated-effective-date).
 
 ---
 
 ## External Resources
 
-- [FASB ASC 225](https://asc.fasb.org/)
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
+- [FASB ASC 220](https://asc.fasb.org/)
 - [FASB ASC 205-20 (Discontinued Operations)](https://asc.fasb.org/)
 - [FASB ASC 420 (Exit or Disposal Activities)](https://asc.fasb.org/)
-- [SEC Regulation S-X, Rule 5-03](https://www.sec.gov/)
-- [AICPA Financial Statement Framework for SMEs](https://www.aicpa.org/)
-- [KPMG: Handbook—Income Statement](https://frv.kpmg.us/)
-- [PwC: Financial Statement Presentation Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Presenting Financial Statements](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments](https://www.ey.com/)
+- [SEC](https://www.sec.gov/) — search for: Regulation S-X, Rule 5-03
+- [AICPA](https://www.aicpa.org/) — search for: Financial Reporting Framework for SMEs (a non-GAAP framework)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Income Statement
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Presenting Financial Statements
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments
 
 ---
 

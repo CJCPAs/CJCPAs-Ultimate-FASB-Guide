@@ -1,13 +1,15 @@
 # ASC 270: Interim Reporting
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Guidance on preparing and presenting financial information for periods shorter than a full fiscal year.
 
 ## Overview
 
 ASC 270 establishes the principles for preparing interim financial reports, including quarterly financial statements. The fundamental approach is that each interim period should be viewed as an integral part of an annual period, with certain exceptions for discrete-period treatment.
 
-**Core Principle:**
-> "Each interim period shall be viewed primarily as an integral part of an annual period, and the principles for measuring interim period results should produce an interim report that reflects reasonably foreseeable annual results."
+**Core Principle (paraphrased):**
+> Each interim period shall be viewed primarily as an integral part of an annual period, and the principles for measuring interim period results should produce an interim report that reflects reasonably foreseeable annual results.
 
 ---
 
@@ -17,7 +19,7 @@ ASC 270 establishes the principles for preparing interim financial reports, incl
 - Quarterly financial statements
 - Monthly financial statements
 - Any period less than a full fiscal year
-- SEC registrants and private companies
+- SEC registrants and private companies that issue interim statements under GAAP (GAAP does not require private companies to issue them)
 
 ### Related Guidance:
 - SEC Regulation S-X Article 10
@@ -97,8 +99,8 @@ Dr. Cost of Goods Sold (at replacement)    $XXX
 | Timing | Treatment |
 |--------|-----------|
 | **Decline at interim** | Recognize loss |
-| **Recovery before year-end** | Recover loss (limited to original write-down) |
-| **Recovery after year-end** | No recovery in interim |
+| **Recovery in a later interim period of the same fiscal year** | Recognize the recovery (limited to the losses recognized earlier that year) |
+| **Recovery after year-end** | No recovery; the year-end write-down sets a new cost basis |
 
 ---
 
@@ -119,7 +121,7 @@ Expenses that benefit multiple periods may be allocated:
 | Expense | Interim Treatment |
 |---------|-------------------|
 | **Property taxes** | Accrue ratably over year |
-| **Major repairs (annual)** | Accrue or defer if benefits all periods |
+| **Planned major maintenance** | Expense as incurred, or defer and amortize after the work is done if that is the entity's policy. **Accruing in advance is prohibited** in annual and interim periods ([FSP AUG AIR-1](https://storage.fasb.org/fsp_augair-1.pdf)) |
 | **Advertising** | Expense as incurred (generally) |
 | **Bonuses (annual)** | Accrue ratably if determinable |
 | **Depreciation** | Recognize each period |
@@ -128,7 +130,7 @@ Expenses that benefit multiple periods may be allocated:
 
 | Situation | Treatment |
 |-----------|-----------|
-| **Benefits extend beyond interim** | May defer to future periods |
+| **Benefits clearly extend beyond interim** | May defer to later interim periods of the same fiscal year only |
 | **Consumed in period** | Expense as incurred |
 | **Unclear benefit** | Expense as incurred (conservative) |
 
@@ -191,8 +193,8 @@ Items taxed/benefited discretely (not through EAETR):
 
 | Type | Treatment |
 |------|-----------|
-| **Retrospective** | Restate prior interim periods presented |
-| **Cumulative effect** | Record in first interim period |
+| **Retrospective** (voluntary change) | Retrospectively adjust prior interim periods, including earlier interim periods of the same year |
+| **Cumulative effect** (only if the new ASU's transition says so) | Record as of the beginning of the year of adoption |
 | **Prospective** | Apply from date of change |
 
 ### Changes in Estimate
@@ -214,13 +216,12 @@ Recognized prospectively in period of change
 
 ### Minimum Disclosures
 
-SEC registrants must disclose:
+Publicly traded companies that report summarized interim information must disclose at least these items (other Topics add more, such as fair value, credit losses, and hedging):
 
 | Item | Requirement |
 |------|-------------|
 | **Sales/revenues** | By segment if applicable |
 | **Provision for income taxes** | |
-| **Extraordinary items** | (Historical) |
 | **Discontinued operations** | |
 | **Unusual items** | Nature and impact |
 | **Contingencies** | Material changes |
@@ -310,6 +311,8 @@ Dr. Inventory                        $50,000
 | Q3 | $6,500,000 | $1,300,650 | $400,200 |
 | Q4 | $8,000,000 | $1,600,800 | $300,150 |
 
+The total is $200 below the $1,601,000 estimate only because the rate is rounded to 20.01% (exact rate: 20.0125%).
+
 ---
 
 ## Private Company Considerations
@@ -317,10 +320,9 @@ Dr. Inventory                        $50,000
 ### Simplified Approach
 
 Private companies may:
-- Not prepare interim financial statements
-- Use simplified estimates
-- Provide limited disclosures
-- Apply bank reporting requirements
+- Not prepare interim financial statements at all, unless a lender, surety, or other contract requires them
+- Issue interim statements that omit substantially all disclosures, but the accountant's report and the statements must say so; that is a departure from full GAAP presentation
+- Use reasonable estimates, on the same accounting policies as the annual statements
 
 ### Common Private Company Interim Issues
 
@@ -378,21 +380,25 @@ Private companies may:
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2021-10** | Government Assistance | Interim disclosures |
+| **ASU 2025-11** | Interim Reporting | Clarifies that ASC 270 applies to every entity issuing GAAP interim statements with notes, lists required interim disclosures in one place, and adds a principle for material events since year-end. Interim periods within annual periods beginning after 12/15/2027 (public business entities) or 12/15/2028 (all others); early adoption allowed ([BDO summary](https://arch.bdo.com/FASB-Clarifies-Interim-Reporting-Guidance)) |
+| **ASU 2023-07** | Segments (public entities only) | Extends most annual segment profit/loss and asset disclosures to interim periods within fiscal years beginning after 12/15/2024 |
 | **ASU 2020-06** | Convertibles | EPS calculations |
-| **ASU 2019-12** | Income Taxes | EAETR simplification |
-| **Various** | New standards | May require interim adoption |
+| **ASU 2019-12** | Income Taxes | Removed an exception for year-to-date losses; enacted tax law changes enter the annual rate in the period of enactment |
+
+Dates: [FASB effective dates](https://www.fasb.org/standards/accounting-standard-updated-effective-date).
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 270](https://asc.fasb.org/)
-- [SEC Regulation S-X, Article 10](https://www.sec.gov/)
-- [SEC Form 10-Q Requirements](https://www.sec.gov/)
-- [KPMG: Handbook—Interim Reporting](https://frv.kpmg.us/)
-- [PwC: Financial Statement Presentation Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Interim Reporting](https://www.iasplus.com/en-us)
+- [SEC](https://www.sec.gov/) — search for: Regulation S-X, Article 10
+- [SEC](https://www.sec.gov/) — search for: Form 10-Q Requirements
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Interim Reporting
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Interim Reporting
 
 ---
 

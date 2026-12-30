@@ -1,12 +1,14 @@
 # ASC 980: Regulated Operations
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting for rate-regulated utilities and other regulated enterprises.
 
 ## Overview
 
 ASC 980 provides guidance for entities whose rates are established by regulatory bodies and are designed to recover the entity's costs of providing service. This guidance allows recognition of regulatory assets and liabilities that would not be recognized under general GAAP.
 
-> **Core Principle:** Rate-regulated entities may recognize regulatory assets and liabilities to match the economic effects of rate regulation, reflecting costs and revenues in the periods they are included in rates.
+> **Core Principle (paraphrased):** Rate-regulated entities may recognize regulatory assets and liabilities to match the economic effects of rate regulation, reflecting costs and revenues in the periods they are included in rates.
 
 ---
 
@@ -27,7 +29,7 @@ ASC 980 provides guidance for entities whose rates are established by regulatory
 
 | Criterion | Description |
 |-----------|-------------|
-| **Rates established** | Third-party regulator or board sets rates |
+| **Rates established** | Independent third-party regulator, or the entity's own governing board empowered by statute or contract, sets rates |
 | **Cost-based rates** | Rates designed to recover costs |
 | **Rates charged and collected** | Reasonable assumption rates will be collected |
 
@@ -161,7 +163,9 @@ Profits on sales between regulated affiliates may be:
 
 ### Accounting
 
-**If eliminated for rate-making:**
+**General rule (ASC 980-810-45-1):** Do **not** eliminate profit on sales to regulated affiliates in consolidation if the price is reasonable and it is probable that rates will recover it.
+
+**If the regulator will not allow the profit in rates:**
 ```
 Dr. Intercompany Profit (Income)        $100,000
     Cr. Regulatory Liability                   $100,000
@@ -236,7 +240,7 @@ AFUDC is included in rate base when asset is placed in service, recovered throug
 | Method | Description |
 |--------|-------------|
 | **Normalization** | Deferred taxes recorded; rates reflect normalized taxes |
-| **Flow-through** | No deferred taxes; rates reflect actual taxes paid |
+| **Flow-through** | Rates reflect actual taxes paid. ASC 740 deferred taxes are still recorded, with an offsetting regulatory asset or liability if future recovery or refund is probable |
 
 ### Normalization Requirements
 
@@ -353,11 +357,13 @@ Different regulators may require different treatments—must track by jurisdicti
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 980](https://asc.fasb.org/)
 - [Federal Energy Regulatory Commission](https://www.ferc.gov/)
 - [National Association of Regulatory Utility Commissioners](https://www.naruc.org/)
 - [Edison Electric Institute](https://www.eei.org/)
-- [AICPA Utilities Industry Guide](https://www.aicpa.org/)
+- [AICPA](https://www.aicpa.org/) — search for: Utilities Industry Guide
 
 ---
 

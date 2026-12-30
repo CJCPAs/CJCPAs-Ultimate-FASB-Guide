@@ -1,13 +1,15 @@
 # ASC 350: Intangibles—Goodwill and Other
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for accounting for goodwill and other intangible assets.
 
 ## Overview
 
 ASC 350 provides guidance on the accounting for goodwill and other intangible assets, including initial recognition, subsequent measurement, amortization (for finite-lived intangibles), and impairment testing. The standard distinguishes between goodwill, indefinite-lived intangibles, and finite-lived intangibles.
 
-**Core Principle:**
-> "Goodwill and indefinite-lived intangible assets are not amortized but are tested for impairment at least annually. Finite-lived intangible assets are amortized over their useful lives and tested for impairment when events indicate potential impairment."
+**Core Principle (paraphrased):**
+> Goodwill and indefinite-lived intangible assets are not amortized but are tested for impairment at least annually. Finite-lived intangible assets are amortized over their useful lives and tested for impairment when events indicate potential impairment.
 
 ---
 
@@ -18,7 +20,8 @@ ASC 350 provides guidance on the accounting for goodwill and other intangible as
 - Intangible assets acquired individually or in groups
 - Internally developed intangible assets (limited)
 - Internal-use software (ASC 350-40)
-- Website development costs (ASC 350-50)
+- Website development costs (ASC 350-50; moves into 350-40 when ASU 2025-06 is adopted)
+- Certain crypto assets (ASC 350-60, ASU 2023-08): fair value through net income, for fiscal years beginning after 12/15/2024, all entities
 
 ### Does NOT Apply To:
 - Intangible assets acquired in a business combination (initial recognition—ASC 805)
@@ -50,7 +53,7 @@ The excess of the consideration transferred over the fair value of net identifia
 
 ### Reporting Unit
 
-A component of an operating segment that:
+An operating segment, or one level below it (a component) if the component:
 - Constitutes a business
 - Has discrete financial information available
 - Is regularly reviewed by segment management
@@ -90,13 +93,15 @@ A component of an operating segment that:
 
 ## Internal-Use Software (ASC 350-40)
 
+> **Change coming: ASU 2025-06 (issued September 2025)** removes the project stages below. Under the new model, capitalization starts when (1) management authorizes and commits to funding the project and (2) it is probable the project will be completed and the software used as intended. Significant uncertainty about the development activities means (2) is not met. Effective for **all entities** for annual periods beginning after 12/15/2027 (2028 calendar years), with early adoption permitted as of the start of an annual period. Until you adopt it, the stage-based model below applies. Sources: [ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf), [Crowe summary](https://www.crowe.com/insights/take-into-account/fasb-revises-internal-use-software-cost-guidance).
+
 ### Development Stages
 
 | Stage | Accounting | Examples |
 |-------|------------|----------|
 | **Preliminary project stage** | Expense | Conceptual design, vendor evaluation, requirements gathering |
-| **Application development stage** | Capitalize | Coding, testing, installation, data conversion |
-| **Post-implementation stage** | Expense | Training, maintenance, minor upgrades |
+| **Application development stage** | Capitalize | Coding, testing, installation, software built or bought to convert data |
+| **Post-implementation stage** | Expense | Training, maintenance |
 
 ### Capitalization Criteria
 
@@ -112,7 +117,7 @@ Capitalize costs when:
 |------------|---------|
 | External direct costs (coding, testing) | Preliminary stage costs |
 | Payroll costs directly associated | Training costs |
-| Interest costs (if qualifying asset) | Data conversion (general/ongoing) |
+| Interest costs (if qualifying asset) | Data conversion (purging, cleansing, reconciling, creating new data), one-time or ongoing |
 | Upgrades adding functionality | Maintenance |
 
 ### Amortization
@@ -229,7 +234,7 @@ Dr. Goodwill Impairment Loss       $XXX
 
 ### Testing Approach
 
-Same framework as goodwill:
+Tested at least annually and when events indicate impairment is more likely than not:
 1. Optional qualitative assessment
 2. Quantitative test: Compare fair value to carrying amount
 
@@ -271,12 +276,14 @@ Impairment = Carrying amount − Fair value
 
 ## Private Company Alternatives
 
-### Goodwill Accounting Alternative (ASC 350-20-35-62 through 65)
+These alternatives are available to private companies and, since [ASU 2019-06](https://viewpoint.pwc.com/dt/us/en/fasb_financial_accou/asus_fulltext/2019/asu_201906intangible/asu_201906intangible_US/asu_201906intangible_US.html), to not-for-profit entities. Public business entities cannot use them.
 
-Private companies may elect:
+### Goodwill Accounting Alternative (ASU 2014-02; ASC 350-20-35-62 and following)
+
+Eligible entities may elect:
 
 **Amortization:**
-- Amortize goodwill straight-line over 10 years (or less if appropriate)
+- Amortize goodwill straight-line over 10 years, or less if the entity demonstrates a shorter life is more appropriate
 - Useful life not to exceed 10 years
 
 **Impairment Testing:**
@@ -289,12 +296,18 @@ Private companies may elect:
 - No annual impairment testing
 - Simpler impairment analysis
 
-### Subsume Intangibles into Goodwill (ASC 805)
+### Triggering-Event Evaluation Date (ASU 2021-03)
 
-Private companies may elect to:
-- Not separately recognize certain intangibles (customer-related intangibles, non-compete agreements)
+Eligible entities may elect to evaluate goodwill triggering events only as of the end of each reporting period, interim or annual, instead of monitoring throughout the period. The election covers goodwill only (not long-lived assets) and does not require the amortization election. Source: [ASU 2021-03](https://storage.fasb.org/ASU%202021-03.pdf).
+
+### Subsume Intangibles into Goodwill (ASU 2014-18; ASC 805)
+
+Eligible entities may elect to:
+- Not separately recognize non-compete agreements, and customer-related intangibles that cannot be sold or licensed independently of other assets of the business
 - Subsume them into goodwill
 - Results in higher goodwill subject to amortization
+
+**Required pairing:** Electing this alternative requires electing the goodwill amortization alternative as well. The reverse is not required.
 
 ### Example: Private Company Goodwill
 
@@ -320,7 +333,7 @@ Dr. Amortization Expense           $100,000
 - Application development (coding, testing): $400,000
 - Data conversion (one-time): $30,000
 - Training costs: $25,000
-- Implementation costs (go-live): $20,000
+- Installation and testing of the software before go-live: $20,000
 
 **Analysis:**
 
@@ -328,14 +341,16 @@ Dr. Amortization Expense           $100,000
 |------|-----------|-------:|
 | Preliminary project | Expense | $50,000 |
 | Application development | Capitalize | $400,000 |
-| Data conversion (one-time) | Capitalize | $30,000 |
+| Data conversion (one-time) | Expense | $30,000 |
 | Training | Expense | $25,000 |
-| Implementation | Capitalize | $20,000 |
-| **Total Capitalized** | | **$450,000** |
-| **Total Expensed** | | **$75,000** |
+| Installation and testing | Capitalize | $20,000 |
+| **Total Capitalized** | | **$420,000** |
+| **Total Expensed** | | **$105,000** |
+
+Data conversion is expensed even when it is one-time. Only software developed or obtained to perform the conversion is capitalized.
 
 **Useful life:** 5 years
-**Annual amortization:** $450,000 / 5 = $90,000
+**Annual amortization:** $420,000 / 5 = $84,000
 
 ---
 
@@ -345,6 +360,7 @@ Dr. Amortization Expense           $100,000
 - Reporting unit carrying amount: $5,000,000
 - Including goodwill of: $1,500,000
 - Fair value of reporting unit: $4,200,000
+- No tax-deductible goodwill (tax-deductible goodwill requires an additional simultaneous-equation calculation of the loss)
 
 **Analysis:**
 
@@ -354,7 +370,7 @@ Dr. Amortization Expense           $100,000
 | Fair value | $4,200,000 |
 | **Excess carrying amount** | **$800,000** |
 
-**Impairment Loss:** $800,000 (limited to goodwill of $1,500,000)
+**Impairment Loss:** $800,000 (below the $1,500,000 goodwill cap)
 
 **Journal Entry:**
 ```
@@ -424,7 +440,7 @@ Company acquires business with following identifiable intangibles:
 | Carrying amount by segment | Beginning and ending balances |
 | Changes during period | Acquisitions, impairments, disposals, FX effects |
 | Accumulated impairment losses | Cumulative impairments by segment |
-| Reporting units at risk | If fair value close to carrying amount |
+| Reporting units at risk | If fair value close to carrying amount (SEC registrants, MD&A) |
 
 ### Intangible Assets
 
@@ -471,6 +487,7 @@ Company acquires business with following identifiable intangibles:
 ### 5. Internal-Use Software
 - Improper capitalization of training costs
 - Capitalizing preliminary project costs
+- Capitalizing data conversion costs
 - Not beginning amortization timely
 
 ---
@@ -481,7 +498,7 @@ Company acquires business with following identifiable intangibles:
 
 | Aspect | Internal-Use | External-Sale |
 |--------|--------------|---------------|
-| **Capitalize when** | Application development stage | Technological feasibility |
+| **Capitalize when** | Application development stage (until ASU 2025-06 is adopted) | Technological feasibility |
 | **Amortization** | Useful life | Greater of ratio or straight-line |
 | **Impairment** | ASC 360 (recoverability) | NRV comparison |
 | **Common period** | 3-7 years | Product life cycle |
@@ -490,12 +507,14 @@ Company acquires business with following identifiable intangibles:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 350](https://asc.fasb.org/)
-- [KPMG: Handbook—Intangible Assets](https://frv.kpmg.us/)
-- [PwC: Business Combinations and Noncontrolling Interests](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Goodwill and Intangible Assets](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Intangible Assets](https://www.ey.com/)
-- [AICPA: Valuation of Intangible Assets](https://www.aicpa.org/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Intangible Assets
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Business Combinations and Noncontrolling Interests
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Goodwill and Intangible Assets
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments—Intangible Assets
+- [AICPA](https://www.aicpa.org/) — search for: Valuation of Intangible Assets
 
 ---
 

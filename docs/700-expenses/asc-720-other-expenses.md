@@ -1,12 +1,14 @@
 # ASC 720: Other Expenses
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Guidance on advertising costs, start-up activities, contributions, and other specific expense topics.
 
 ## Overview
 
 ASC 720 addresses accounting for various expense categories that don't fit elsewhere in the Codification, including advertising costs, start-up activities, insurance costs, contributions made, and real and personal property taxes.
 
-> **Core Principle:** Most costs covered by ASC 720 should be expensed as incurred, with limited exceptions for direct-response advertising that meets specific capitalization criteria.
+> **Core Principle (paraphrased):** Most costs covered by ASC 720 should be expensed as incurred. The former exception that allowed certain direct-response advertising to be capitalized was removed when ASC 606 took effect.
 
 ---
 
@@ -15,11 +17,14 @@ ASC 720 addresses accounting for various expense categories that don't fit elsew
 | Subtopic | Title | Key Guidance |
 |----------|-------|--------------|
 | ASC 720-15 | Start-Up Costs | Expense as incurred |
+| ASC 720-20 | Insurance Costs | Retroactive and claims-made policies |
 | ASC 720-25 | Contributions Made | Expense when made |
 | ASC 720-30 | Real and Personal Property Taxes | Accrue ratably |
-| ASC 720-35 | Advertising Costs | Generally expense as incurred |
+| ASC 720-35 | Advertising Costs | Expense as incurred or when advertising first takes place |
 | ASC 720-45 | Business and Technology Reengineering | Expense as incurred |
-| ASC 720-50 | Web Site Development | Capitalize certain costs |
+| ASC 720-50 | Fees Paid to the Federal Government by Pharmaceutical Manufacturers and Health Insurers | Industry fee guidance |
+
+**Website development costs are not in ASC 720.** They are covered by ASC 350-50 (moving into ASC 350-40 under ASU 2025-06; see below).
 
 ---
 
@@ -29,25 +34,18 @@ ASC 720 addresses accounting for various expense categories that don't fit elsew
 
 **Expense advertising costs as incurred** or when advertising first takes place.
 
-### Exceptions—Direct-Response Advertising
+### Direct-Response Advertising: Capitalization No Longer Allowed
 
-May capitalize if **ALL** criteria are met:
-
-| Criterion | Description |
-|-----------|-------------|
-| **Primary purpose** | Elicit sales to customers who respond specifically |
-| **Response mechanism** | Customer responds through identifiable means (code, coupon) |
-| **Probable future benefits** | Demonstrates history of reliable results |
-| **Reliably measurable** | Results can be tracked to specific campaigns |
+Before ASC 606, ASC 340-20 let entities capitalize direct-response advertising that met strict criteria. ASU 2014-09 superseded that guidance, so direct-response campaigns (catalogs, coupons, direct mail, tracked digital ads) now follow the same rule as other advertising. Policies or templates that still defer and amortize these costs are out of date. Source: [ASU 2016-20, basis for conclusions](https://storage.fasb.org/ASU%202016-20.pdf). Insurers' acquisition costs follow ASC 944-30, not this subtopic.
 
 ### Types of Advertising Costs
 
 | Type | Treatment |
 |------|-----------|
-| Media placement (TV, print, digital) | Expense as incurred |
+| Media placement (TV, print, digital) | Expense when the airtime or space is used; amounts paid earlier are prepaid |
 | Production costs | Expense when first aired/published |
-| Catalog costs | Expense when mailed (or capitalize if direct-response criteria met) |
-| Cooperative advertising | Reduce revenue or expense |
+| Catalog costs | Expense when mailed |
+| Cooperative advertising | Payments to customers: reduce revenue unless for a distinct service at fair value (ASC 606). Amounts from vendors: generally reduce cost of goods (ASC 705-20) |
 | Celebrity endorsements | Expense over endorsement period |
 
 ### Journal Entries
@@ -67,16 +65,6 @@ Dr. Prepaid Advertising                   $50,000
 When commercial first airs:
 Dr. Advertising Expense                   $50,000
     Cr. Prepaid Advertising                      $50,000
-```
-
-**Direct-Response Advertising (if criteria met):**
-```
-Dr. Deferred Advertising Costs            $75,000
-    Cr. Cash                                     $75,000
-
-Amortization (over period of expected benefit):
-Dr. Advertising Expense                   $25,000
-    Cr. Deferred Advertising Costs               $25,000
 ```
 
 ---
@@ -101,10 +89,10 @@ Costs incurred for:
 
 | Category | Examples |
 |----------|----------|
-| **Opening costs** | Pre-opening advertising, employee training |
+| **Opening costs** | Pre-opening payroll, employee training |
 | **Organization costs** | Legal fees for incorporation, state fees |
 | **New location** | Relocation costs, new market research |
-| **New product launch** | Pre-launch marketing, test market costs |
+| **New product launch** | Test market costs |
 
 ### What Is NOT a Start-Up Cost
 
@@ -115,6 +103,7 @@ Costs incurred for:
 | Intangible assets | Capitalize if acquired |
 | Debt issuance costs | Offset against debt |
 | R&D costs | Expense per ASC 730 |
+| Advertising (including pre-opening) | ASC 720-35, above |
 
 ### Journal Entry
 
@@ -127,7 +116,9 @@ Dr. Start-Up Costs Expense               $200,000
 
 ---
 
-## ASC 720-50: Website Development Costs
+## Website Development Costs (ASC 350-50)
+
+> **Changing:** [ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf) removes the project stages below for internal-use software and folds website costs into ASC 350-40. Capitalization will start when management authorizes and commits to funding the project and it is probable the project will be completed and used as intended. Effective for all entities for annual periods beginning after December 15, 2027; early adoption is permitted at the start of an annual period.
 
 ### Development Stages
 
@@ -141,9 +132,7 @@ Dr. Start-Up Costs Expense               $200,000
 
 ### Capitalization Requirements
 
-Capitalize costs incurred during application and infrastructure development stage if:
-- Website will be used internally, OR
-- Website will be used to sell goods/services
+This guidance applies to a website built for the entity's own use, including one used to sell the entity's goods or services. Software that will itself be sold or licensed follows ASC 985-20.
 
 ### Amortization
 
@@ -184,7 +173,7 @@ Dr. Amortization Expense                  $50,000
 
 If contribution includes conditions (barriers and right of return):
 - Recognize expense when conditions are substantially met
-- Until then, record as prepaid asset
+- Until then, record no expense and no liability for the promise. If assets were transferred in advance, carry them as an advance (asset)
 
 ### Journal Entries
 
@@ -266,7 +255,7 @@ Dr. Prepaid Property Tax                  $60,000
 | Media placement | $2,000,000 | Expense as incurred |
 | Print ads | $300,000 | Expense when published |
 | Digital campaigns | $800,000 | Expense as incurred |
-| Direct mail (qualifies) | $400,000 | Capitalize, amortize |
+| Direct mail | $400,000 | Expense when mailed |
 | **Total** | **$4,000,000** | |
 
 ### Start-Up Cost Analysis
@@ -279,7 +268,7 @@ Dr. Prepaid Property Tax                  $60,000
 | Equipment | $200,000 | Capitalize (ASC 360) |
 | Initial inventory | $50,000 | Capitalize (ASC 330) |
 | Pre-opening wages | $75,000 | Expense (start-up) |
-| Pre-opening advertising | $25,000 | Expense (start-up) |
+| Pre-opening advertising | $25,000 | Expense (advertising, ASC 720-35) |
 | Training costs | $30,000 | Expense (start-up) |
 | Grand opening event | $20,000 | Expense (start-up) |
 
@@ -290,8 +279,8 @@ Dr. Prepaid Property Tax                  $60,000
 ### Advertising Costs
 
 - Total advertising expense for period
-- Policy for recognizing advertising costs
-- Amount of capitalized direct-response advertising
+- Policy for recognizing advertising costs (as incurred or first time the advertising takes place)
+- Any advertising reported as an asset (prepaid)
 
 ### Start-Up Costs
 
@@ -311,7 +300,7 @@ Dr. Prepaid Property Tax                  $60,000
 
 - Same standards apply to private companies
 - Often simpler advertising arrangements
-- May have fewer direct-response situations
+- Costs of organizing a new entity are a frequent GAAP/tax difference
 
 ### Common Issues
 
@@ -324,7 +313,7 @@ Dr. Prepaid Property Tax                  $60,000
 
 ## Common Audit Issues
 
-1. **Direct-response criteria** — Not properly evaluated
+1. **Direct-response advertising** — Still being capitalized under superseded guidance
 2. **Start-up vs. capital** — Costs improperly capitalized
 3. **Timing** — Advertising expensed too early/late
 4. **Property tax accruals** — Not recorded ratably
@@ -338,9 +327,9 @@ Dr. Prepaid Property Tax                  $60,000
 
 | Item | GAAP | Tax |
 |------|------|-----|
-| Start-up costs | Expense immediately | May elect to amortize over 15 years |
+| Start-up costs | Expense immediately | IRC §195: up to $5,000 deducted (reduced when costs exceed $50,000), rest amortized over 180 months |
 | Advertising | Mostly expense | Same (with exceptions) |
-| Organization costs | Expense immediately | May elect to amortize |
+| Organization costs | Expense immediately | IRC §248 (corporations) or §709 (partnerships): same $5,000 / 180-month pattern |
 
 Creates deferred tax considerations when GAAP and tax treatment differ.
 
@@ -349,8 +338,6 @@ Creates deferred tax considerations when GAAP and tax treatment differ.
 ## External Resources
 
 - [FASB ASC 720](https://asc.fasb.org/)
-- [AICPA Practice Guide: Advertising Costs](https://www.aicpa.org/)
-- [SEC Guidance on Start-Up Costs](https://www.sec.gov/)
 
 ---
 

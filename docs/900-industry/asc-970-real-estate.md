@@ -1,13 +1,15 @@
 # ASC 970: Real Estate—General
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting guidance for real estate development, sales, and operations.
 
 ## Overview
 
 ASC 970 provides accounting guidance for real estate transactions including sales, development costs, and rental operations. Real estate accounting has unique considerations for revenue recognition, cost capitalization, and impairment that differ from general GAAP.
 
-**Core Principle:**
-> "Real estate transactions require careful analysis of whether control has transferred, costs should be capitalized or expensed, and revenue recognition criteria are met."
+**Core Principle (summary, not a quotation):**
+> Real estate transactions require careful analysis of whether control has transferred, costs should be capitalized or expensed, and revenue recognition criteria are met.
 
 ---
 
@@ -45,7 +47,7 @@ ASC 970 provides accounting guidance for real estate transactions including sale
 
 ### General Principle
 
-Real estate sales follow ASC 606 revenue recognition:
+Sales to **customers** (for example, a developer or homebuilder selling inventory) follow ASC 606. Sales of real estate to **noncustomers** (for example, selling a building used in operations) follow ASC 610-20, which borrows ASC 606's contract and control tests but reports a gain or loss instead of revenue. The ASC 606 steps are:
 - Identify contract
 - Identify performance obligations
 - Determine transaction price
@@ -160,8 +162,8 @@ Dr. Construction in Progress       $200,000
 Dr. Real Estate Inventory        $7,300,000
     Cr. Land                              $2,000,000
     Cr. Development Costs                   $100,000
-    Cr. Construction in Progress          $5,000,000
-    Cr. Capitalized Interest                $200,000
+    Cr. Construction in Progress          $5,200,000
+($5,000,000 construction + $200,000 capitalized interest)
 ```
 
 ---
@@ -235,6 +237,8 @@ Dr. Rent Receivable                $10,000
 (Monthly rent recognition)
 ```
 
+Rental revenue is lease income under ASC 842, not ASC 606. For operating leases, recognize fixed rents **straight-line** over the lease term, even if cash rents step up or include free months.
+
 ### Operating Expenses
 
 ```
@@ -294,7 +298,7 @@ Dr. Cost of Real Estate Sold    $12,480,000
 **Facts:**
 - Sale price: $500,000
 - Down payment: $100,000
-- Note receivable: $400,000 (5 years, 6% interest)
+- Note receivable: $400,000 (5 years, 6% interest paid annually, principal due at maturity)
 - Land cost: $300,000
 - Market interest rate: 8%
 
@@ -305,9 +309,9 @@ Dr. Cost of Real Estate Sold    $12,480,000
 **Sale Entry:**
 ```
 Dr. Cash                          $100,000
-Dr. Note Receivable               $368,186
-    Cr. Sales Revenue                       $468,186
-(PV of note at market rate plus cash)
+Dr. Note Receivable               $368,058
+    Cr. Sales Revenue                       $468,058
+(PV of note at 8%: $24,000 × 3.99271 + $400,000 × 0.680583)
 
 Dr. Cost of Real Estate Sold      $300,000
     Cr. Land Inventory                      $300,000
@@ -321,6 +325,7 @@ Dr. Cost of Real Estate Sold      $300,000
 - Sell building for $2,000,000
 - Carrying value: $1,500,000
 - Lease back for 5 years (operating lease)
+- Sale price equals fair value and rents are at market
 - Sale qualifies as sale under ASC 606
 
 **Sale Entry:**
@@ -342,7 +347,7 @@ Dr. Right-of-Use Asset            $XXX,XXX
 
 ### Revenue Recognition
 
-Time-share sales follow ASC 606 with additional guidance:
+Time-share sales follow ASC 606. Industry-specific cost and other guidance is in **ASC 978** (Real Estate—Time-Sharing Activities), not ASC 970:
 
 | Element | Treatment |
 |---------|-----------|
@@ -367,9 +372,11 @@ Unit Cost Allocation = Total Costs × (Unit Value / Total Value)
 
 | Type | Impairment Test |
 |------|-----------------|
-| **Inventory** | Lower of cost or NRV |
-| **Assets to be held and used** | Recoverability then fair value |
-| **Assets held for sale** | Lower of cost or FV less costs to sell |
+| **Land and projects held for or under development** | ASC 360 held-and-used model: recoverability, then fair value |
+| **Assets to be held and used (rental, operating)** | Recoverability, then fair value |
+| **Substantially completed projects to be sold, and other assets held for sale** | Lower of carrying amount or fair value less cost to sell |
+
+Real estate is not tested under the lower of cost or NRV rule in ASC 330, even when it is labeled "inventory."
 
 ### Indicators of Impairment
 
@@ -449,19 +456,21 @@ Unit Cost Allocation = Total Costs × (Unit Value / Total Value)
 |-----|-------|--------|
 | **ASU 2017-05** | Nonfinancial Assets | Derecognition guidance |
 | **ASU 2016-02** | Leases | Sale-leaseback changes |
-| **ASU 2014-09** | Revenue | Replaced percentage-of-completion |
+| **ASU 2014-09** | Revenue | Replaced the real estate sales rules (former ASC 360-20) and percentage-of-completion for sales to customers |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 970](https://asc.fasb.org/)
 - [FASB ASC 606 (Revenue)](https://asc.fasb.org/)
 - [FASB ASC 842 (Leases)](https://asc.fasb.org/)
 - [FASB ASC 360 (Impairment)](https://asc.fasb.org/)
-- [AICPA Real Estate Guide](https://www.aicpa.org/)
-- [KPMG: Real Estate Accounting Guide](https://frv.kpmg.us/)
-- [PwC: Real Estate Industry Guide](https://viewpoint.pwc.com/)
+- [AICPA](https://www.aicpa.org/) — search for: Real Estate Guide
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Real Estate Accounting Guide
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Real Estate Industry Guide
 - [Deloitte: Real Estate Updates](https://www.deloitte.com/)
 
 ---

@@ -1,13 +1,15 @@
 # ASC 480: Distinguishing Liabilities from Equity
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Critical guidance on classifying instruments that have characteristics of both debt and equity.
 
 ## Overview
 
 ASC 480 addresses the classification of financial instruments that have characteristics of both liabilities and equity. Proper classification is crucial because it affects key financial metrics including leverage ratios, earnings per share, and covenant calculations. This topic focuses on mandatorily redeemable instruments, obligations to repurchase shares, and instruments indexed to the entity's own stock.
 
-**Core Principle:**
-> "Certain financial instruments with characteristics of both liabilities and equity shall be classified as liabilities if they meet specific criteria, regardless of their legal form or the label attached to them."
+**Core Principle (paraphrased):**
+> Certain financial instruments with characteristics of both liabilities and equity shall be classified as liabilities if they meet specific criteria, regardless of their legal form or the label attached to them.
 
 ---
 
@@ -19,10 +21,12 @@ ASC 480 addresses the classification of financial instruments that have characte
 - Certain obligations to issue a variable number of shares
 - Written put options on entity's own stock
 
+> **Private companies: read the scope exception first.** A nonpublic entity that is not an SEC registrant does **not** apply the mandatorily redeemable guidance to shares unless they must be redeemed on **fixed dates** for amounts that are **fixed or determined by reference to an interest rate, currency, or other external index** (ASC 480-10-15-7A). Typical buy-sell provisions that require redemption on death, retirement, or termination at book or appraised value therefore usually stay in equity for these companies. ASC 505-10 disclosures still apply. The exception began as an indefinite deferral and was made a scope exception by ASU 2017-11. Source: [Deloitte Roadmap, chapter 2](https://dart.deloitte.com/USDART/home/codification/liabilities/asc480-10/roadmap-distinguishing-liabilities-from-equity/chapter-2-scope-asc-480/2-1-entities).
+
 ### Does NOT Apply To:
 - Stock-based compensation (ASC 718)
 - Outstanding shares embodying conditional obligations
-- Instruments that may be settled only in shares (equity)
+- Instruments settled only in a fixed number of shares
 - Convertible bonds (generally ASC 470)
 
 ---
@@ -52,7 +56,7 @@ ASC 480 addresses the classification of financial instruments that have characte
 
 **Examples:**
 - Preferred stock that MUST be redeemed on December 31, 2030
-- Common stock that MUST be redeemed upon holder's death
+- Common stock that MUST be redeemed upon holder's death (public companies and SEC registrants; see the private company scope exception above)
 - Units that MUST be redeemed 10 years after issuance
 
 ---
@@ -68,7 +72,7 @@ ASC 480 addresses the classification of financial instruments that have characte
 **Examples:**
 - Written put options on entity's stock
 - Forward purchase contracts to buy back shares
-- "Put" rights granted to shareholders
+- Freestanding "put" rights granted to shareholders (a put built into the share itself does not make the share a liability under this category)
 
 ---
 
@@ -101,15 +105,15 @@ ASC 480 addresses the classification of financial instruments that have characte
 | Event | Certain? | Classification |
 |-------|----------|----------------|
 | Passage of time (fixed date) | Yes | Liability |
-| Holder's death | Yes (eventual) | Liability |
-| Holder's retirement at specified age | Analyze facts | |
+| Holder's death | Yes (eventual) | Liability (private companies: usually scoped out, see above) |
+| Holder's retirement at specified age | Analyze facts | Depends on whether certain to occur; private companies: usually scoped out |
 | Sale of company (may not happen) | No | May be equity |
 
 ### Measurement
 
 **Initially:** Fair value (typically issuance proceeds)
 
-**Subsequently:** Accrete to redemption amount over term
+**Subsequently:** If the amount and date are fixed, accrete to the redemption amount using the effective interest rate implicit at inception (ASC 480-10-35-3)
 
 ```
 Dr. Interest Expense                  $10,000
@@ -147,7 +151,7 @@ Dr. Equity (contra-equity)            $15,000
     Cr. Written Put Liability                  $15,000
 ```
 
-**Subsequently:** Remeasure at fair value or settlement amount
+**Subsequently:** Remeasure written puts at fair value each reporting date, with changes in **earnings**. Forward purchase contracts settled physically for a fixed amount of cash are accreted to the settlement amount through interest cost.
 
 ---
 
@@ -160,7 +164,8 @@ Dr. Equity (contra-equity)            $15,000
 - $100 per share ($1,000,000 total)
 - MUST be redeemed December 31, 20X5 at $120 per share
 - Issue date: January 1, 20X1
-- 6% annual dividend
+- 6% annual dividend ($60,000)
+- Implicit rate that equates $1,000,000 to five $60,000 payments plus $1,200,000: 9.32%
 
 **Initial Recognition:**
 ```
@@ -174,11 +179,19 @@ Dr. Interest Expense                  $60,000
     Cr. Cash/Dividends Payable                $60,000
 ```
 
-**Annual Accretion ($200,000 over 5 years = $40,000/year):**
+**Year 1 Accretion (effective interest method):** $1,000,000 × 9.3206% = $93,206 total interest, less $60,000 paid = $33,206
 ```
-Dr. Interest Expense                  $40,000
-    Cr. Mandatorily Redeemable Preferred       $40,000
+Dr. Interest Expense                  $33,206
+    Cr. Mandatorily Redeemable Preferred       $33,206
 ```
+
+| Year | Beginning | Interest at 9.3206% | Dividend paid | Accretion | Ending |
+|------|----------:|---------:|---------:|---------:|---------:|
+| 20X1 | $1,000,000 | $93,206 | $60,000 | $33,206 | $1,033,206 |
+| 20X2 | $1,033,206 | $96,301 | $60,000 | $36,301 | $1,069,507 |
+| 20X3 | $1,069,507 | $99,684 | $60,000 | $39,684 | $1,109,191 |
+| 20X4 | $1,109,191 | $103,383 | $60,000 | $43,383 | $1,152,574 |
+| 20X5 | $1,152,574 | $107,426 | $60,000 | $47,426 | $1,200,000 |
 
 **Balance Sheet Classification:** Liability (not equity)
 **Income Statement:** Interest expense (not dividends)
@@ -199,7 +212,7 @@ Dr. Equity (contra)                   $8,000
     Cr. Written Put Liability                  $8,000
 ```
 
-**If Exercised:**
+**If Exercised (stock at $42, so the put's fair value is still $8,000):**
 ```
 Dr. Written Put Liability             $8,000
 Dr. Treasury Stock                   $42,000
@@ -209,8 +222,10 @@ Dr. Treasury Stock                   $42,000
 **If Expired Unexercised:**
 ```
 Dr. Written Put Liability             $8,000
-    Cr. Equity                                 $8,000
+    Cr. Gain on Written Put (earnings)         $8,000
 ```
+
+The put is remeasured to fair value each period, so in practice the $8,000 decline reaches earnings over the option's life, not all at expiration. It does not go back to equity.
 
 ---
 
@@ -244,9 +259,10 @@ Follow debt accounting—accrete to $500,000
 **Analysis:**
 - NOT mandatorily redeemable (conditional on holder's choice)
 - But redeemable outside issuer's control
-- **Classify in "mezzanine" (between liabilities and equity)**
+- **SEC registrants: classify in "mezzanine" (between liabilities and equity)**
+- Private companies: equity classification is permitted, with redemption terms disclosed; many choose mezzanine presentation voluntarily or because a lender or investor expects it
 
-**Balance Sheet Presentation:**
+**Balance Sheet Presentation (SEC registrant):**
 ```
 Total liabilities                    $5,000,000
 
@@ -270,12 +286,14 @@ For instruments that are:
 - NOT mandatorily redeemable (would be liability)
 - NOT clearly permanent equity
 
-### SEC Guidance (ASR 268/Topic 5D)
+### SEC Guidance (ASR 268; ASC 480-10-S99-3A)
 
 For SEC registrants:
 - Temporary equity = "Mezzanine"
 - Present between liabilities and permanent equity
 - Separate from both
+
+Mezzanine classification is an SEC staff requirement. It is not mandatory for companies that do not file with the SEC.
 
 ### Measurement in Mezzanine
 
@@ -315,13 +333,14 @@ For SEC registrants:
 
 | Instrument | Analysis |
 |------------|----------|
-| **Buy-sell agreements** | May create mandatory redemption |
+| **Buy-sell agreements** | May create mandatory redemption; check the private company scope exception |
 | **Put rights** | Founder/partner exit rights |
 | **S-corp redemptions** | Tax-driven redemptions |
-| **Death provisions** | Redemption upon shareholder death |
+| **Death provisions** | Redemption upon shareholder death; usually equity for private companies under ASC 480-10-15-7A |
 
 ### Key Questions
 
+0. Does the private company scope exception (ASC 480-10-15-7A) apply?
 1. Is redemption mandatory or at holder's option?
 2. Is there a fixed or determinable redemption date?
 3. Is the event "certain to occur"?
@@ -390,8 +409,8 @@ plus accumulated dividends. The preferred stock is classified as
 a liability, and dividends and accretion are recognized as
 interest expense.
 
-The carrying amount at December 31, 20X1 was $1,080,000,
-consisting of the original $1,000,000 issuance plus $80,000
+The carrying amount at December 31, 20X1 was $1,033,206,
+consisting of the original $1,000,000 issuance plus $33,206
 of accretion. The redemption amount on December 31, 20X5 will
 be $1,200,000.
 ```
@@ -407,6 +426,8 @@ Does instrument require transfer of assets at:
 - Event certain to occur?
          ↓
     Yes → MANDATORILY REDEEMABLE → Liability
+          (unless private company scope
+          exception, ASC 480-10-15-7A)
          ↓
     No
          ↓
@@ -427,7 +448,7 @@ based on monetary value?
 Is redemption at holder's option
 (outside issuer's control)?
          ↓
-    Yes → MEZZANINE EQUITY
+    Yes → MEZZANINE EQUITY (SEC registrants)
          ↓
     No → PERMANENT EQUITY
 ```
@@ -439,20 +460,22 @@ Is redemption at holder's option
 | ASU | Topic | Impact |
 |-----|-------|--------|
 | **ASU 2020-06** | Convertible Instruments | Simplified classification |
-| **ASU 2017-11** | Down Round Features | Classification relief |
+| **ASU 2017-11** | Down Round Features | Classification relief for down rounds; replaced the private company deferral for mandatorily redeemable shares with a scope exception |
 | **ASU 2014-16** | Hybrid Financial Instruments | Derivative analysis |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 480](https://asc.fasb.org/)
 - [FASB ASC 505 (Equity)](https://asc.fasb.org/)
-- [SEC Topic 5D (Mezzanine Equity)](https://www.sec.gov/)
-- [KPMG: Handbook—Debt and Equity](https://frv.kpmg.us/)
-- [PwC: Financing Transactions Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Liabilities vs. Equity](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments](https://www.ey.com/)
+- [SEC](https://www.sec.gov/) — search for: ASR 268, Redeemable Preferred Stock
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Debt and Equity
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financing Transactions Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Liabilities vs. Equity
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments
 
 ---
 

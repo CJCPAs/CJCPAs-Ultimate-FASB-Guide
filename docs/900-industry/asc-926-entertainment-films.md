@@ -1,12 +1,14 @@
 # ASC 926: Entertainment—Films
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting for motion picture production, distribution, and revenue participation.
 
 ## Overview
 
 ASC 926 provides industry-specific guidance for the film industry, addressing the unique accounting challenges of motion picture production, acquisition, distribution, and revenue participation arrangements.
 
-> **Core Principle:** Film production costs are capitalized and amortized using the individual-film-forecast method, matching costs to the revenue generated over the film's life cycle.
+> **Core Principle (paraphrased):** Film production costs are capitalized and amortized using the individual-film-forecast method, matching costs to the revenue generated over the film's life cycle.
 
 ---
 
@@ -39,15 +41,15 @@ ASC 926 provides industry-specific guidance for the film industry, addressing th
 |------------|---------|
 | Direct production costs | General & administrative |
 | Production overhead | Marketing and advertising |
-| Interest (during production) | Unsuccessful project costs |
-| Acquired screenplay costs | Development costs (until greenlit) |
+| Interest (during production) | Write-offs of abandoned projects |
+| Acquired screenplay, option, and other development costs | Development costs once written off (see [Development Costs](#development-costs)) |
 
 ### Production Phases
 
 | Phase | Costs | Treatment |
 |-------|-------|-----------|
-| **Development** | Scripts, option fees | Expense until greenlit |
-| **Pre-production** | Casting, location scouting | Capitalize when greenlit |
+| **Development** | Scripts, option fees | Capitalize as film costs in development; write off if abandoned or not timely set for production |
+| **Pre-production** | Casting, location scouting | Capitalize |
 | **Production** | Filming, talent, crew | Capitalize |
 | **Post-production** | Editing, effects, sound | Capitalize |
 
@@ -66,12 +68,14 @@ Dr. Film Costs—Production              $50,000,000
 
 **Formula:**
 ```
-Period Amortization = (Current Period Revenue / Estimated Total Revenue) × Unamortized Film Cost
+Period Amortization = (Current Period Revenue / Remaining Ultimate Revenue at Start of Year) × Unamortized Film Cost at Start of Year
 ```
+
+"Remaining ultimate revenue" includes the current period's revenue. In the first year it equals total ultimate revenue; do not keep using the original total against the unamortized balance in later years. Films predominantly monetized as part of a film group (for example, a streaming library) are amortized based on expected use of the group instead (ASU 2019-02).
 
 ### Revenue Forecast Period
 
-**Maximum forecast period:** 10 years from initial release
+**Maximum forecast period:** 10 years from initial release (episodic series: 10 years from delivery of the first episode or, if still in production, 5 years from delivery of the latest episode, if later)
 
 **Must include:**
 - Theatrical revenue
@@ -128,7 +132,7 @@ Dr. Participation Expense               $5,000,000
 
 ### Residuals
 
-**Union residuals:** Expense when film is exhibited in applicable medium
+**Union residuals:** Include in ultimate participation costs and accrue in the same revenue ratio as other participations, not only when the film is exhibited
 
 ```
 Dr. Residual Expense                   $1,000,000
@@ -141,11 +145,12 @@ Dr. Residual Expense                   $1,000,000
 
 ### License Agreements
 
-**Recognize when ALL criteria met:**
-1. License period has begun
-2. Customer can exploit the film
-3. Fee is fixed or determinable
-4. Collection is reasonably assured
+A film license is generally **functional intellectual property** under ASC 606 (point in time). Recognize a fixed fee when:
+1. An ASC 606 contract exists (including probable collection)
+2. The film has been delivered or made available to the customer
+3. The license period has begun, so the customer can use and benefit from it
+
+Sales- or usage-based royalties are recognized when the later of the sale or usage and satisfaction of the performance obligation occurs. The older "fixed or determinable" and "reasonably assured" criteria were superseded.
 
 ### Theatrical Revenue
 
@@ -162,25 +167,26 @@ Dr. Accounts Receivable                $20,000,000
 ### Home Entertainment
 
 **Physical media (declining):**
-- Recognize when shipped to retailers
-- Reserve for returns
+- Recognize when control transfers to the retailer
+- Reduce revenue for expected returns
 
 **Digital/Streaming:**
-- Recognize over license period
-- Or per transaction (EST/VOD)
+- Fixed-fee license to a platform: point in time, when the license period begins and the content is available
+- Per transaction (EST/VOD): as sales or usage occur
+- Own streaming service: over the subscription period
 
 ### Television/Streaming Licenses
 
 **Fixed fee licenses:**
 ```
-Dr. Accounts Receivable (or Receivable)
+Dr. Accounts Receivable
     Cr. Licensing Revenue
 ```
 *When license period begins and film available*
 
 **Variable fee (per-subscriber):**
-- Recognize as reported by licensee
-- Estimate if not yet reported
+- Recognize as the usage occurs
+- Estimate if the licensee has not yet reported
 
 ---
 
@@ -192,6 +198,8 @@ Test for impairment when events indicate carrying amount may not be recovered:
 - Poor box office performance
 - Cancelled distribution agreements
 - Market conditions change
+
+Test at the individual film level, or at the film-group level if predominantly monetized with other films (ASU 2019-02).
 
 ### Impairment Measurement
 
@@ -212,8 +220,8 @@ Dr. Impairment Loss—Film Costs        $15,000,000
 ### Ultimate Revenue Changes
 
 **Periodically reassess ultimate revenue:**
-- At least quarterly
-- Adjust remaining amortization prospectively
+- At each reporting date
+- Apply a change from the **beginning of the current fiscal year** (catch up year-to-date amortization; do not restate prior years)
 - Test for impairment if significant decline
 
 ---
@@ -223,9 +231,8 @@ Dr. Impairment Loss—Film Costs        $15,000,000
 ### Cost Capitalization
 
 Similar to films, but:
-- Capitalize pilot costs
-- Subsequent episodes—capitalize and amortize
-- Series commitment considerations
+- Production costs follow the same capitalization rules as films; ASU 2019-02 removed the old limit tied to contracted revenue
+- Consider whether the series is monetized on its own or as part of a film group
 
 ### Amortization
 
@@ -252,14 +259,16 @@ Episode amortization = ($3,000,000 / $30,000,000) × $20,000,000 = $2,000,000
 
 ### Treatment Before Greenlight
 
-**Expense as incurred:**
+**Capitalize as film costs in development:**
 - Script development
-- Option payments
+- Option and rights payments
 - Early pre-production
 
-### Set-Off of Development Costs
+**Do not wait for a greenlight to capitalize.** Costs of an overall deal that cannot be tied to a specific project are expensed over the deal's term.
 
-If project is greenlit, previously expensed costs are **not** reinstated.
+### Write-Off
+
+Write off a project's costs when it is abandoned, or when it has not been set for production within **three years** of the first capitalized cost. Amounts written off are **not** reinstated if the project is later greenlit.
 
 ### Abandoned Projects
 
@@ -282,13 +291,11 @@ Dr. Development Expense (write-off)    $500,000
 
 ### Third-Party Contributions
 
-**Reduce film cost basis by:**
-- Advance payments from licensees
-- Government grants/subsidies
-- Tax credits (may vary by jurisdiction)
+- **Advance payments from licensees:** record a contract liability (deferred revenue), not a reduction of film cost
+- **Production tax credits and government grants:** commonly reduce film cost under an accounting policy; disclose under ASC 832. ASU 2025-10 adds a grant accounting model, effective for annual periods beginning after December 15, 2028 (public business entities) or December 15, 2029 (all others). Income tax credits usable only against income tax fall under ASC 740 instead
 
 ```
-Dr. Cash (tax credit)                   $5,000,000
+Dr. Cash (refundable tax credit)        $5,000,000
     Cr. Film Costs                             $5,000,000
 ```
 
@@ -330,7 +337,7 @@ Dr. Cash (tax credit)                   $5,000,000
 
 ### Example Disclosure
 
-> **Film Costs:** Film costs include direct production costs, production overhead, and interest. These costs are capitalized and amortized using the individual-film-forecast method, whereby costs are amortized in the ratio that current period revenue bears to estimated ultimate revenue. Ultimate revenue estimates are reviewed quarterly and adjusted as necessary.
+> **Film Costs:** Film costs include direct production costs, production overhead, and interest. These costs are capitalized and amortized using the individual-film-forecast method, whereby costs are amortized in the ratio that current period revenue bears to estimated ultimate revenue. Ultimate revenue estimates are reviewed at each reporting date and adjusted as necessary.
 >
 > As of December 31, 20XX, approximately X% of unamortized film costs are expected to be amortized within the next three years.
 
@@ -342,7 +349,7 @@ Dr. Cash (tax credit)                   $5,000,000
 
 | Topic | Treatment |
 |-------|-----------|
-| **Exclusive streaming content** | Capitalize, amortize over license |
+| **Exclusive streaming content** | Capitalize; amortize on expected viewing or usage pattern (film group) |
 | **Multi-platform release** | Allocate costs based on relative value |
 | **Direct-to-streaming** | Same capitalization principles |
 | **Interactive content** | Emerging—apply judgment |
@@ -369,10 +376,12 @@ Dr. Cash (tax credit)                   $5,000,000
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 926](https://asc.fasb.org/)
-- [AICPA Entertainment Industry Guide](https://www.aicpa.org/)
+- [AICPA](https://www.aicpa.org/) — search for: Entertainment Industry Guide
 - [Motion Picture Association](https://www.motionpictures.org/)
-- [KPMG: Media and Entertainment Accounting](https://frv.kpmg.us/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Media and Entertainment Accounting
 
 ---
 

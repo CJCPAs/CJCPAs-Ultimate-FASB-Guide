@@ -1,13 +1,15 @@
 # ASC 260: Earnings Per Share
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for calculating and presenting basic and diluted earnings per share.
 
 ## Overview
 
 ASC 260 provides guidance on computing and presenting earnings per share (EPS) for entities with publicly traded common stock or potential common stock. EPS is a key metric used by investors and analysts to evaluate a company's profitability on a per-share basis.
 
-**Core Principle:**
-> "The objective of basic EPS is to measure the performance of an entity over the reporting period by dividing income available to common shareholders by the weighted-average number of common shares outstanding."
+**Core Principle (paraphrased):**
+> The objective of basic EPS is to measure the performance of an entity over the reporting period by dividing income available to common shareholders by the weighted-average number of common shares outstanding.
 
 ---
 
@@ -102,12 +104,12 @@ Diluted EPS = (Adjusted Net Income) / (Weighted-Average Shares + Dilutive Potent
 
 ### Purpose
 
-Show the "worst case" EPS if all dilutive securities were converted or exercised.
+Show the maximum potential dilution of EPS from securities that could become common stock.
 
 ### Dilutive vs. Antidilutive
 
-| Effect | Include in Diluted EPS? |
-|--------|------------------------|
+| Type | Effect | Include in Diluted EPS? |
+|------|--------|------------------------|
 | **Dilutive** | Decreases EPS or increases loss per share | Yes |
 | **Antidilutive** | Increases EPS or decreases loss per share | No |
 
@@ -135,7 +137,7 @@ Show the "worst case" EPS if all dilutive securities were converted or exercised
 
 **Step 1:** Assume exercise at beginning of period (or grant date if later)
 
-**Step 2:** Calculate proceeds from assumed exercise
+**Step 2:** Calculate proceeds from assumed exercise. For share-based compensation, also add the **average unrecognized compensation cost** (ASC 260-10-45-29); leaving it out overstates dilution
 
 **Step 3:** Assume proceeds used to repurchase shares at average market price
 
@@ -153,6 +155,7 @@ Incremental Shares = Shares from Exercise − (Exercise Proceeds / Average Stock
 - Options outstanding: 10,000
 - Exercise price: $20
 - Average market price: $50
+- Fully vested (no unrecognized compensation cost)
 
 **Calculation:**
 ```
@@ -333,6 +336,9 @@ Lower ratio = More dilutive
 | Treasury stock method for certain convertibles | If-converted method for all convertibles |
 | Cash conversion feature—treasury stock | If-converted method |
 | Beneficial conversion feature | Eliminated |
+| Could presume cash settlement if policy supported it | Share settlement presumed when the issuer or holder may choose cash or shares |
+
+**Principal that must be paid in cash:** If the notes require cash for the principal and only the excess can be settled in shares, do not add back interest, and include only the shares for the excess.
 
 ### Impact on EPS
 
@@ -343,7 +349,7 @@ Lower ratio = More dilutive
 
 | Entity Type | Effective Date |
 |-------------|----------------|
-| Public (excluding SRCs) | Fiscal years beginning after 12/15/2021 |
+| SEC filers (excluding SRCs) | Fiscal years beginning after 12/15/2021 |
 | All others | Fiscal years beginning after 12/15/2023 |
 
 ---
@@ -406,13 +412,13 @@ Dilution test: $2.05 < $2.14 → Dilutive → Include
 - October 1: 2-for-1 stock split
 - Net income: $600,000
 
-**Weighted-Average Shares (Pre-Split):**
+**Incorrect Calculation (Split Not Applied to Earlier Months):**
 ```
 Jan 1 - Mar 31: 100,000 × 3/12 = 25,000
 Apr 1 - Sep 30: 120,000 × 6/12 = 60,000
 Oct 1 - Dec 31: 240,000 × 3/12 = 60,000 (already reflects split)
 
-But we need to adjust pre-split periods for the split!
+This mixes pre-split and post-split shares, so the 145,000 total is wrong.
 ```
 
 **Correct Calculation (All Adjusted for Split):**
@@ -440,7 +446,7 @@ Weighted-average: 230,000
 **Analysis:**
 
 When there's a loss from continuing operations:
-- All potential common shares are **antidilutive**
+- Potential common shares are generally **antidilutive**
 - Use same share count for basic and diluted
 
 **EPS Presentation:**
@@ -451,7 +457,9 @@ Income from discontinued ops         2.00      2.00
 Net loss                           $(3.00)   $(3.00)
 ```
 
-**Note:** Even though discontinued operations are positive, options remain antidilutive because the control number (continuing operations) is a loss.
+**Note:** Even though discontinued operations are positive, options remain antidilutive because the control number (income from continuing operations attributable to common shareholders) is a loss.
+
+**Exception to watch:** For contracts that may be settled in cash or shares, a numerator adjustment can be required even in a loss year. [ASU 2025-12](https://storage.fasb.org/ASU%202025-12.pdf) changes "always antidilutive" to "generally antidilutive" and clarifies this test, for annual periods beginning after December 15, 2026 (early adoption allowed). See [BDO's summary](https://arch.bdo.com/2025-codification-improvements).
 
 ---
 
@@ -514,11 +522,13 @@ Earnings per share:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 260](https://asc.fasb.org/)
-- [KPMG: Handbook—Earnings Per Share](https://frv.kpmg.us/)
-- [PwC: Financing Transactions Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Earnings Per Share](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Earnings Per Share](https://www.ey.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Earnings Per Share
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financing Transactions
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Earnings Per Share
+- [EY](https://www.ey.com/) — search for: Earnings Per Share
 
 ---
 

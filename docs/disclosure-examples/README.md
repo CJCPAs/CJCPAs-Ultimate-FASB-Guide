@@ -1,5 +1,7 @@
 # Financial Statement Disclosure Examples
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 [← Back to Main Guide](../../README.md)
 
 > **Note:** These templates are for informational purposes only and are intended as starting points. Disclosure requirements vary based on specific facts and circumstances. Always verify current requirements with the [FASB Codification](https://asc.fasb.org/) and consult with qualified professionals for your specific situation.
@@ -8,11 +10,11 @@
 
 ## Overview
 
-This section provides **sample disclosure templates** for private company financial statements. Each example includes:
+This section provides **sample disclosure templates** for private company financial statements. The [sample notes package](financial-statement-notes.md) follows one invented private company at December 31, 2026, with numbers that tie from note to note. It includes:
 
 - Sample disclosure language
 - Placeholder brackets [like this] for company-specific information
-- Multiple variations for different scenarios
+- Variations for common scenarios
 - References to applicable GAAP standards
 
 ---
@@ -21,18 +23,18 @@ This section provides **sample disclosure templates** for private company financ
 
 | Category | Guide | Key Disclosures |
 |----------|-------|-----------------|
-| **Notes Package** | [All Disclosures](financial-statement-notes.md) | Common disclosure types in one reference file |
+| **Notes Package** | [Sample Notes to Financial Statements](financial-statement-notes.md) | 16 common notes, plus special situations and a tie-out table |
 
 ### By Topic Area
 
 | Topic | Disclosures Included |
 |-------|---------------------|
-| **Accounting Policies** | Basis of presentation, use of estimates, cash, receivables, inventory, fixed assets, revenue, etc. |
-| **Assets** | Cash, receivables, inventory, prepaids, fixed assets, intangibles, goodwill, investments |
-| **Liabilities** | Payables, accruals, debt, leases, deferred revenue, contingencies |
-| **Equity** | Common stock, retained earnings, distributions, stock compensation |
-| **Income Statement** | Revenue disaggregation, expenses, income taxes |
-| **Other** | Related parties, concentrations, commitments, subsequent events, going concern |
+| **Accounting Policies** | Basis of presentation, use of estimates, cash, receivables, inventory, fixed assets, goodwill, leases, revenue, income taxes |
+| **Assets** | Receivables and credit losses, inventory, fixed assets, goodwill |
+| **Liabilities** | Debt and maturities, covenants, leases, contingencies, warranties |
+| **Equity** | Common stock, stockholder agreements, stock compensation (outline) |
+| **Income Statement** | Revenue disaggregation, income taxes (C corporation and pass-through) |
+| **Other** | Related parties, concentrations, commitments, subsequent events, going concern, government assistance, swaps, error corrections |
 
 ---
 
@@ -49,7 +51,8 @@ This section provides **sample disclosure templates** for private company financ
 ## Important Notes
 
 - These templates are for **private company** financial statements
-- Adjust disclosures based on your specific reporting framework (full GAAP, tax basis, etc.)
+- The samples are written for full U.S. GAAP. Adjust disclosures based on your specific reporting framework (full GAAP, tax basis, etc.)
+- New for calendar 2026 private company statements: income tax disclosures ([ASU 2023-09](https://storage.fasb.org/ASU%202023-09.pdf)) and, if elected, the credit loss expedient ([ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf))
 - Some disclosures are **required**, others are **recommended**
 - Always verify current GAAP requirements — standards change!
 

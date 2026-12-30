@@ -1,13 +1,15 @@
 # ASC 235: Notes to Financial Statements
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Disclosure of significant accounting policies and the foundation of financial statement transparency.
 
 ## Overview
 
 ASC 235 establishes the requirement to disclose significant accounting policies as an integral part of the financial statements. This disclosure enables users to better understand the basis on which financial statements are prepared and enhances comparability across entities.
 
-**Core Principle:**
-> "A description of all significant accounting policies of a reporting entity shall be included as an integral part of the financial statements."
+**Core Principle (paraphrased):**
+> A description of all significant accounting policies of a reporting entity shall be included as an integral part of the financial statements.
 
 ---
 
@@ -153,6 +155,19 @@ conditions, and reasonable and supportable forecasts. Receivables
 are written off when deemed uncollectible.
 ```
 
+**If the entity elects the ASU 2025-05 relief** (current receivables and current contract assets from ASC 606; annual periods beginning after December 15, 2025, early adoption allowed), replace the forecast sentence with language like this:
+
+```
+The Company has elected the practical expedient to assume that
+conditions at the balance sheet date do not change over the
+remaining life of current accounts receivable and current contract
+assets. [Entities other than public business entities only: The
+Company has also elected to consider cash collected after the
+balance sheet date, through [date], in estimating credit losses.]
+```
+
+Source: [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf). See [ASC 326](../300-assets/asc-326-credit-losses.md).
+
 ### 6. Inventory
 
 ```
@@ -184,6 +199,8 @@ lease term or estimated useful life. Maintenance and repairs
 are expensed as incurred.
 ```
 
+**Note:** Improvements on property leased from an entity under **common control** follow a different rule (ASU 2023-01, all entities): amortize over their useful life to the common control group while the lessee controls the use of the asset.
+
 ### 8. Goodwill and Intangible Assets
 
 ```
@@ -200,6 +217,8 @@ are tested for impairment annually. The Company evaluates the
 remaining useful life of intangible assets each reporting period.
 ```
 
+**Private companies and not-for-profits** that elected the goodwill alternative must not use this text. State instead that goodwill is amortized straight-line over 10 years (or less, if shown to be more appropriate) and tested when a triggering event occurs.
+
 ### 9. Leases
 
 ```
@@ -215,7 +234,9 @@ ROU assets represent the Company's right to use an underlying
 asset, and lease liabilities represent the obligation to make
 lease payments. These are recognized at lease commencement based
 on the present value of lease payments over the lease term,
-discounted using the Company's incremental borrowing rate.
+discounted using the rate implicit in the lease when readily
+determinable and otherwise the Company's incremental borrowing
+rate.
 ```
 
 ### 10. Income Taxes
@@ -249,12 +270,16 @@ time using the input method based on costs incurred relative to
 total estimated costs. Contract costs include all direct costs
 and indirect costs allocable to contracts. Changes in estimates
 are recognized in the period in which they are determined.
+Estimated losses on uncompleted contracts are recognized in full
+in the period the loss becomes evident.
 ```
 
 ### Software Company
 
+This text fits **internal-use** software under the current project-stage model. [ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf) removes the stages for annual periods beginning after December 15, 2027 (all entities; early adoption allowed). After adoption, describe capitalization as starting when management has authorized and committed to funding the project and completion is probable. Software to be sold or licensed follows ASC 985-20 instead.
+
 ```
-Software Development Costs
+Internal-Use Software Costs
 
 Costs incurred in the preliminary project stage and
 post-implementation stage are expensed as incurred. Costs incurred
@@ -305,6 +330,8 @@ retained earnings of $X million as of January 1, 20X1.
 ---
 
 ## Recently Adopted and Pending Standards
+
+SEC registrants must discuss issued-but-not-adopted standards (SEC Staff Accounting Bulletin Topic 11.M). For private companies this is common practice, not a specific GAAP requirement.
 
 ### Recently Adopted
 
@@ -366,10 +393,11 @@ Private companies may have:
 
 | Policy | Private Company Application |
 |--------|---------------------------|
-| **Goodwill** | May elect to amortize |
-| **Leases** | Risk-free rate election |
-| **VIEs** | Simplified consolidation |
-| **Hedging** | Simplified hedge accounting |
+| **Goodwill** | May elect to amortize (ASU 2014-02) |
+| **Leases** | Risk-free rate election, by class of underlying asset (ASU 2021-09) |
+| **VIEs** | May elect not to apply VIE guidance to entities under common control (ASU 2018-17) |
+| **Hedging** | Simplified hedge accounting for certain swaps (ASU 2014-03) |
+| **Credit losses** | Practical expedient (all entities) and subsequent-collections election (entities other than public business entities) (ASU 2025-05) |
 
 ---
 
@@ -421,7 +449,11 @@ Private companies may have:
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2023-XX** | Various | New disclosure requirements |
+| **[ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf)** | Internal-Use Software | Capitalization policy wording; annual periods beginning after 12/15/2027 |
+| **[ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf)** | Credit Losses | Disclose use of the expedient and election; annual periods beginning after 12/15/2025 |
+| **[ASU 2023-09](https://storage.fasb.org/ASU%202023-09.pdf)** | Income Taxes | Tax disclosures; annual periods beginning after 12/15/2024 (public business entities) or 12/15/2025 (others) |
+| **[ASU 2023-08](https://storage.fasb.org/ASU%202023-08.pdf)** | Crypto Assets | Fair value policy for in-scope crypto assets; annual periods beginning after 12/15/2024 |
+| **ASU 2023-07** | Segments | Public entities only; fiscal years beginning after 12/15/2023 |
 | **ASU 2020-06** | Convertibles | Policy disclosure update |
 | **ASU 2016-13** | Credit Losses | CECL policy disclosure |
 | **ASU 2016-02** | Leases | Lease policy disclosure |
@@ -430,12 +462,14 @@ Private companies may have:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 235](https://asc.fasb.org/)
 - [FASB ASC 250 (Accounting Changes)](https://asc.fasb.org/)
-- [SEC Regulation S-X](https://www.sec.gov/)
-- [AICPA Disclosure Checklists](https://www.aicpa.org/)
-- [KPMG: Handbook—Financial Statement Presentation](https://frv.kpmg.us/)
-- [PwC: Financial Statement Presentation Guide](https://viewpoint.pwc.com/)
+- [SEC](https://www.sec.gov/) — search for: Regulation S-X
+- [AICPA](https://www.aicpa.org/) — search for: Disclosure checklists
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Financial Statement Presentation
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation
 
 ---
 

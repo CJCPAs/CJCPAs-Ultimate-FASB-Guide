@@ -1,5 +1,7 @@
 # ASC 500-599: Equity
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for stockholders' equity, stock compensation, and related transactions.
 
 ## Topic Overview
@@ -8,7 +10,7 @@ The 500 series covers accounting for equity instruments, stock-based compensatio
 
 | Topic | Title | Key Standards |
 |-------|-------|---------------|
-| ASC 505 | Equity | Stock issuances, treasury stock, dividends |
+| [ASC 505](asc-505-equity.md) | **Equity** | Stock issuances, treasury stock, dividends |
 | [ASC 718](asc-718-stock-compensation.md) | **Compensation—Stock Compensation** | Fair value of share-based payments |
 
 ---
@@ -41,16 +43,18 @@ Recognize compensation cost equal to fair value of equity instruments granted, m
 | Award Type | Measurement |
 |------------|-------------|
 | Equity-classified | Fair value at grant date (fixed) |
-| Liability-classified | Fair value each reporting date (remeasured) |
+| Liability-classified | Fair value each reporting date (remeasured); nonpublic entities may elect intrinsic value |
 
 **Fair Value Methods:**
 - **Stock options** — Black-Scholes or binomial models
 - **Restricted stock** — Stock price at grant date
-- **Performance awards** — Monte Carlo simulation (if market conditions)
+- **Market-condition awards** — Monte Carlo simulation or similar. Performance conditions are not built into fair value; they affect whether cost is recognized
 
 ---
 
 ### ASC 505: Equity
+
+See detailed guide: [ASC 505: Equity](asc-505-equity.md)
 
 **Stock Issuances:**
 - Record at fair value of consideration received
@@ -74,21 +78,27 @@ Recognize compensation cost equal to fair value of equity instruments granted, m
 
 ---
 
-## Recent Updates (2024-2025)
+## Recent Updates
 
-| ASU | Topic | Effective Date | Summary |
-|-----|-------|----------------|---------|
-| ASU 2024-01 | Profits Interest Awards | Jan 2024 | Clarifies when profits interests are in scope of ASC 718 |
-| ASU 2021-07 | Stock Compensation | 2022 | Practical expedient for expected term |
-| ASU 2018-07 | Stock Compensation to Nonemployees | 2019 | Aligns employee and nonemployee accounting |
+All ASUs since 2022 are in the [ASU Effective Date Tracker](../asu-effective-dates.md).
+
+FYBA = fiscal years beginning after.
+
+| ASU | Topic | Public | Private | Summary |
+|-----|-------|--------|---------|---------|
+| [ASU 2026-01](https://storage.fasb.org/ASU%202026-01.pdf) | Paid-in-Kind Dividends on Equity-Classified Preferred Stock (505) | FYBA 12/15/2026 | Same | Initial measurement uses the PIK dividend rate stated in the preferred stock agreement; early adoption permitted |
+| [ASU 2025-04](https://storage.fasb.org/ASU%202025-04.pdf) | Share-Based Consideration Payable to a Customer (718/606) | FYBA 12/15/2026 | Same | Clarifies vesting conditions, forfeitures, and the revenue constraint |
+| [ASU 2024-01](https://storage.fasb.org/ASU%202024-01.pdf) | Profits Interest and Similar Awards (718) | FYBA 12/15/2024 | FYBA 12/15/2025 | Illustrative example on when these awards are in scope of ASC 718 |
+| [ASU 2021-07](https://storage.fasb.org/ASU_2021-07.pdf) | Stock Compensation | N/A | FYBA 12/15/2021 | Nonpublic practical expedient for the **current share price** input of equity-classified awards |
+| ASU 2018-07 | Stock Compensation to Nonemployees | FYBA 12/15/2018 | FYBA 12/15/2019 | Aligns employee and nonemployee accounting |
 
 ### ASU 2024-01: Profits Interest Awards
 
-**Key Clarification:** A profits interest award should be accounted for under ASC 718 if:
-1. The entity would account for a substantively similar stock option under ASC 718, AND
-2. The profits interest is denominated in shares of the entity
+**What it does:** Adds an illustrative example showing how to apply the existing scope guidance in ASC 718-10-15-3 to profits interests and similar awards. It does not create a new test or measurement model.
 
-**Effective Date:** Fiscal years beginning after December 15, 2024 (all entities)
+**The scope question:** An award is in ASC 718 if the entity grants its shares or other equity instruments, or incurs a liability that is based at least in part on the price of its shares or that may require share settlement. An award that is in substance a cash bonus or profit-sharing arrangement is usually in ASC 710.
+
+**Effective Date:** Annual periods beginning after December 15, 2024 (public business entities) or after December 15, 2025 (all other entities), including interim periods. For a calendar-year private company, that means 2026.
 
 ---
 
@@ -152,15 +162,18 @@ Dr. Dividends Payable            $50,000
 
 | Topic | Private Company Alternative |
 |-------|---------------------------|
-| **Stock Options** | Can use practical expedient for expected term (ASU 2021-07) |
+| **Share price input** | Can use a value from a reasonable application of a reasonable valuation method, such as a qualifying 409A valuation within 12 months (ASU 2021-07) |
+| **Expected term** | Can use the midpoint expedient (ASC 718-10-30-20A) |
 | **Nonemployee Awards** | Same accounting as employee awards |
-| **Fair Value** | Can use calculated value (volatility of similar public companies) |
+| **Fair Value** | Can use calculated value (historical volatility of an appropriate **industry sector index**) only when it is not practicable to estimate the volatility of the company's own shares |
 
 ### Practical Expedient for Expected Term
 
-Private companies can estimate expected term as:
-- **Vesting period + Contractual term** ÷ 2 (simplified method), OR
-- **Midpoint of vesting date and contractual term**
+Nonpublic entities may elect, as an entity-wide policy for qualifying awards (ASC 718-10-30-20A):
+- **Service condition only, or performance condition that is probable:** midpoint of the requisite service period and the contractual term, that is, (Vesting period + Contractual term) ÷ 2
+- **Performance condition that is not probable:** contractual term (if the service period is implied)
+
+Source: [Deloitte Roadmap 4.13](https://dart.deloitte.com/USDART/home/codification/expenses/71x/asc718-10/roadmap-share-based-payments/chapter-4-measurement/4-13-practical-expedients-for-nonpublic)
 
 ---
 
@@ -174,7 +187,7 @@ Private companies can estimate expected term as:
 | Condition Type | Impact on Accounting |
 |----------------|---------------------|
 | **Service** | Recognize over service period |
-| **Performance** | Recognize when probable of achievement |
+| **Performance** | Recognize full cost over the service period if achievement is probable; zero if not. Do not multiply by the probability |
 | **Market** | Always recognize (probability built into fair value) |
 
 ### 3. Measure Fair Value
@@ -215,11 +228,13 @@ Private companies can estimate expected term as:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 500 Topics](https://asc.fasb.org/)
-- [FASB Stock Compensation Implementation Guidance](https://www.fasb.org/)
-- [KPMG: Handbook—Share-based Payment](https://frv.kpmg.us/)
-- [PwC: Stock-based Compensation Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Accounting for Share-Based Payment Awards](https://www.iasplus.com/en-us)
+- [FASB](https://www.fasb.org/) — search for: Stock Compensation Implementation Guidance
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Share-based Payment
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Stock-based Compensation Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Accounting for Share-Based Payment Awards
 
 ---
 

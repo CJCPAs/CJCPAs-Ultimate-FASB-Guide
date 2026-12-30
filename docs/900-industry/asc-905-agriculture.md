@@ -1,12 +1,14 @@
 # ASC 905: Agriculture
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting for agricultural producers, including crops, livestock, and cooperatives.
 
 ## Overview
 
 ASC 905 provides industry-specific guidance for agricultural producers, covering the unique accounting issues related to growing crops, raising livestock, and operating agricultural cooperatives. Agriculture presents distinct challenges due to biological transformation, harvest cycles, and commodity pricing.
 
-> **Core Principle:** Agricultural activities involve biological transformation of living assets, requiring specialized approaches to inventory measurement, cost allocation, and revenue recognition.
+> **Core Principle (paraphrased):** Agricultural activities involve biological transformation of living assets, requiring specialized approaches to inventory measurement, cost allocation, and revenue recognition.
 
 ---
 
@@ -41,7 +43,7 @@ ASC 905 provides industry-specific guidance for agricultural producers, covering
 - Labor (planting, cultivation, harvest)
 - Irrigation and water
 - Equipment costs (allocated)
-- Land preparation
+- Land preparation for the current crop (permanent clearing or leveling is a land cost and is not depreciated)
 
 ### Measurement Options
 
@@ -49,7 +51,7 @@ ASC 905 provides industry-specific guidance for agricultural producers, covering
 |--------|-------------|
 | **Cost accumulation** | Track actual costs until harvest |
 | **Lower of cost or NRV** | After harvest |
-| **Market value** | For immediate or near-term sale commodities |
+| **Net realizable value** | Harvested crops that meet the three conditions under [Fair Value Considerations](#fair-value-considerations) |
 
 ### Pre-Harvest Costs
 
@@ -134,7 +136,7 @@ Dr. Livestock Inventory (calf)            $200
 
 | Year | Activity | Treatment |
 |------|----------|-----------|
-| Year 1 | Land prep, planting | Capitalize |
+| Year 1 | Land prep, planting | Capitalize (permanent land development stays in land and is not depreciated) |
 | Year 2-3 | Cultivation, no harvest | Capitalize |
 | Year 4+ | Productive | Depreciate; expense ongoing costs |
 
@@ -162,7 +164,7 @@ Agricultural revenue follows ASC 606 principles with industry considerations:
 |-------------|-------------|
 | Commodity sales | At delivery/transfer of control |
 | Forward contracts | Per contract terms |
-| Government payments | When earned and realizable |
+| Government payments | Not an ASC 606 customer contract; see [Government Payments](#government-payments) |
 | Cooperative patronage | When determinable |
 
 ### Commodity Sales
@@ -184,7 +186,9 @@ Dr. Cost of Goods Sold                   $75,000
 - Conservation payments
 - Disaster assistance
 
-**Recognition:** When conditions are met and amounts are determinable
+**Recognition today:** US GAAP has had no specific recognition model for government grants to business entities, so farms generally apply an accounting policy by analogy (for example, IAS 20 or ASC 958-605) consistently, and disclose it under ASC 832.
+
+**What changes:** [ASU 2025-10](https://storage.fasb.org/ASU%202025-10.pdf) adds a recognition and measurement model for government grants to business entities. It is effective for annual periods beginning after December 15, 2028 for public business entities and after December 15, 2029 for all others. Early adoption is permitted.
 
 ```
 Dr. Government Payment Receivable         $25,000
@@ -216,6 +220,8 @@ Dr. Patronage Dividend Expense           $500,000
     Cr. Member Equity (retained portion)        $400,000
 ```
 
+*(Presentation varies. Many cooperatives show patronage refunds as a distribution of net margins rather than as an expense line.)*
+
 ### Per-Unit Retains
 
 Amounts retained by cooperative from member sales:
@@ -228,26 +234,26 @@ Amounts retained by cooperative from member sales:
 
 ### Agricultural Commodities
 
-Commodities with **quoted market prices** may be measured at fair value less costs to sell:
+Harvested crops (and livestock held for sale) may be carried at **net realizable value**, meaning sales price less estimated costs of disposal, instead of lower of cost or NRV when all conditions are met:
 
 **Conditions:**
-- Reliable, quoted prices
-- No significant processing required
-- Immediate marketability
+- Reliable, readily determinable, and realizable market price
+- Relatively insignificant and predictable costs of disposal
+- Available for immediate delivery
 
 **When appropriate:**
 ```
 Dr. Inventory                            $5,000
     Cr. Gain on Agricultural Commodities        $5,000
 ```
-*(Adjust to market value)*
+*(Adjust to net realizable value)*
 
 ### Biological Assets (IFRS Comparison)
 
 | Topic | US GAAP | IFRS (IAS 41) |
 |-------|---------|---------------|
-| Growing crops | Cost or NRV | Fair value |
-| Livestock | Cost or market | Fair value |
+| Growing crops | Lower of cost or NRV | Fair value less costs to sell |
+| Livestock | Lower of cost or NRV, or NRV if conditions met | Fair value less costs to sell |
 | Bearer plants | Cost, depreciate | Cost, depreciate |
 
 ---
@@ -341,7 +347,7 @@ Creates deferred tax considerations for financial reporting.
 
 ### Example Disclosure
 
-> **Agriculture Inventory:** Crops in the ground are stated at accumulated cost of production. Harvested grain inventories are stated at the lower of cost or net realizable value. Livestock held for sale is valued at the lower of cost or market, while breeding livestock is stated at cost less accumulated depreciation.
+> **Agriculture Inventory:** Crops in the ground are stated at accumulated cost of production. Harvested grain inventories are stated at the lower of cost or net realizable value. Livestock held for sale is stated at the lower of cost or net realizable value, while breeding livestock is stated at cost less accumulated depreciation.
 
 ---
 
@@ -390,13 +396,16 @@ Increasing focus on:
 - Government conservation payments
 - Environmental compliance costs
 - Potential asset retirement obligations
+- Carbon credits and similar environmental credits: ASC 818 (ASU 2026-02), effective for annual periods beginning after December 15, 2027 (public) or December 15, 2028 (all others)
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 905](https://asc.fasb.org/)
-- [AICPA Agribusiness Guide](https://www.aicpa.org/)
+- [AICPA](https://www.aicpa.org/) — search for: Agribusiness Guide
 - [Farm Financial Standards Council](https://www.ffsc.org/)
 - [USDA Economic Research Service](https://www.ers.usda.gov/)
 

@@ -1,13 +1,15 @@
 # ASC 450: Contingencies
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for accounting for loss and gain contingencies.
 
 ## Overview
 
 ASC 450 provides guidance on the recognition, measurement, and disclosure of contingencies—existing conditions or situations involving uncertainty about possible gains or losses that will be resolved when future events occur or fail to occur. The standard takes a conservative approach: accrue probable losses but do not recognize gains until realized.
 
-**Core Principle:**
-> "An estimated loss from a loss contingency shall be accrued by a charge to income if it is probable that an asset has been impaired or a liability has been incurred and the amount can be reasonably estimated."
+**Core Principle (paraphrased):**
+> An estimated loss from a loss contingency shall be accrued by a charge to income if it is probable that an asset has been impaired or a liability has been incurred and the amount can be reasonably estimated.
 
 ---
 
@@ -16,7 +18,7 @@ ASC 450 provides guidance on the recognition, measurement, and disclosure of con
 ### Applies To:
 - Litigation, claims, and assessments
 - Threat of expropriation
-- Uncollectible receivables
+- Uncollectible receivables not covered by ASC 326 (most trade receivables and contract assets now follow the CECL model; [ASC 326](../300-assets/asc-326-credit-losses.md))
 - Product warranties and guarantees
 - Environmental remediation obligations
 - Self-insurance
@@ -37,13 +39,13 @@ An existing condition, situation, or set of circumstances involving uncertainty 
 
 ### Probability Levels
 
-| Term | Definition | Threshold |
+| Term | Definition | Rule of thumb (not GAAP) |
 |------|------------|-----------|
-| **Probable** | Likely to occur | Generally >70-75% |
-| **Reasonably possible** | More than remote but less than probable | 5-70% |
-| **Remote** | Slight chance of occurring | <5% |
+| **Probable** | Likely to occur | Often cited as roughly 70-75% or more |
+| **Reasonably possible** | More than remote but less than probable | Between the two |
+| **Remote** | Slight chance of occurring | Often cited as roughly 5-10% or less |
 
-**Note:** The percentages are guidance—judgment is required based on facts and circumstances.
+**Note:** ASC 450 sets **no percentages**. The figures above are informal practice benchmarks, not authoritative guidance. Judgment is required based on facts and circumstances. "Probable" means likely to occur, a higher bar than "more likely than not."
 
 ---
 
@@ -94,7 +96,7 @@ ACCRUE    Reasonably                DISCLOSE   Reasonably
 - Disclose that actual loss could exceed amount accrued
 
 **Subsequent Events:**
-- Consider information available before financial statements are issued
+- Consider information available before financial statements are issued (or, for most private companies, available to be issued)
 - Recognize if condition existed at balance sheet date
 
 ---
@@ -124,7 +126,7 @@ ACCRUE    Reasonably                DISCLOSE   Reasonably
 **Measurement:**
 - Estimate based on existing laws and technology
 - Consider future events if probable
-- Discounting permitted if timing is fixed or reliably determinable
+- Discounting permitted only if both the aggregate amount and the timing of payments are fixed or reliably determinable
 
 ### Product Warranties
 
@@ -147,7 +149,7 @@ ACCRUE    Reasonably                DISCLOSE   Reasonably
 **Measurement:**
 - Use actuarial estimates
 - Consider historical claims data
-- Discount if timing is fixed and reliably determinable
+- Discounting is appropriate only if both amount and timing are fixed or reliably determinable
 
 ---
 
@@ -204,10 +206,7 @@ May aggregate similar contingencies (e.g., product liability claims).
 
 ### Prejudicial Disclosure Exemption
 
-If disclosure would prejudice entity's position (rare):
-- May limit specific disclosures
-- Must disclose general nature
-- Must state that disclosures have been limited
+**U.S. GAAP has no such exemption.** An entity may not omit a required ASC 450 disclosure because it could hurt its position in a dispute. The "seriously prejudicial" exception belongs to IFRS (IAS 37). In practice, entities work with counsel on wording and may aggregate similar matters, but the nature of the contingency and the estimate of possible loss (or a statement that no estimate can be made) are still required. Source: [Deloitte Roadmap, U.S. GAAP and IFRS differences](https://dart.deloitte.com/USDART/home/codification/liabilities/asc450-10/deloitte-s-roadmap-contingencies-loss-recoveries/appendix-a-differences-between-us-gaap?combine).
 
 ---
 
@@ -230,8 +229,8 @@ May disclose gain contingencies but:
 | Gain Contingency | Treatment |
 |------------------|-----------|
 | Pending lawsuit (plaintiff) | Do not accrue; may disclose |
-| Possible insurance recovery | Do not accrue until realized |
-| Potential tax refund | Do not accrue until approved |
+| Insurance recovery above the recognized loss | Do not accrue until realized or realizable (recovery **up to** the recognized loss: record when probable, see below) |
+| Potential non-income-tax refund claim | Do not accrue until realized or realizable (income tax positions follow ASC 740, not ASC 450) |
 | Pending sale (above book value) | Do not accrue until closed |
 
 ---
@@ -289,7 +288,7 @@ Dr. Insurance Receivable           $500,000
 
 **Facts:**
 - Company is defendant in employment discrimination case
-- Legal counsel believes claim has merit but outcome uncertain
+- Legal counsel believes the company has valid defenses, but the outcome is uncertain
 - Possible damages: $100,000 to $300,000
 
 **Analysis:**
@@ -341,9 +340,9 @@ $150,000 + $200,000 − $180,000 = $170,000
 **Facts:**
 - Company discovers contamination at manufacturing site
 - EPA demands remediation
-- Remediation costs estimated: $5,000,000 over 10 years
+- Remediation costs estimated: $5,000,000 over 10 years ($500,000 at each year-end)
 - Discount rate: 5%
-- Timing of cash flows reasonably determinable
+- Aggregate amount and timing of payments are reliably determinable
 
 **Present Value Calculation:**
 - Assume annual payments of $500,000 for 10 years
@@ -368,8 +367,8 @@ Dr. Accretion Expense              $193,050  ($3,861,000 × 5%)
 
 ### Recognized vs. Non-Recognized
 
-| Event Type | Treatment |
-|------------|-----------|
+| Event Type | Description | Treatment |
+|------------|-------------|-----------|
 | **Recognized** | Condition existed at B/S date; evidence discovered after | Adjust financial statements |
 | **Non-recognized** | Condition arose after B/S date | Disclose only (if significant) |
 
@@ -393,7 +392,7 @@ Dr. Accretion Expense              $193,050  ($3,861,000 × 5%)
 **Can Offset?** No—must present liability and receivable separately.
 
 **When to Recognize Recovery:**
-- When realization is probable
+- When realization is probable, and only up to the amount of loss recognized. A claim the insurer disputes generally does not meet this test
 - May be simultaneous with loss accrual if coverage clear
 
 ### Deductibles and Coverage Gaps
@@ -515,12 +514,14 @@ Attorneys typically:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 450](https://asc.fasb.org/)
-- [KPMG: Handbook—Contingencies, Commitments, and Guarantees](https://frv.kpmg.us/)
-- [PwC: Financial Statement Presentation Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Contingencies and Loss Recoveries](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Contingencies](https://www.ey.com/)
-- [AICPA: AU-C Section 501—Audit Evidence—Specific Considerations](https://www.aicpa.org/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Contingencies, Commitments, and Guarantees
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Contingencies and Loss Recoveries
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments—Contingencies
+- [AICPA](https://www.aicpa.org/) — search for: AU-C Section 501—Audit Evidence—Specific Considerations
 
 ---
 

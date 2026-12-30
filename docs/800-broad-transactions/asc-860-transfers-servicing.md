@@ -1,13 +1,15 @@
 # ASC 860: Transfers and Servicing
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Comprehensive guidance on determining when transfers of financial assets qualify as sales versus secured borrowings.
 
 ## Overview
 
 ASC 860 provides guidance on accounting for transfers and servicing of financial assets. The critical determination is whether a transfer of financial assets qualifies as a sale (resulting in derecognition) or a secured borrowing (assets remain on transferor's books). This topic is essential for understanding factoring arrangements, securitizations, and other asset transfer transactions.
 
-**Core Principle:**
-> "A transfer of financial assets shall be accounted for as a sale when the transferor has surrendered control of those assets. Control is considered surrendered when specific criteria are met regarding isolation, transferee rights, and transferor's continuing involvement."
+**Core Principle (paraphrased):**
+> A transfer of financial assets shall be accounted for as a sale when the transferor has surrendered control of those assets. Control is considered surrendered when specific criteria are met regarding isolation, transferee rights, and transferor's continuing involvement.
 
 ---
 
@@ -338,18 +340,29 @@ Dr. Cash                             $475,000
   - Subordinated certificates ($2,000,000)—retained by company
 - Servicing retained by company
 - Legal isolation confirmed
-- SPE can pledge senior certificates
+- Certificate holders can freely pledge or exchange their certificates
+- Fair value of retained subordinated certificates: $1,900,000
 
 **Analysis:**
-- Sale of $8,000,000 to investors (if all conditions met)
-- Retained interest in residual
+1. **Consolidation first (ASC 810).** A company that services the receivables and keeps the subordinated certificates often has both power and significant economics, which makes it the SPE's primary beneficiary. If so, it consolidates the SPE, there is no sale in the consolidated statements, and the senior certificates are debt.
+2. **If the SPE is not consolidated** and all three sale conditions are met, the company derecognizes **all** $10,000,000 of receivables and records everything received, including the subordinated certificates, at fair value.
 
-**Calculation:**
-- Carrying amount transferred: $10,000,000
-- Allocated to sold: $10,000,000 × ($8,000,000 / $10,000,000) = $8,000,000
-- Allocated to retained: $10,000,000 × ($2,000,000 / $10,000,000) = $2,000,000
-- Proceeds: $8,000,000
-- Gain/loss calculation requires fair value allocation
+**Calculation (not consolidated):**
+- Cash proceeds: $8,000,000
+- Subordinated certificates at fair value: $1,900,000
+- Total proceeds: $9,900,000
+- Carrying amount: $10,000,000
+- Loss before servicing asset: $100,000
+
+**Entry:**
+```
+Dr. Cash                             $8,000,000
+Dr. Subordinated Certificates        $1,900,000
+Dr. Loss on Sale                       $100,000
+    Cr. Receivables                          $10,000,000
+```
+
+Carrying amount is allocated by relative fair value only when a **participating interest** in a financial asset is sold, not when entire financial assets are transferred for beneficial interests.
 
 ---
 
@@ -361,15 +374,17 @@ Dr. Cash                             $475,000
 - Adequate compensation: 0.3%
 - Fair value of servicing asset: $150,000
 
-**Entry for servicing asset:**
+**Entry for servicing asset (sale accounting achieved):**
 ```
 Dr. Servicing Asset                  $150,000
     Cr. Gain on Sale (additional)            $150,000
 ```
 
+Combined with Example 3, the net result is a gain of $50,000 ($150,000 − $100,000).
+
 **Subsequent measurement (amortization method):**
 - Amortize over estimated servicing period
-- Assess for impairment annually
+- Assess for impairment by stratum each reporting period, based on fair value
 
 ---
 
@@ -400,7 +415,7 @@ A participating interest must have:
 
 | Transaction | Typical Treatment |
 |-------------|------------------|
-| **Factoring receivables** | Often secured borrowing (recourse, continued involvement) |
+| **Factoring receivables** | Sale only if all three conditions are met; often a secured borrowing because legal isolation is not supported or the seller can buy back receivables |
 | **Lines of credit secured by A/R** | Secured borrowing |
 | **Sale of mortgage servicing** | May qualify as sale |
 
@@ -414,10 +429,10 @@ A participating interest must have:
 ### Simplified Approach
 
 Many private company transfers are clearly:
-- Secured borrowings (typical factoring with recourse)
+- Secured borrowings (receivables pledged under a borrowing base, or factoring where the seller can or must buy back the receivables)
 - True sales (outright cash sale with no continuing involvement)
 
-Document analysis and conclusion even if straightforward.
+Recourse alone does not prevent sale accounting (see Example 1), but it weighs on the legal isolation analysis. Document analysis and conclusion even if straightforward.
 
 ---
 
@@ -487,7 +502,7 @@ Document analysis and conclusion even if straightforward.
 | **ASC 810** | Evaluate VIE consolidation first |
 | **ASC 820** | Fair value measurement |
 | **ASC 310** | Loan accounting |
-| **ASC 450** | Guarantee liabilities |
+| **ASC 460** | Guarantees and recourse obligations |
 | **ASC 815** | Derivatives in transfer agreements |
 
 ---
@@ -514,23 +529,26 @@ If ANY NO → Account as Secured Borrowing
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2022-02** | TDR and Vintage | Impact on loan transfers |
-| **ASU 2020-04** | Reference Rate Reform | Impact on transfer agreements |
-| **ASU 2016-15** | Cash Flow Classification | Proceeds from transfers |
-| **ASU 2014-11** | Repo Agreements | Enhanced disclosures |
+| **[ASU 2025-12](https://storage.fasb.org/ASU%202025-12.pdf)** | Codification Improvements | 33 issues, including beneficial interests and transfers of receivables; annual periods beginning after 12/15/2026, all entities |
+| **ASU 2016-15** | Cash Flow Classification | Beneficial interests received in securitizations |
+| **ASU 2014-11** | Repo Agreements | Repurchase-to-maturity transactions are secured borrowings; enhanced disclosures |
+
+**Proposed, not GAAP:** FASB issued a proposed ASU on transfers and lending of digital assets on December 7, 2026 (comments due February 5, 2027). See [FASB exposure documents](https://fasb.org/archive/exposure-documents).
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 860](https://asc.fasb.org/)
 - [FASB ASC 810 (Consolidation)](https://asc.fasb.org/)
 - [FASB ASC 820 (Fair Value)](https://asc.fasb.org/)
-- [SEC Staff Guidance on Securitizations](https://www.sec.gov/)
-- [KPMG: Handbook—Transfers and Servicing](https://frv.kpmg.us/)
-- [PwC: Transfers and Servicing Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Transfers and Servicing](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Transfers](https://www.ey.com/)
+- [SEC](https://www.sec.gov/) — search for: Staff Guidance on Securitizations
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Transfers and Servicing
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Transfers and Servicing Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Transfers and Servicing
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments—Transfers
 
 ---
 

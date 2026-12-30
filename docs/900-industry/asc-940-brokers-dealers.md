@@ -1,13 +1,15 @@
 # ASC 940: Financial Services—Brokers and Dealers
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting guidance for securities broker-dealers operating in capital markets.
 
 ## Overview
 
 ASC 940 provides accounting guidance specific to broker-dealers in securities. These entities operate in a highly regulated environment with unique accounting requirements for securities transactions, customer accounts, and proprietary trading activities. The guidance addresses fair value measurement, revenue recognition, and specialized financial statement presentation.
 
-**Core Principle:**
-> "Broker-dealers account for securities transactions at fair value and recognize revenues from trading, commissions, and related services as they are earned, with specialized presentation reflecting the unique nature of these operations."
+**Core Principle (summary, not a quotation):**
+> Broker-dealers account for securities transactions at fair value and recognize revenues from trading, commissions, and related services as they are earned, with specialized presentation reflecting the unique nature of these operations.
 
 ---
 
@@ -175,7 +177,7 @@ Includes:
 **Journal Entry—Margin Loan:**
 ```
 Dr. Receivable from Customers         $50,000
-    Cr. Customer Bank Loan                    $50,000
+    Cr. Cash (or Payable to Clearing Org.)    $50,000
 ```
 
 ### Payable to Customers
@@ -203,7 +205,7 @@ Includes:
 **Journal Entry:**
 ```
 Dr. Securities Borrowed (collateral asset)  $100,000
-    Cr. Cash Collateral Paid                        $100,000
+    Cr. Cash                                        $100,000
 ```
 
 ### Securities Loaned
@@ -212,7 +214,7 @@ Dr. Securities Borrowed (collateral asset)  $100,000
 
 **Journal Entry:**
 ```
-Dr. Cash Collateral Received          $100,000
+Dr. Cash                              $100,000
     Cr. Securities Loaned (collateral liability)   $100,000
 ```
 
@@ -230,7 +232,7 @@ Dr. Cash Collateral Received          $100,000
 
 | Component | Recognition |
 |-----------|-------------|
-| **Realized gains/losses** | Upon settlement of trade |
+| **Realized gains/losses** | On trade date (not settlement date) |
 | **Unrealized gains/losses** | Fair value changes each period |
 | **Mark-to-market** | Daily for regulatory purposes |
 
@@ -242,7 +244,8 @@ Dr. Cash Collateral Received          $100,000
 ```
 Dr. Receivable from Customer          $10,100
     Cr. Commission Revenue                      $100
-    Cr. Receivable (trade payable to customer) $10,000
+    Cr. Payable to Clearing Organization     $10,000
+(Customer buys $10,000 of securities, $100 commission)
 ```
 
 ### Other Revenue Sources
@@ -290,7 +293,7 @@ Dr. Cash                             $2,200,000
 ### Overview
 
 SEC Rule 15c3-1 requires minimum net capital:
-- Ratio-based or aggregate indebtedness method
+- Basic (aggregate indebtedness) method or alternative method (based on customer-related debits)
 - Designed to protect customers
 - Prompt liquidation capability
 
@@ -303,18 +306,21 @@ As of December 31, 20X1
 Net worth per GAAP                           $22,500,000
 Add: Subordinated debt (qualifying)            5,000,000
                                              -----------
-Tentative net capital                         27,500,000
+Total capital and allowable debt              27,500,000
 
 Deductions:
-  Non-allowable assets                        (1,200,000)
-  Haircuts on securities positions            (2,500,000)
+  Non-allowable assets (fixed assets
+    $1,500,000 + other assets $1,000,000)     (2,500,000)
   Aged fails and other charges                  (300,000)
                                              -----------
-Net capital                                  $23,500,000
+Tentative net capital                         24,700,000
+  Haircuts on securities positions            (2,500,000)
+                                             -----------
+Net capital                                  $22,200,000
                                              ===========
 
-Minimum required net capital                 $ 1,000,000
-Excess net capital                           $22,500,000
+Minimum required net capital (assumed)       $ 1,000,000
+Excess net capital                           $21,200,000
 ```
 
 ### Non-Allowable Assets
@@ -333,14 +339,16 @@ Percentage deductions on securities based on:
 - Maturity
 - Market risk
 
-| Security Type | Typical Haircut |
+| Security Type | Approximate Haircut |
 |---------------|-----------------|
-| U.S. Treasuries | 0-6% |
-| Agency securities | 1-7% |
-| Municipal bonds | 7-15% |
-| Corporate bonds | 10-30% |
-| Equities | 15-30% |
+| U.S. Treasuries and agency securities | 0-6%, rising with maturity |
+| Municipal bonds | Up to about 7%, rising with maturity |
+| Nonconvertible corporate debt with minimal credit risk and a ready market | About 2-9%, rising with maturity |
+| Equities and most other securities | Generally 15%; higher with a limited market |
+| Securities with no ready market | Up to 100% |
 | Options | Various formulas |
+
+> These ranges are a general orientation, not a computation table, and have not been confirmed against the current rule text. Use [17 CFR 240.15c3-1(c)(2)(vi)](https://www.law.cornell.edu/cfr/text/17/240.15c3-1) for any actual computation.
 
 ---
 
@@ -365,14 +373,14 @@ CUSTOMER RESERVE COMPUTATION
 
 Credits:
   Free credit balances                        $18,000,000
-  Customer securities value (fails to deliver)  2,000,000
+  Customer securities failed to receive         2,000,000
   Other credits                                 1,000,000
                                               -----------
 Total credits                                  21,000,000
 
 Debits:
   Margin debit balances                        12,000,000
-  Customer securities value (fails to receive)  1,500,000
+  Customer securities failed to deliver         1,500,000
   Other debits                                    500,000
                                               -----------
 Total debits                                   14,000,000
@@ -432,6 +440,8 @@ Dr. Securities Owned                     $495
     Cr. Trading Gain                            $495
 ```
 
+*Many firms expense commissions separately because transaction costs are not part of fair value (ASC 820-10-35-9B). The day's total profit is the same either way: $990 + $495 = $1,485.*
+
 ---
 
 ### Example 2: Customer Margin Trade
@@ -441,35 +451,44 @@ Dr. Securities Owned                     $495
 - Initial margin: 50% ($50,000)
 - Commission: $500
 
-**Trade Execution:**
+**Trade Execution (carrying broker):**
 ```
-Dr. Receivable from Customer          $50,500
-Dr. Securities (Customer Account)    $100,000
-    Cr. Payable to Clearing                   $100,000
+Dr. Receivable from Customer         $100,500
+    Cr. Payable to Clearing Organization      $100,000
     Cr. Commission Revenue                        $500
-    Cr. Customer Securities Obligation        $49,500
-(Note: Securities held for customer separate from firm)
 ```
+
+**Customer Deposits Initial Margin:**
+```
+Dr. Cash                              $50,000
+    Cr. Receivable from Customer               $50,000
+```
+
+The remaining $50,500 is the customer's margin debit. Securities held for the customer belong to the customer and are **not** recorded on the broker-dealer's balance sheet.
 
 ---
 
 ### Example 3: Fails to Deliver/Receive
 
 **Facts:**
-- Sold securities that were not delivered by settlement
+- Sold firm-owned securities (carrying amount $195,000) that were not delivered by settlement
 - Trade: $200,000
 
-**Fail to Deliver:**
+A fail to deliver is an **asset**: the buyer does not pay until the securities arrive. A fail to receive is a **liability**.
+
+**Fail to Deliver (sale recorded on trade date):**
 ```
-Dr. Cash (from buyer)                $200,000
-    Cr. Fail to Deliver (Liability)          $200,000
+Dr. Receivable from Broker-Dealers
+      (Fails to Deliver)             $200,000
+    Cr. Securities Owned                     $195,000
+    Cr. Trading Gain                           $5,000
 ```
 
 **When Delivered:**
 ```
-Dr. Fail to Deliver                  $200,000
-    Cr. Securities Owned                     $195,000
-    Cr. Trading Gain                           $5,000
+Dr. Cash                             $200,000
+    Cr. Receivable from Broker-Dealers
+          (Fails to Deliver)                 $200,000
 ```
 
 ---
@@ -548,7 +567,8 @@ Some broker-dealer activities by non-registered entities:
 
 | Update | Topic | Impact |
 |--------|-------|--------|
-| **SEC Modernization** | Enhanced reporting | Additional disclosures |
+| **ASU 2023-08** | Crypto assets (ASC 350-60) | In-scope crypto assets at fair value through net income; annual periods beginning after December 15, 2024 |
+| **ASU 2025-02 / SAB 122** | Crypto safeguarding | Removed the SAB 121 safeguarding liability guidance |
 | **FINRA CAT** | Consolidated audit trail | Transaction reporting |
 | **Reg BI** | Best interest | Customer relationship rules |
 | **Form CRS** | Customer relationship summary | New disclosure requirement |
@@ -557,15 +577,17 @@ Some broker-dealer activities by non-registered entities:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 940](https://asc.fasb.org/)
-- [SEC Rules 15c3-1 and 15c3-3](https://www.sec.gov/)
+- [SEC](https://www.sec.gov/) — search for: Rules 15c3-1 and 15c3-3
 - [FINRA Rules](https://www.finra.org/)
-- [AICPA Audit and Accounting Guide—Brokers and Dealers](https://www.aicpa.org/)
-- [SEC Form X-17A-5 Instructions](https://www.sec.gov/)
-- [KPMG: Broker-Dealer Accounting Guide](https://frv.kpmg.us/)
-- [PwC: Broker-Dealer Guide](https://viewpoint.pwc.com/)
+- [AICPA](https://www.aicpa.org/) — search for: Audit and Accounting Guide—Brokers and Dealers
+- [SEC](https://www.sec.gov/) — search for: Form X-17A-5 Instructions
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Broker-Dealer Accounting Guide
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Broker-Dealer Guide
 - [Deloitte: Broker-Dealer Services](https://www.deloitte.com/)
-- [EY: Broker-Dealer Industry Updates](https://www.ey.com/)
+- [EY](https://www.ey.com/) — search for: Broker-Dealer Industry Updates
 
 ---
 

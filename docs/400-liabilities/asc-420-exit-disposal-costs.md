@@ -1,13 +1,15 @@
 # ASC 420: Exit or Disposal Cost Obligations
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for costs associated with restructuring, plant closings, and employee terminations.
 
 ## Overview
 
 ASC 420 addresses the recognition and measurement of liabilities for costs associated with exit or disposal activities. These activities include restructurings, plant closings, and employee terminations. The key principle is that a liability is recognized when incurred, not when management commits to a plan.
 
-**Core Principle:**
-> "A liability for a cost associated with an exit or disposal activity shall be recognized when the liability is incurred—not at the commitment date when a plan is approved."
+**Core Principle (paraphrased):**
+> A liability for a cost associated with an exit or disposal activity shall be recognized when the liability is incurred—not at the commitment date when a plan is approved.
 
 ---
 
@@ -20,12 +22,12 @@ ASC 420 addresses the recognition and measurement of liabilities for costs assoc
   - Other associated costs (relocation, consolidation)
 - Facility closings
 - Restructuring activities
+- Exit activities of a newly acquired business. The acquirer records these costs under ASC 420 after the acquisition, not as an acquisition-date liability (ASC 805)
 
 ### Does NOT Apply To:
 - Employee termination benefits under ongoing benefit arrangements (ASC 712)
 - Lease termination costs (ASC 842)
-- Costs to exit activities in a business combination (ASC 805)
-- Discontinued operations (ASC 205-20)
+- Presentation of discontinued operations (ASC 205-20)
 - Asset impairments (ASC 360)
 
 ---
@@ -71,18 +73,18 @@ ASC 420 addresses the recognition and measurement of liabilities for costs assoc
 Liability recognized when the plan is **communicated** to employees, IF:
 
 1. Management commits to termination plan
-2. Plan identifies the number, locations, and job functions of terminated employees
-3. Plan establishes termination benefits in sufficient detail
+2. Plan identifies the number, locations, and job functions of terminated employees, and the expected completion date
+3. Plan establishes termination benefits in enough detail that employees can determine what they will receive
 4. Actions required to complete the plan indicate significant changes are unlikely
 
 ### Future Service Required
 
-If employees must work beyond minimum retention period to receive benefits:
+If employees must work beyond the minimum retention period to receive benefits, spread the cost. The minimum retention period is the legal notification period or, if there is no legal requirement, 60 days (ASC 420-10-25-6 to 25-9).
 
 | Situation | Recognition |
 |-----------|-------------|
-| **No future service required** | Full liability at communication date |
-| **Future service required** | Ratably over service period |
+| **No service required beyond the minimum retention period** | Full liability at communication date |
+| **Service required beyond the minimum retention period** | Ratably over service period, based on fair value as of the termination date |
 
 ### Measurement
 
@@ -131,17 +133,17 @@ Dr. Accrued Termination Benefits     $500,000
 
 Recognize when:
 - **Contract is terminated** under its terms, OR
-- **Entity ceases using** the right conveyed by the contract
+- **Entity ceases using** the right conveyed by the contract (costs that will continue without economic benefit)
 
 ### Measurement
 
-**At fair value**, which is the cost to terminate or settle:
+**At fair value.** Use the row that matches what happened; the first two rows are alternatives, not a sum:
 
 | Element | Measurement |
 |---------|-------------|
-| **Termination penalty** | Contractual amount |
-| **Remaining payments** | PV of payments after cease-use date |
-| **Less sublease income** | Reduce by expected sublease receipts |
+| **Contract terminated** | Termination penalty under the contract |
+| **Contract continues, no benefit (cease use)** | PV of remaining payments after cease-use date |
+| **Offset, if applicable** | Reduce by amounts reasonably obtainable by transferring or reselling the contract rights |
 
 ### Journal Entry
 
@@ -184,7 +186,7 @@ Dr. Restructuring Expense            $75,000
 - December 1: Management commits to plan, identifies 50 employees
 - December 15: Plan communicated to employees
 - Termination benefits: $1,000,000
-- No future service required
+- Benefits are paid whether or not employees stay after notice (no future service required)
 - Plant closes: March 31
 
 **December 15 (Communication Date):**
@@ -216,22 +218,23 @@ Dr. Restructuring Expense           $100,000
 
 **Facts:**
 - 5-year contract for IT services (2 years remaining)
-- Annual payments: $120,000
-- Termination penalty: $50,000
-- Cease use date: June 30
+- Annual payments: $120,000, due each June 30 (this year's has been paid)
+- Contract cannot be terminated early
+- Cease use date: June 30; the rights cannot be transferred or resold
+- Credit-adjusted risk-free rate: 6%
 
 **At Cease Use Date (June 30):**
 
 Liability calculation:
 - Remaining payments: $240,000 (2 years × $120,000)
-- PV of remaining payments (assume present value): $220,000
-- Plus termination penalty: $50,000
-- Total: $270,000
+- PV of remaining payments at 6%: $120,000/1.06 + $120,000/1.06² = $220,007
 
 ```
-Dr. Contract Termination Expense     $270,000
-    Cr. Accrued Contract Costs               $270,000
+Dr. Contract Termination Expense     $220,007
+    Cr. Accrued Contract Costs               $220,007
 ```
+
+**If the contract had instead allowed termination for a $50,000 penalty** and the company gave notice under its terms, the liability would be $50,000. Never add the penalty to the remaining payments; the company owes one or the other.
 
 ---
 
@@ -287,7 +290,7 @@ Dr. Restructuring Expense             $75,000
 ```
 Dr. Accrued Restructuring Costs       $40,000
     Cr. Restructuring Expense                  $40,000
-(Or credit to income if original expense in prior period)
+(Use the same income statement line item that was charged originally)
 ```
 
 ---
@@ -412,13 +415,15 @@ Ending balance            $  275,000   $160,000   $    -   $ 435,000
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 420](https://asc.fasb.org/)
 - [FASB ASC 712 (Postemployment Benefits)](https://asc.fasb.org/)
 - [FASB ASC 360 (Impairment)](https://asc.fasb.org/)
-- [SEC Staff Guidance on Restructuring Charges](https://www.sec.gov/)
-- [KPMG: Handbook—Exit and Disposal Costs](https://frv.kpmg.us/)
-- [PwC: Business Restructuring Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Exit and Disposal Costs](https://www.iasplus.com/en-us)
+- [SEC](https://www.sec.gov/) — search for: Staff Guidance on Restructuring Charges
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Exit and Disposal Costs
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Business Restructuring Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Exit and Disposal Costs
 
 ---
 

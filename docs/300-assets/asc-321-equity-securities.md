@@ -1,13 +1,15 @@
 # ASC 321: Investments—Equity Securities
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for accounting for investments in equity securities.
 
 ## Overview
 
 ASC 321 provides guidance on accounting for investments in equity securities and other ownership interests, except those accounted for under the equity method or consolidation. The standard generally requires equity securities to be measured at fair value with changes recognized in net income.
 
-**Core Principle:**
-> "Equity securities shall be measured at fair value with changes in fair value recognized in net income, unless a practicability exception applies."
+**Core Principle (paraphrased):**
+> Equity securities shall be measured at fair value with changes in fair value recognized in net income, unless the entity elects the measurement alternative for a security without a readily determinable fair value.
 
 ---
 
@@ -39,7 +41,7 @@ ASC 321 provides guidance on accounting for investments in equity securities and
 | **20% - 50%** | Significant influence | Equity method (ASC 323) |
 | **> 50%** | Control | Consolidation (ASC 810) |
 
-**Note:** Ownership percentage is a guide—actual influence determines accounting method.
+**Note:** Ownership percentage is a guide—actual influence determines accounting method. For limited partnerships, and LLCs that keep specific ownership accounts for each investor, the equity method generally applies once the interest is more than minor (in practice, more than about 3% to 5%).
 
 ---
 
@@ -84,7 +86,7 @@ Dr. Cash (or Dividends Receivable)   $XXX
 
 ### Eligibility
 
-Equity securities **without readily determinable fair value** (typically private company investments).
+Equity securities **without readily determinable fair value** (typically private company investments) that do **not** qualify for the net asset value (NAV) practical expedient in ASC 820. Elected investment by investment.
 
 ### Alternative Measurement
 
@@ -93,7 +95,7 @@ Equity securities **without readily determinable fair value** (typically private
 ### Observable Price Changes
 
 When observable transactions occur:
-- Adjust carrying amount to observed price
+- Adjust carrying amount to fair value as of the date the observable transaction occurred, allowing for differences in rights between the similar security and the one held
 - Recognize adjustment in income
 
 ### Impairment
@@ -137,17 +139,19 @@ Fair value is **readily determinable** if:
 | Criterion |
 |-----------|
 | Sales prices or bid-and-ask quotes available on securities exchange (NYSE, NASDAQ, etc.) |
-| Prices or quotes available from multiple dealers |
-| Prices published by trade association |
-| For mutual funds: NAV published and basis for transactions |
+| Over-the-counter prices or quotes publicly reported by a national quotation system (such as OTC Markets) |
+| Foreign-market prices, if that market is comparable in breadth and scope to a U.S. market above |
+| For mutual funds and similar structures: fair value per share is published and is the basis for current transactions |
 
 ### Fair Value Hierarchy (ASC 820)
 
 | Level | Inputs | Examples |
 |-------|--------|----------|
 | **Level 1** | Quoted prices in active markets | NYSE-listed stock |
-| **Level 2** | Observable inputs | Restricted stock with discount |
+| **Level 2** | Observable inputs | Quoted price for a similar security, or in an inactive market |
 | **Level 3** | Unobservable inputs | Private company stock |
+
+**Contractual sale restrictions (lock-ups):** Do **not** discount fair value for them, because the restriction belongs to the holder, not the security ([ASU 2022-03](https://storage.fasb.org/ASU%202022-03.pdf); fiscal years beginning after December 15, 2023 for public business entities, December 15, 2024 for others). **Exception coming:** ASU 2026-03 requires investment companies (ASC 946) to reflect the restriction, for fiscal years beginning after December 15, 2027, with early adoption allowed ([summary](https://www.forvismazars.us/forsights/2026/11/asu-2026-03-guidance-on-contractual-sale-restrictions)).
 
 ---
 
@@ -246,9 +250,10 @@ Dr. Cash                             $80,000
 
 ### Forward Contracts to Acquire Shares
 
-Generally accounted for as derivatives (ASC 815) unless:
-- Physical settlement required
-- Company's own stock (equity classification)
+First test the contract against the derivative definition in ASC 815 (net settlement is usually the deciding feature):
+- Meets the definition and no scope exception applies: derivative at fair value (ASC 815)
+- Does not meet the definition, but is a forward or purchased option on an equity security: measured with the ASC 321 principles for the underlying security (ASC 815-10-15-141, as clarified by [ASU 2020-01](https://storage.fasb.org/ASU%202020-01,0.pdf))
+- Contracts on the **company's own** stock follow ASC 480 and ASC 815-40, not ASC 321
 
 ### Prepaid Forward Contracts
 
@@ -276,20 +281,17 @@ If prepaid (equity prepay):
 
 | Disclosure |
 |------------|
-| Carrying amount by type of security |
-| Cost of securities without readily determinable FV |
-| Unrealized gains/losses by type |
-| Gross realized gains and losses |
-| Method for determining cost (specific ID, average, etc.) |
+| Portion of unrealized gains and losses for the period that relates to equity securities still held at the reporting date (ASC 321-10-50-4) |
+| Fair value measurement disclosures (ASC 820) |
 
 ### Measurement Alternative Disclosures
 
 | Disclosure |
 |------------|
 | Carrying amount of investments using measurement alternative |
-| Impairments and adjustments during period |
-| Unrealized gains/losses for still-held securities |
-| Qualitative information about observable price changes |
+| Impairments and downward adjustments, for the period and cumulative |
+| Upward adjustments, for the period and cumulative |
+| Narrative information about how carrying amounts and adjustments were determined |
 
 ---
 
@@ -348,25 +350,26 @@ If prepaid (equity prepay):
 ### Hedge Funds / Private Equity Funds
 
 - May not have readily determinable FV
-- May use measurement alternative
-- Consider NAV practical expedient (ASC 820)
+- Check the NAV practical expedient (ASC 820) first: an investment that **qualifies** for it cannot use the measurement alternative, even if the expedient is not elected ([PwC](https://viewpoint.pwc.com/dt/us/en/pwc/accounting_guides/loans_and_investment/loans_and_investment_US/chapter_2_accounting__1_US/23_accounting_for_eq_US.html))
+- Limited partnership interests may require the equity method (ASC 323)
 
 ### NAV Practical Expedient
 
 For investments measured at NAV as practical expedient:
 - Not categorized in fair value hierarchy
-- Additional disclosures required
-- Cannot use measurement alternative for same investment
+- Additional disclosures required (ASC 820-10-50-6A)
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 321](https://asc.fasb.org/)
-- [KPMG: Handbook—Debt and Equity Securities](https://frv.kpmg.us/)
-- [PwC: Financial Instruments Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Accounting for Equity Securities](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Equity Securities](https://www.ey.com/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Debt and Equity Securities
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Instruments
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Equity Securities
+- [EY](https://www.ey.com/) — search for: Equity Securities
 
 ---
 

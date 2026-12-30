@@ -1,13 +1,15 @@
 # ASC 855: Subsequent Events
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Critical guidance for evaluating and disclosing events occurring after the balance sheet date.
 
 ## Overview
 
 ASC 855 establishes standards for accounting for and disclosure of events that occur after the balance sheet date but before financial statements are issued (or available to be issued). Proper identification and treatment of subsequent events is essential for ensuring financial statements reflect all relevant information available at the time of issuance.
 
-**Core Principle:**
-> "An entity shall recognize in the financial statements the effects of all subsequent events that provide additional evidence about conditions that existed at the date of the balance sheet, and disclose subsequent events that provide evidence about conditions that arose after the balance sheet date."
+**Core Principle (paraphrased):**
+> An entity shall recognize in the financial statements the effects of all subsequent events that provide additional evidence about conditions that existed at the date of the balance sheet, and disclose subsequent events that provide evidence about conditions that arose after the balance sheet date.
 
 ---
 
@@ -16,12 +18,14 @@ ASC 855 establishes standards for accounting for and disclosure of events that o
 ### Applies To:
 - All entities preparing financial statements in conformity with GAAP
 - Accounting for and disclosure of subsequent events
+- Interim as well as annual financial statements
 - Reissued financial statements
 
 ### Does NOT Apply To:
-- Subsequent events related to contingencies already covered by ASC 450
-- Events occurring after reissuance (only original subsequent events window)
-- Interim financial statements (follow same principles but different dates)
+- Subsequent events or transactions for which another Topic gives different guidance, for example:
+  - Gain contingencies, which are rarely recognized before realization (ASC 450-30)
+  - Tax law changes enacted after the balance sheet date (ASC 740)
+  - Stock splits and dividends in EPS (ASC 260)
 
 ---
 
@@ -33,7 +37,7 @@ ASC 855 establishes standards for accounting for and disclosure of events that o
 | **Recognized Subsequent Event** | Event providing evidence of conditions that existed at balance sheet date |
 | **Nonrecognized Subsequent Event** | Event providing evidence of conditions that arose after balance sheet date |
 | **Financial Statements Issued** | Statements widely distributed to shareholders and other users |
-| **Financial Statements Available to Be Issued** | Completed with all information available and ready for issuance |
+| **Financial Statements Available to Be Issued** | Complete in a form and format that complies with GAAP, with all approvals needed for issuance obtained |
 
 ---
 
@@ -76,25 +80,25 @@ ASC 855 establishes standards for accounting for and disclosure of events that o
 | Entity Type | Period Ends When |
 |-------------|------------------|
 | **SEC filers** | Financial statements **issued** |
-| **Non-SEC filers** | Financial statements **issued** or **available to be issued** |
-| **Conduit bond obligors** | Financial statements **available to be issued** |
+| **Conduit bond obligors** (publicly traded conduit debt) | Financial statements **issued** |
+| **All other entities** (most private companies) | Financial statements **available to be issued** |
 
 ### "Issued" vs. "Available to Be Issued"
 
 | Status | Definition |
 |--------|------------|
 | **Issued** | Widely distributed to shareholders, other users, regulators, or filed with SEC |
-| **Available to be issued** | Financial statements completed—all information reflected and authorized for issuance |
+| **Available to be issued** | Financial statements complete in form and format that complies with GAAP, and all necessary approvals obtained |
 
 **Timeline Example:**
 ```
 December 31       March 1           March 15          March 20
-Balance Sheet     Audit Complete    Board Approval    Distribution
-Date              & Ready                             to Users
+Balance Sheet     Fieldwork         Board Approval    Distribution
+Date              Complete                            to Users
      |                |                  |                |
-     |<----- Subsequent Events Period (SEC filer) ------>|
-     |<-- Period (Non-SEC) -->|
-              (if available to be issued March 1)
+     |<----- Subsequent Events Period (SEC filer) ------->|
+     |<------ Period (most private) ---->|
+              (available to be issued March 15, once approved)
 ```
 
 ---
@@ -120,7 +124,7 @@ Date              & Ready                             to Users
 **Adjustment:**
 ```
 Dr. Bad Debt Expense                  $80,000
-    Cr. Allowance for Doubtful Accounts       $80,000
+    Cr. Allowance for Credit Losses           $80,000
 (Adjust allowance based on subsequent bankruptcy)
 ```
 
@@ -179,7 +183,7 @@ Company expects to recognize a loss of approximately $300,000 in
 
 | Event | Treatment |
 |-------|-----------|
-| **Debt covenant violation cured after year-end** | Generally does not change classification |
+| **Covenant violation at year-end that lets the lender call the debt** | Classify as current unless, before the statements are issued (or available to be issued), the lender waives the right for more than one year from the balance sheet date, or another ASC 470-10-45-11 exception applies |
 | **New debt/equity issued** | Type II—Disclose |
 | **Debt refinanced (for classification purposes)** | May affect classification per ASC 470 |
 
@@ -241,9 +245,10 @@ NOTE X: SUBSEQUENT EVENT
 On January 25, 20X2, the Company completed the acquisition of
 Competitor, Inc. for total consideration of $5,000,000, consisting
 of $3,000,000 in cash and $2,000,000 in common stock (100,000
-shares). The acquisition was accounted for as a business combination
-under ASC 805. Preliminary purchase price allocation is in process
-and will be completed in the first quarter of 20X2.
+shares). The acquisition will be accounted for as a business
+combination under ASC 805. The initial accounting is incomplete, so
+amounts for the assets acquired and liabilities assumed are not yet
+available.
 ```
 
 ---
@@ -290,11 +295,10 @@ Dr. Cost of Goods Sold (or Loss)      $150,000
 
 SEC registrants evaluate subsequent events through the date financial statements are **issued** (filed with SEC).
 
-### SAB 103 Considerations
+### Interim and Annual Filings
 
-- Interim events affecting full year financial statements
-- Events between quarter-end and filing
-- Material subsequent events require disclosure
+- The same evaluation applies to Form 10-Q and Form 10-K financial statements
+- SEC filers do **not** disclose the date through which they evaluated subsequent events (ASU 2010-09)
 
 ### Form 8-K Requirements
 
@@ -388,7 +392,7 @@ Auditors should document:
 
 | Item | Requirement |
 |------|-------------|
-| **Date through which evaluated** | Required for all entities |
+| **Date through which evaluated** | Required for all entities **except SEC filers** (ASU 2010-09). Revised statements show both the original and revised dates |
 | **Basis for date** | "Issued" or "available to be issued" |
 | **Nature of nonrecognized events** | Description of event |
 | **Financial effect** | Estimate if determinable |
@@ -436,23 +440,22 @@ that require disclosure, except as noted below:
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2023-01** | Leases—Common Control | May affect subsequent event analysis |
-| **ASU 2020-04** | Reference Rate Reform | Subsequent events for rate changes |
+| **[ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf)** | Credit Losses on Current Receivables | Non-PBEs that elect the practical expedient may also elect to consider cash collected after year-end, and must disclose the date through which they evaluated collections. Annual periods beginning after 12/15/2025 |
 | **ASU 2014-15** | Going Concern | Subsequent events affecting assessment |
+| **ASU 2010-09** | Subsequent Events | SEC filers no longer disclose the evaluation date |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 855](https://asc.fasb.org/)
 - [FASB ASC 450 (Contingencies)](https://asc.fasb.org/)
 - [FASB ASC 205-40 (Going Concern)](https://asc.fasb.org/)
-- [SEC Staff Accounting Bulletin 103](https://www.sec.gov/)
-- [AICPA AU-C Section 560](https://www.aicpa.org/)
-- [KPMG: Handbook—Subsequent Events](https://frv.kpmg.us/)
-- [PwC: Financial Statement Presentation Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Subsequent Events](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments](https://www.ey.com/)
+- [AICPA](https://www.aicpa.org/) — search for: AU-C Section 560
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Financial Statement Presentation Guide
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments
 
 ---
 

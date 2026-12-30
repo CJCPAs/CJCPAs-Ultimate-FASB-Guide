@@ -1,13 +1,15 @@
 # ASC 740: Income Taxes
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The comprehensive standard for accounting for income taxes using the asset and liability method.
 
 ## Overview
 
 ASC 740 establishes the framework for recognizing, measuring, presenting, and disclosing income taxes in financial statements. It requires the asset and liability method, which focuses on the balance sheet and recognizes deferred taxes for the future tax consequences of events recognized in the financial statements.
 
-**Core Principle:**
-> "A deferred tax liability or asset shall be recognized for the estimated future tax effects attributable to temporary differences and carryforwards."
+**Core Principle (paraphrased):**
+> A deferred tax liability or asset shall be recognized for the estimated future tax effects attributable to temporary differences and carryforwards.
 
 ---
 
@@ -22,8 +24,8 @@ ASC 740 establishes the framework for recognizing, measuring, presenting, and di
 ### Does NOT Apply To:
 - Franchise taxes based on capital
 - Taxes based on gross receipts
-- State and local taxes not based on income
-- Tax credits (except to extent they reduce taxes payable)
+- State and local taxes not based on income (a hybrid tax is within ASC 740 to the extent it is based on income; the Texas margin tax is generally treated as an income tax)
+- Refundable credits that do not depend on having an income tax liability
 
 ---
 
@@ -34,7 +36,7 @@ ASC 740 establishes the framework for recognizing, measuring, presenting, and di
 | ASC 740 (original) | All entities | Already effective |
 | ASU 2019-12 (Simplification) | Public entities | Fiscal years beginning after 12/15/2020 |
 | ASU 2019-12 (Simplification) | All other entities | Fiscal years beginning after 12/15/2021 |
-| ASU 2023-09 (Disclosure) | Public entities | Annual periods beginning after 12/15/2024 |
+| ASU 2023-09 (Disclosure) | Public business entities | Annual periods beginning after 12/15/2024 |
 | ASU 2023-09 (Disclosure) | All other entities | Annual periods beginning after 12/15/2025 |
 
 ---
@@ -58,7 +60,7 @@ ASC 740 establishes the framework for recognizing, measuring, presenting, and di
 | **Bad debt reserves** | Book accrual vs. Tax direct write-off | Deductible |
 | **Warranty reserves** | Book accrual vs. Tax when paid | Deductible |
 | **Prepaid expenses** | Book amortized vs. Tax deducted when paid | Taxable |
-| **Revenue recognition** | Book ASC 606 vs. Tax when received | Usually taxable |
+| **Revenue recognition** | Book ASC 606 vs. tax method (cash, accrual, or long-term contract) | Taxable or deductible, depending on timing |
 | **Stock compensation** | Book expense over vesting vs. Tax at exercise | Deductible |
 | **Lease liabilities** | Book ASC 842 vs. Tax as paid | Deductible |
 | **ROU assets** | Book ASC 842 vs. Tax (none) | Taxable |
@@ -105,8 +107,9 @@ Differences that will **never** reverse—do not create deferred taxes.
 
 Recognize a DTL for all taxable temporary differences, except:
 - Goodwill if amortization is not deductible for tax purposes
-- Initial recognition of an asset or liability that does not affect book or tax income at transaction date
 - Undistributed earnings of foreign subsidiaries (indefinite reinvestment assertion)
+
+**Not an exception in US GAAP:** the "initial recognition" exemption belongs to IFRS (IAS 12). Under ASC 740, buying an asset whose cost differs from its tax basis in a deal that is not a business combination creates a deferred tax, and the asset's cost is adjusted using the simultaneous equations method (ASC 740-10-25-51).
 
 ### Measurement
 
@@ -196,10 +199,10 @@ Dr. Income Tax Expense (or OCI)     $500,000
 |----------------|--------------------------|
 | **Add:** | Permanent differences (non-deductible items) |
 | **Subtract:** | Permanent differences (non-taxable items) |
-| **Add:** | Taxable temporary differences originating |
-| **Subtract:** | Taxable temporary differences reversing |
-| **Add:** | Deductible temporary differences reversing |
-| **Subtract:** | Deductible temporary differences originating |
+| **Subtract:** | Taxable temporary differences originating (e.g., tax depreciation over book) |
+| **Add:** | Taxable temporary differences reversing |
+| **Add:** | Deductible temporary differences originating (e.g., reserves not yet deductible) |
+| **Subtract:** | Deductible temporary differences reversing |
 | **= Taxable income** | |
 
 ---
@@ -220,9 +223,10 @@ Dr. Income Tax Expense (or OCI)     $500,000
 
 ### Requirement
 
-Reconcile the statutory rate to the effective tax rate.
+- **Public business entities:** Reconcile the statutory rate to the effective tax rate in a table, in both dollars and percentages once ASU 2023-09 applies (annual periods beginning after December 15, 2024).
+- **All other entities:** No table is required. Disclose **qualitatively** the nature and effect of the specific categories and jurisdictions that cause a significant difference between the statutory and effective rates.
 
-### Format (Public Companies)
+### Format (Public Companies, Before ASU 2023-09)
 
 | Item | Rate |
 |------|------|
@@ -248,6 +252,8 @@ Reconcile the statutory rate to the effective tax rate.
 | Carryforward | 20 years | Indefinite |
 | Limitation | None | 80% of taxable income |
 
+This table is for federal corporate NOLs in general. The CARES Act temporarily allowed a five-year carryback for 2018-2020 losses and suspended the 80% limit for years beginning before 2021. States have their own rules.
+
 ### Accounting Treatment
 
 **DTA Recognition:**
@@ -269,7 +275,7 @@ Dr. Deferred Tax Asset             $210,000
     Cr. Income Tax Benefit                   $210,000
 ```
 
-**Note:** The 80% limitation affects when the NOL can be utilized, not the DTA amount.
+**Note:** The 80% limitation does not change the gross DTA, but it affects how fast the NOL can be used and therefore the valuation allowance analysis.
 
 ---
 
@@ -280,7 +286,7 @@ Dr. Deferred Tax Asset             $210,000
 | Credit | Description |
 |--------|-------------|
 | **R&D Credit** | Research & development activities |
-| **Work Opportunity Tax Credit** | Hiring targeted groups |
+| **Work Opportunity Tax Credit** | Hiring targeted groups. Expired for employees who begin work after December 31, 2025; no extension found as of December 2026 ([CRS report](https://www.everycrsreport.com/files/2026-05-13_R43729_ab1bd03cea785873d6fc358b07e7fde0d2d5254c.html)) |
 | **Low-Income Housing Credit** | Affordable housing investments |
 | **Foreign Tax Credit** | Taxes paid to foreign jurisdictions |
 
@@ -290,6 +296,7 @@ Dr. Deferred Tax Asset             $210,000
 |--------|-----------|
 | **Flow-through method** | Reduce current tax expense |
 | **Deferral method** | Amortize over life of asset (investment credits) |
+| **Proportional amortization** | For qualifying equity investments in tax credit structures; ASU 2023-02 extended the election beyond low-income housing (annual periods beginning after 12/15/2023 for PBEs, 12/15/2024 for all others) |
 
 **Note:** Most entities use flow-through for operating credits.
 
@@ -363,9 +370,10 @@ Allocate total tax expense to different components of comprehensive income.
 
 ### Special Rule for OCI
 
-Tax rate used for OCI items depends on whether entity uses:
-- **Portfolio approach:** Apply incremental tax rate
-- **Securities-specific approach:** Apply specific rate to each item
+- **Allocation:** Compute the tax on continuing operations first, then allocate the remaining tax to OCI and the other components using the with-and-without (incremental) approach.
+- **Releasing leftover ("stranded") tax effects from AOCI** is a disclosed policy choice:
+  - **Portfolio approach:** Release only when the entire portfolio of that type of item is liquidated
+  - **Item-by-item (security-by-security) approach:** Release as each individual item is sold or settled
 
 ---
 
@@ -383,7 +391,7 @@ Recognize separately in the quarter they occur:
 - Effects of enacted tax rate changes
 - Changes in valuation allowance
 - Tax effects of unusual or infrequent items
-- Effects of uncertain tax positions
+- Changes in uncertain tax positions taken in prior years
 - Tax benefits from stock compensation
 
 ---
@@ -392,35 +400,38 @@ Recognize separately in the quarter they occur:
 
 ### Key Changes (Effective 2025 for public, 2026 for private)
 
-**Rate Reconciliation:**
-- Disaggregate into specific categories:
-  - State and local taxes
-  - Foreign taxes
-  - Tax credits
-  - Stock compensation
-  - Nontaxable/nondeductible items
-  - Changes in valuation allowance
-  - Changes in unrecognized tax benefits
-- Quantitative threshold for "other" category
+Effective for annual periods beginning after December 15, 2024 (public business entities) and December 15, 2025 (all other entities). A private calendar-year company applies it first in its **December 31, 2026** financial statements. [ASU 2023-09](https://storage.fasb.org/ASU%202023-09.pdf)
 
-**Taxes Paid:**
-- Disclose income taxes paid (net of refunds) by:
-  - Federal
-  - State
-  - Foreign (by jurisdiction if significant)
+**Rate Reconciliation—Public Business Entities Only:**
+- Tabular, in dollars and percentages, using eight categories:
+  - State and local income taxes, net of federal effect
+  - Foreign tax effects
+  - Effect of changes in tax laws or rates
+  - Effect of cross-border tax laws
+  - Tax credits
+  - Changes in valuation allowances
+  - Nontaxable or nondeductible items
+  - Changes in unrecognized tax benefits
+- Certain categories must be broken out further when an item reaches 5% of pretax income multiplied by the statutory rate ([Deloitte](https://dart.deloitte.com/USDART/home/publications/deloitte/heads-up/2025/income-tax-disclosure-considerations-related-adoption-asu-2023-09))
+
+**Rate Reconciliation—All Other Entities:** Qualitative only (see [Rate Reconciliation](#rate-reconciliation) above; [Cherry Bekaert summary for private businesses](https://www.cbh.com/insights/articles/fasbs-new-income-tax-disclosures-for-private-businesses/)).
+
+**Taxes Paid—All Entities, Annually:**
+- Income taxes paid (net of refunds) split by federal, state and local, and foreign
+- Any individual jurisdiction that is 5% or more of total income taxes paid, net of refunds, shown separately ([KPMG](https://kpmg.com/us/en/frv/reference-library/2023/fasb-issues-asu-to-disaggregate-income-tax-disclosures.html))
 
 ### Example Disclosure Format
 
-**Rate Reconciliation:**
+**Rate Reconciliation (public business entity, simplified):**
 
 | Category | Amount | Percent |
 |----------|-------:|--------:|
 | Income tax at statutory rate | $2,100,000 | 21.0% |
 | State income tax, net of federal | 400,000 | 4.0% |
 | Research and development credits | (150,000) | (1.5%) |
-| Stock compensation—excess benefits | (200,000) | (2.0%) |
-| Foreign rate differential | 100,000 | 1.0% |
-| Nondeductible compensation | 75,000 | 0.8% |
+| Nontaxable or nondeductible items: stock compensation | (200,000) | (2.0%) |
+| Foreign tax effects | 100,000 | 1.0% |
+| Nontaxable or nondeductible items: executive compensation | 75,000 | 0.8% |
 | Other | 25,000 | 0.2% |
 | **Total income tax expense** | **$2,350,000** | **23.5%** |
 
@@ -432,7 +443,7 @@ Recognize separately in the quarter they occur:
 
 **Facts:**
 - Book income before taxes: $1,000,000
-- Depreciation: Book $100,000; Tax $150,000
+- Equipment bought this year for $200,000. Depreciation: Book $100,000; Tax $150,000
 - Bad debt reserve: Book $50,000 allowance; Tax $0 (direct write-off)
 - Prepaid expenses: Book $20,000 asset; Tax $0 (deducted when paid)
 - Meals expense (50% limitation): Book $10,000; Tax $5,000
@@ -443,13 +454,13 @@ Recognize separately in the quarter they occur:
 | Item | Amount |
 |------|-------:|
 | Book income before taxes | $1,000,000 |
-| Add: Excess book depreciation | 50,000 |
+| Subtract: Excess of tax over book depreciation | (50,000) |
 | Add: Bad debt reserve (not yet written off) | 50,000 |
 | Subtract: Prepaid expenses (tax deducted) | (20,000) |
 | Add: Non-deductible meals | 5,000 |
-| **Taxable income** | **$1,085,000** |
+| **Taxable income** | **$985,000** |
 
-Current tax expense: $1,085,000 × 25% = $271,250
+Current tax expense: $985,000 × 25% = $246,250
 
 **Step 2: Calculate Deferred Taxes**
 
@@ -462,11 +473,13 @@ Current tax expense: $1,085,000 × 25% = $271,250
 
 **Journal Entry:**
 ```
-Dr. Income Tax Expense—Current       $271,250
+Dr. Income Tax Expense—Current       $246,250
 Dr. Income Tax Expense—Deferred        5,000
-    Cr. Income Taxes Payable                   $271,250
+    Cr. Income Taxes Payable                   $246,250
     Cr. Deferred Tax Liability                   $5,000
 ```
+
+**Proof:** Total expense $251,250 = ($1,000,000 pretax income + $5,000 nondeductible meals) × 25%.
 
 ---
 
@@ -487,7 +500,7 @@ Dr. Income Tax Expense—Deferred        5,000
 
 **Positive Evidence:**
 - Management projections (subjective—reduced weight due to losses)
-- Reversing DTLs provide $150,000 of future taxable income
+- Existing DTL of $150,000 (tax-effected) shows that taxable temporary differences will reverse and generate taxable income
 
 **Scheduling:**
 | Source | Amount |
@@ -496,7 +509,7 @@ Dr. Income Tax Expense—Deferred        5,000
 | Supportable future income | Limited |
 
 **Conclusion:**
-- DTL provides objective support for $150,000 of DTA
+- DTL provides objective support for up to $150,000 of DTA, assuming the reversals are of the right character and timing. (Post-2017 NOLs can offset only 80% of taxable income in a year, so detailed scheduling can support less.)
 - Remaining $250,000 DTA ($400,000 total - $150,000) requires valuation allowance
 
 **Entry:**
@@ -541,16 +554,17 @@ Dr. Income Tax Expense              $250,000
 
 | Area | Consideration |
 |------|---------------|
-| **Valuation allowance** | More reliance on objective evidence |
-| **State apportionment** | May use simpler allocation methods |
-| **Rate changes** | May have less impact (pass-through entities) |
-| **Disclosures** | Reduced requirements (non-public) |
+| **Recognition and measurement** | No private company alternative: deferred taxes, valuation allowances and uncertain positions follow the same rules |
+| **Rate reconciliation** | Qualitative disclosure instead of a table |
+| **Unrecognized tax benefits** | No tabular rollforward required for nonpublic entities |
+| **Taxes paid (new for 2026)** | ASU 2023-09 split by federal, state and foreign applies to private companies too |
 
 ### Pass-Through Entities
 
 - S corporations, partnerships, LLCs: Generally no entity-level income tax
 - Consider built-in gains tax (S corps)
-- State taxes may still apply at entity level
+- State taxes may still apply at entity level. For elective pass-through entity taxes, evaluate whether the tax is the entity's own (ASC 740) or paid on the owners' behalf (equity distribution)
+- The uncertain tax position rules still apply; pass-through status is itself a tax position
 - Owner-level deferred taxes not recorded at entity level
 
 ### Tax Basis Financial Statements
@@ -593,12 +607,14 @@ Some private companies may prepare tax basis statements:
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 740](https://asc.fasb.org/)
-- [KPMG: Handbook—Accounting for Income Taxes](https://frv.kpmg.us/)
-- [PwC: Income Taxes Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Accounting for Income Taxes](https://www.iasplus.com/en-us)
-- [EY: Financial Reporting Developments—Income Taxes](https://www.ey.com/)
-- [AICPA: Accounting for Income Taxes](https://www.aicpa.org/)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Accounting for Income Taxes
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Income Taxes Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Accounting for Income Taxes
+- [EY](https://www.ey.com/) — search for: Financial Reporting Developments—Income Taxes
+- [AICPA](https://www.aicpa.org/) — search for: Income Taxes
 
 ---
 

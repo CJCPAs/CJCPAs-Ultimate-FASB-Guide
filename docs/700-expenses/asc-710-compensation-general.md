@@ -1,13 +1,15 @@
 # ASC 710: Compensation—General
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Foundational guidance on employer accounting for various forms of employee compensation.
 
 ## Overview
 
 ASC 710 provides guidance on compensation arrangements other than retirement benefits (ASC 715), stock compensation (ASC 718), and nonretirement postemployment benefits (ASC 712). This topic covers general compensation matters including deferred compensation, compensated absences, and sabbatical leaves.
 
-**Core Principle:**
-> "Compensation expense shall be recognized in the period the employee provides services, with liabilities accrued when the obligation is probable and reasonably estimable."
+**Core Principle (paraphrased):**
+> Compensation expense shall be recognized in the period the employee provides services, with liabilities accrued when the obligation is probable and reasonably estimable.
 
 ---
 
@@ -71,7 +73,7 @@ Accrue a liability for compensated absences when **ALL** of the following are me
 |------|---------|--------|
 | **Vesting sick pay** | Yes | Paid if unused |
 | **Accumulating, paid upon termination** | Yes | Will be paid |
-| **Accumulating, use-it-or-lose-it** | Maybe | Payment not certain |
+| **Accumulating, but not vesting** | Not required | ASC 710-10-25-7 permits but does not require accrual for nonvesting sick pay; follow the actual practice (if routinely paid or used as vacation, accrue) |
 | **Non-accumulating** | No | Relates to future absence |
 
 ---
@@ -156,7 +158,7 @@ Deferred compensation includes:
 | Timing | Expense Recognition |
 |--------|---------------------|
 | **Service-based** | Over requisite service period |
-| **Performance-based** | When performance achieved |
+| **Performance-based** | Over the service period once achievement is probable |
 | **Fixed payment schedule** | Present value of future payments |
 
 ### Measurement
@@ -231,7 +233,7 @@ Dr. Rabbi Trust Assets                $25,000
 |------|--------------|
 | **Trust assets** | Asset (often "Investments in deferred compensation trust") |
 | **Deferred compensation liability** | Liability |
-| **Net presentation** | May net if permitted |
+| **Net presentation** | Do not net. Trust assets stay subject to general creditors, so report asset and liability gross |
 
 ---
 
@@ -241,9 +243,9 @@ Dr. Rabbi Trust Assets                $25,000
 
 | Type | When to Accrue |
 |------|----------------|
-| **Discretionary bonus** | When authorized |
-| **Formula-based bonus** | When earned (usually period-end) |
-| **Performance bonus** | When performance condition met |
+| **Discretionary bonus** | When payment is probable and estimable, which can be before formal authorization |
+| **Formula-based bonus** | As earned through the period, including interim periods |
+| **Performance bonus** | Over the service period once achievement is probable |
 | **Retention bonus** | Over requisite service period |
 
 ### Annual Bonus Example
@@ -349,6 +351,8 @@ $772,173 / 20 years = $38,609 per year
 Dr. SERP Expense                     $38,609
     Cr. SERP Liability                        $38,609
 ```
+
+This is a simplified straight-line attribution of the retirement-date present value (unrounded: $38,608.67 per year). ASC 710-10-25-9 requires that the accrual reach the present value of the expected payments by full eligibility, in a systematic and rational manner. After retirement, continue to accrue interest on the declining balance. A plan covering a group of executives may be a pension plan under ASC 715 instead.
 
 ---
 
@@ -463,20 +467,21 @@ at December 31, 20X1 and 20X0 are included in other assets.
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2020-04** | Reference Rate Reform | May affect discount rates |
-| **ASU 2019-01** | Leases and Compensation | Coordination guidance |
+| **[ASU 2024-01](https://storage.fasb.org/ASU%202024-01.pdf)** | Profits Interest Awards | Helps decide whether an award is stock compensation (ASC 718) or a cash bonus or profit-sharing arrangement (ASC 710). Annual periods beginning after 12/15/2024 (PBEs) or 12/15/2025 (others) |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 710](https://asc.fasb.org/)
 - [FASB ASC 715 (Retirement Benefits)](https://asc.fasb.org/)
 - [FASB ASC 712 (Postemployment Benefits)](https://asc.fasb.org/)
-- [IRS Guidance on Deferred Compensation (409A)](https://www.irs.gov/)
-- [KPMG: Handbook—Compensation](https://frv.kpmg.us/)
-- [PwC: Employee Benefits Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Compensation](https://www.iasplus.com/en-us)
+- [IRS](https://www.irs.gov/) — search for: Guidance on Deferred Compensation (409A)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Compensation
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Employee Benefits Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Compensation
 
 ---
 

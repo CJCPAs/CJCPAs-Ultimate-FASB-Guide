@@ -1,5 +1,7 @@
 # ASC 400-499: Liabilities
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Recognition, measurement, and presentation of liabilities including debt, leases, and contingencies.
 
 ## Topic Overview
@@ -54,8 +56,8 @@ ASC 842 requires lessees to recognize most leases on the balance sheet as a righ
 
 | Entity Type | Effective Date |
 |-------------|----------------|
-| Public entities | Fiscal years beginning after 12/15/2018 |
-| Private companies | Fiscal years beginning after 12/15/2021 |
+| Public business entities (and certain not-for-profit conduit bond obligors) | Fiscal years beginning after 12/15/2018 |
+| Private companies | Fiscal years beginning after 12/15/2021; interim periods within fiscal years beginning after 12/15/2022 |
 
 ---
 
@@ -74,9 +76,9 @@ See detailed guide: [ASC 450: Contingencies](asc-450-contingencies.md)
 | **Remote** | No disclosure required (except guarantees) |
 
 **Plain English:**
-- **Probable** = More likely than not to happen
-- **Reasonably Possible** = Could happen
-- **Remote** = Very unlikely
+- **Probable** = Likely to happen. This is a higher bar than "more likely than not" (>50%); ASC 450 gives no percentage
+- **Reasonably Possible** = More than remote but less than likely
+- **Remote** = Slight chance
 
 **Gain Contingencies:**
 - Never accrue gains until realized
@@ -97,7 +99,7 @@ See detailed guide: [ASC 470: Debt](asc-470-debt.md)
 | Cash flow change | < 10% | ≥ 10% |
 | Treatment | Prospective adjustment | Gain/loss recognition |
 
-**10% Test:** Compare present value of cash flows under new terms vs. old terms
+**10% Test:** Compare present value of cash flows (including creditor fees) under new terms vs. old terms, at the original effective rate. If the debtor is in financial difficulty and the creditor grants a concession, apply the troubled debt restructuring guidance (ASC 470-60) first.
 
 **Debt Issuance Costs:**
 - Present as direct deduction from debt carrying amount
@@ -106,29 +108,37 @@ See detailed guide: [ASC 470: Debt](asc-470-debt.md)
 **Convertible Debt (ASU 2020-06):**
 - Simplified model: Account for most convertibles as single liability
 - Removes beneficial conversion feature and cash conversion models
-- Effective for public entities: 2022; private entities: 2024
+- Effective for fiscal years beginning after 12/15/2021 (SEC filers other than smaller reporting companies) and after 12/15/2023 (all others, including private companies)
 
 ---
 
 ### ASC 480: Distinguishing Liabilities from Equity
 
 **Mandatorily Redeemable Instruments:**
-- Instruments that embody unconditional obligation to redeem = Liability
+- Instruments that embody unconditional obligation to redeem = Liability, **except** that private companies that are not SEC registrants are scoped out unless redemption is on fixed dates for amounts that are fixed or tied to an external index (see [ASC 480](asc-480-liabilities-equity.md))
 - Instruments redeemable at holder's option = Liability or equity (depends on terms)
 
 **Mezzanine Equity:**
 - Redeemable outside issuer's control but not mandatorily redeemable
-- Present between liabilities and equity
+- Present between liabilities and equity (SEC registrants; ASC 480-10-S99. Not required for private companies)
 
 ---
 
-## Recent Updates (2024-2025)
+## Recent Updates
 
-| ASU | Topic | Effective Date | Summary |
-|-----|-------|----------------|---------|
-| ASU 2023-01 | Leases—Common Control | 2024 | Simplified accounting for related-party leases |
-| ASU 2021-05 | Leases—Variable Lease Payments | 2022 | Lessor classification for variable payments |
-| ASU 2020-06 | Convertible Debt | 2022/2024 | Simplified convertible instrument accounting |
+All ASUs since 2022 are in the [ASU Effective Date Tracker](../asu-effective-dates.md).
+
+FYBA = fiscal years beginning after. "Private" includes all entities other than public business entities unless noted.
+
+| ASU | Topic | Public | Private | Summary |
+|-----|-------|--------|---------|---------|
+| [ASU 2026-02](https://storage.fasb.org/ASU%202026-02.pdf) | Environmental Credits (new Topic 818) | FYBA 12/15/2027 | FYBA 12/15/2028 | Environmental credits and credit obligations |
+| [ASU 2024-04](https://www.fasb.org/standards/accounting-standard-updated-effective-date) | Induced Conversions (470-20) | FYBA 12/15/2025 | Same | When a settlement of convertible debt is an induced conversion |
+| [ASU 2023-01](https://storage.fasb.org/ASU%202023-01%E2%80%94Leases%20(Topic%20842)%E2%80%94Common%20Control%20Arrangements.pdf) | Leases—Common Control | FYBA 12/15/2023 | Same | Written-terms expedient (private companies and most NFPs); leasehold improvement amortization (all entities) |
+| [ASU 2022-04](https://storage.fasb.org/ASU%202022-04.pdf) | Supplier Finance Programs (405-50) | FYBA 12/15/2022; rollforward FYBA 12/15/2023 | Same | Buyer disclosures of program terms and outstanding amounts |
+| [ASU 2022-02](https://storage.fasb.org/ASU%202022-02.pdf) | Troubled Debt Restructurings (326) | FYBA 12/15/2022 | Same | Eliminated TDR accounting for **creditors** only; borrower guidance in ASC 470-60 remains |
+| ASU 2021-05 | Leases—Variable Lease Payments | FYBA 12/15/2021 | Same | Lessor classification for variable payments |
+| ASU 2020-06 | Convertible Debt | FYBA 12/15/2021 (SEC filers other than SRCs) | FYBA 12/15/2023 (all others) | Simplified convertible instrument accounting |
 
 ---
 
@@ -147,12 +157,20 @@ Dr. Right-of-Use Asset           $432,948
     Cr. Lease Liability                  $432,948
 ```
 
-**Year 1 — Monthly Expense Recognition:**
+**Year 1 — Expense Recognition:**
 
-Annual lease expense = $100,000 / 12 = $8,333/month (straight-line)
+Straight-line lease expense = $100,000 per year ($100,000 / 12 = $8,333/month)
 
-Interest for Year 1: $432,948 × 5% = $21,647
-Principal: $100,000 - $21,647 = $78,353
+Interest accretion on the liability for Year 1: $432,948 × 5% = $21,647
+Reduction of the liability: $100,000 - $21,647 = $78,353
+Reduction of the ROU asset (the plug to straight-line expense): $100,000 - $21,647 = $78,353
+
+```
+Dr. Lease Expense                $100,000
+Dr. Lease Liability               $78,353
+    Cr. Right-of-Use Asset               $78,353
+    Cr. Cash                             $100,000
+```
 
 ### Loss Contingency Accrual
 
@@ -172,17 +190,20 @@ Dr. Litigation Loss Expense      $500,000
 
 | Topic | PCC Alternative |
 |-------|-----------------|
-| **Leases** | Can use risk-free rate instead of incremental borrowing rate |
-| **Common Control Leases** | Written terms govern, not legal enforceability (ASU 2023-01) |
-| **Variable Interest Entities** | Alternative consolidation guidance |
+| **Leases** | Can use risk-free rate instead of incremental borrowing rate, elected by class of underlying asset (ASU 2021-09). The rate implicit in the lease must still be used when readily determinable |
+| **Common Control Leases** | May elect to use written terms and conditions without assessing legal enforceability (ASU 2023-01). Not available for unwritten arrangements |
+| **Mandatorily Redeemable Shares** | Scope exception for many buy-sell and death-redemption provisions (ASC 480-10-15-7A) |
+| **Variable Interest Entities** | May elect not to apply VIE guidance to qualifying entities under common control (ASU 2018-17) |
 
 ### Practical Expedients for Leases
 
-Private companies may elect:
+Lessees that are not public business entities:
+- **Risk-free discount rate** instead of incremental borrowing rate, by class of underlying asset
+
+Available to all entities:
 - **Portfolio approach** for similar leases
-- **Risk-free discount rate** instead of incremental borrowing rate
-- **Short-term lease exemption** (≤12 months)
-- **Combine lease and non-lease components**
+- **Short-term lease exemption** (≤12 months), by class of underlying asset
+- **Combine lease and non-lease components**, by class of underlying asset (lessors must meet conditions)
 
 ---
 
@@ -191,17 +212,19 @@ Private companies may elect:
 1. **Lease Identification** — Missing embedded leases in service contracts
 2. **Contingency Accruals** — Underestimating probable losses
 3. **Debt Covenants** — Improper classification when in violation
-4. **Related-Party Leases** — Terms not at arm's length
+4. **Related-Party Leases** — Not identifying all related-party terms and disclosures (ASC 850)
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 400 Topics](https://asc.fasb.org/)
-- [FASB Lease Implementation Q&As](https://www.fasb.org/)
-- [KPMG: Handbook—Leases](https://frv.kpmg.us/)
-- [PwC: Leases Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Applying the New Leasing Standard](https://www.iasplus.com/en-us)
+- [FASB](https://www.fasb.org/) — search for: Lease Implementation Q&As
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Leases
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Leases Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Applying the New Leasing Standard
 
 ---
 

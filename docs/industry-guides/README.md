@@ -1,5 +1,7 @@
 # Industry Deep-Dive Guides
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 [← Back to Main Guide](../../README.md)
 
 > **Note:** These guides are for informational purposes only. Always verify current requirements with the [FASB Codification](https://asc.fasb.org/) and consult with qualified professionals for your specific situation.
@@ -8,7 +10,7 @@
 
 ## Overview
 
-These industry guides go beyond the ASC codification to provide **practical accounting guidance** for specific types of businesses. Each guide covers key aspects of the accounting lifecycle including:
+These industry guides supplement the ASC topic pages with **practical accounting guidance** for specific types of businesses. Each guide covers key aspects of the accounting lifecycle including:
 
 - Applicable GAAP standards
 - Industry-specific accounting policies
@@ -27,13 +29,13 @@ These industry guides go beyond the ASC codification to provide **practical acco
 | Industry | Guide | Key Topics |
 |----------|-------|------------|
 | **Construction** | [Construction Contractors](construction-contractors.md) | ASC 606 over time revenue, WIP schedules, change orders, claims, joint ventures, bonding |
-| *Real Estate* | *Coming Soon* | Property development, rental income, common area maintenance |
-| *Manufacturing* | *Coming Soon* | Inventory costing, standard costs, overhead allocation |
-| *Healthcare* | *Coming Soon* | Third-party reimbursement, charity care, capitation |
-| *Restaurants* | *Coming Soon* | Franchise accounting, gift cards, loyalty programs |
-| *Professional Services* | *Coming Soon* | Time-based billing, contingent fees, unbilled WIP |
-| *Dealerships* | *Coming Soon* | Floor plan financing, LIFO, factory incentives |
-| *Agriculture* | *Coming Soon* | Crop accounting, livestock, government programs |
+| Real Estate | No deep-dive yet; see [ASC 970](../900-industry/asc-970-real-estate.md) | Property development, rental income, common area maintenance |
+| Manufacturing | No deep-dive yet; see [ASC 330](../300-assets/asc-330-inventory.md) | Inventory costing, standard costs, overhead allocation |
+| Healthcare | No deep-dive yet; see [ASC 954](../900-industry/asc-954-healthcare-entities.md) | Third-party reimbursement, charity care, capitation |
+| Restaurants | Not written yet | Franchise accounting, gift cards, loyalty programs |
+| Professional Services | No deep-dive yet; see [ASC 606](../600-revenue/asc-606-revenue-recognition.md) | Time-based billing, contingent fees, unbilled WIP |
+| Dealerships | Not written yet | Floor plan financing, LIFO, factory incentives |
+| Agriculture | No deep-dive yet; see [ASC 905](../900-industry/asc-905-agriculture.md) | Crop accounting, livestock, government programs |
 
 ---
 
@@ -51,7 +53,7 @@ Each industry guide follows a consistent format:
 8. **Common Audit Issues** — High-risk areas and procedures
 9. **Private Company Considerations** — PCC alternatives and practical expedients
 10. **Sample Journal Entries** — Transaction examples
-11. **Sample Disclosures** — Ready-to-use disclosure templates
+11. **Sample Disclosures** — Starting-point templates to adapt
 
 ---
 

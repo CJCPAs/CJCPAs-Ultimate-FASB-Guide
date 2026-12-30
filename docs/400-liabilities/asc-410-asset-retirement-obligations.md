@@ -1,13 +1,15 @@
 # ASC 410: Asset Retirement and Environmental Obligations
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for legal obligations to retire tangible long-lived assets and environmental remediation liabilities.
 
 ## Overview
 
 ASC 410 addresses the accounting for asset retirement obligations (AROs)—legal obligations associated with the retirement of tangible long-lived assets. It also covers environmental remediation liabilities. These obligations often arise from regulatory requirements, contractual agreements, or promissory estoppel.
 
-**Core Principle:**
-> "An entity shall recognize the fair value of a liability for an asset retirement obligation in the period in which it is incurred, if a reasonable estimate of fair value can be made."
+**Core Principle (paraphrased):**
+> Recognize the fair value of an asset retirement obligation as a liability in the period it is incurred, if fair value can be reasonably estimated.
 
 ---
 
@@ -22,7 +24,7 @@ ASC 410 addresses the accounting for asset retirement obligations (AROs)—legal
 ### Does NOT Apply To:
 - Obligations arising solely from a plan to sell or dispose (ASC 360)
 - Costs to temporarily idle an asset
-- Obligations settled before the asset is placed in service
+- Obligations arising from improper operation of the asset (environmental remediation, ASC 410-30)
 
 ---
 
@@ -131,7 +133,7 @@ Dr. Asset Retirement Obligation        $15,000
 (Limited to carrying amount of related asset)
 ```
 
-**If asset is fully depreciated:** Changes go to income statement
+**If asset is fully depreciated:** A decrease beyond the remaining asset retirement cost goes to the income statement
 
 ---
 
@@ -169,8 +171,7 @@ Dr. Loss on ARO Settlement             $25,000
 - Oil company drills well on January 1, Year 1
 - Legal requirement to plug and abandon at end of life
 - Estimated useful life: 20 years
-- Estimated retirement cost (in 20 years): $500,000
-- Inflation rate: 2%
+- Estimated retirement cost (in Year 20 dollars, already inflated and risk-adjusted): $500,000
 - Credit-adjusted risk-free rate: 6%
 
 **Step 1: Calculate Future Cost**
@@ -178,26 +179,26 @@ Already estimated at future value: $500,000
 
 **Step 2: Present Value Calculation**
 ```
-PV = $500,000 / (1.06)^20 = $155,838
+PV = $500,000 / (1.06)^20 = $155,902
 ```
 
 **Initial Recognition:**
 ```
-Dr. Oil Well Asset                   $155,838
-    Cr. Asset Retirement Obligation          $155,838
+Dr. Oil Well Asset                   $155,902
+    Cr. Asset Retirement Obligation          $155,902
 ```
 
 **Year 1 Depreciation (straight-line, 20 years):**
 ```
-Dr. Depreciation Expense               $7,792
-    Cr. Accumulated Depreciation              $7,792
+Dr. Depreciation Expense               $7,795
+    Cr. Accumulated Depreciation              $7,795
 ```
 
 **Year 1 Accretion:**
 ```
-Dr. Accretion Expense                  $9,350
-    Cr. Asset Retirement Obligation           $9,350
-($155,838 × 6%)
+Dr. Accretion Expense                  $9,354
+    Cr. Asset Retirement Obligation           $9,354
+($155,902 × 6%)
 ```
 
 ---
@@ -252,13 +253,13 @@ Even though timing is conditional, the obligation exists because:
 
 **Present Value:**
 ```
-PV = $200,000 / (1.06)^15 = $83,471
+PV = $200,000 / (1.06)^15 = $83,453
 ```
 
 **Recognition:**
 ```
-Dr. Building                          $83,471
-    Cr. Asset Retirement Obligation          $83,471
+Dr. Building                          $83,453
+    Cr. Asset Retirement Obligation          $83,453
 ```
 
 ---
@@ -268,7 +269,7 @@ Dr. Building                          $83,471
 ### Recognition
 
 Recognize when:
-- Litigation, claim, or assessment is probable
+- It is probable a liability has been incurred (a claim has been or probably will be asserted, and the entity will probably be held responsible)
 - Amount is reasonably estimable
 
 ### Measurement
@@ -283,7 +284,7 @@ Based on entity's estimate of costs using:
 ### Discounting
 
 Generally, environmental liabilities are **not discounted** unless:
-- Amount and timing of payments are fixed or reliably determinable
+- The aggregate amount **and** the timing of cash payments are fixed or reliably determinable (then discounting is permitted)
 
 ---
 
@@ -299,11 +300,13 @@ Generally, environmental liabilities are **not discounted** unless:
 | **Retail/Real Estate** | Leasehold restoration |
 | **Utilities** | Nuclear decommissioning, landfill closure |
 
-### Simplified Approaches
+### Practical Points
+
+There is no private company alternative for AROs.
 
 | Consideration | Approach |
 |---------------|----------|
-| **Discount rate** | Use rate at initial recognition |
+| **Discount rate** | Accrete, and measure downward revisions, at the original rate; measure upward revisions at the current credit-adjusted risk-free rate |
 | **Estimates** | Document assumptions clearly |
 | **Materiality** | Small AROs may be immaterial |
 
@@ -409,20 +412,21 @@ fair value  to estimate
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2018-20** | Leases (Lessor)—Sales Tax | May affect lease-related AROs |
-| **ASU 2016-01** | Financial Instruments | May affect fair value measurements |
+| **[ASU 2026-02](https://storage.fasb.org/ASU%202026-02.pdf)** | Environmental Credits (new Topic 818) | Separate topic from ASC 410. Covers environmental credits and compliance obligations settled with them. Fiscal years beginning after 12/15/2027 (public) or 12/15/2028 (others) |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 410](https://asc.fasb.org/)
 - [FASB ASC 450 (Contingencies)](https://asc.fasb.org/)
 - [EPA Environmental Liability Resources](https://www.epa.gov/)
-- [AICPA Audit and Accounting Guide—Environmental Remediation](https://www.aicpa.org/)
-- [KPMG: Handbook—Long-Lived Assets](https://frv.kpmg.us/)
-- [PwC: Asset Retirement Obligations Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to AROs](https://www.iasplus.com/en-us)
+- [AICPA](https://www.aicpa.org/) — search for: Audit and Accounting Guide—Environmental Remediation
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Long-Lived Assets
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Asset Retirement Obligations Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: AROs
 
 ---
 

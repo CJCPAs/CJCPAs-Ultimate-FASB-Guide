@@ -1,5 +1,7 @@
 # ASC 820: Fair Value Measurement
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The framework for measuring fair value and required disclosures about fair value measurements.
 
 ## Overview
@@ -21,7 +23,7 @@ ASC 820 does NOT require fair value measurements—it provides guidance on HOW t
 - Business combinations (ASC 805)
 - Impairment testing
 - Financial instruments (ASC 320, 321, 815, 825)
-- Stock compensation (ASC 718)
+- Asset retirement obligations, initial measurement (ASC 410-20, usually an expected present value technique)
 - Certain nonfinancial assets/liabilities
 
 ### Does NOT Apply To:
@@ -29,8 +31,7 @@ ASC 820 does NOT require fair value measurements—it provides guidance on HOW t
 - Share-based payment transactions (ASC 718) — Uses ASC 820 concepts but has specific guidance
 - Inventory at NRV (ASC 330)
 - Leases (ASC 842)
-- Asset retirement obligations initial measurement (ASC 410)
-- Certain employee benefit obligations (ASC 715)
+- Employee benefit obligations (ASC 715); plan **assets** are measured at fair value
 
 ---
 
@@ -63,7 +64,7 @@ Hypothetical buyers and sellers in the **principal market** (or most advantageou
 
 | Level | Description | Examples |
 |-------|-------------|----------|
-| **Level 1** | Quoted prices in active markets for identical assets/liabilities | NYSE stock price, Treasury yields |
+| **Level 1** | Quoted prices in active markets for identical assets/liabilities | NYSE stock price, actively traded U.S. Treasury securities |
 | **Level 2** | Observable inputs other than Level 1 | Quoted prices for similar assets, interest rate swaps, dealer quotes |
 | **Level 3** | Unobservable inputs | DCF with entity-developed assumptions, private company valuations |
 
@@ -162,8 +163,10 @@ Assets acquired to prevent competitors from using them are still measured at hig
 
 | Scenario | Treatment |
 |----------|-----------|
-| Fair value from Level 1 input | Recognize gain/loss immediately |
-| Fair value from valuation technique with Level 2/3 inputs | Defer difference unless other evidence supports fair value |
+| Fair value differs from transaction price, at any level | Recognize the gain or loss in earnings, unless the Topic that requires the fair value measurement says otherwise (ASC 820-10-30-6) |
+| Transaction price *is* fair value but the model gives a different number | Calibrate the technique so it equals the transaction price at initial recognition |
+
+Deferring day 1 differences based on Level 2 or 3 inputs is IFRS 9 treatment, not US GAAP. A day 1 difference is still a warning sign: check for a related party, a forced sale, a different unit of account, or a different market (ASC 820-10-30-3A).
 
 ---
 
@@ -199,9 +202,13 @@ Entities may elect to measure certain financial assets and liabilities at fair v
 
 | Level | Required Disclosures |
 |-------|---------------------|
-| **All levels** | Fair value measurements by level; transfers between levels |
+| **All levels** | Fair value measurements by level |
 | **Level 2** | Description of valuation techniques and inputs |
-| **Level 3** | Quantitative information about unobservable inputs; reconciliation (roll-forward); description of valuation process; sensitivity analysis |
+| **Level 3** | Quantitative information about unobservable inputs; reconciliation (roll-forward) for recurring measurements; narrative description of sensitivity for recurring measurements |
+
+**ASU 2018-13 removed** (fiscal years beginning after December 15, 2019, all entities): transfers between Level 1 and Level 2, the policy for timing of transfers, and the description of Level 3 valuation processes.
+
+**Nonpublic entities** do not give the full Level 3 roll-forward; they disclose purchases and issues of Level 3 items and transfers into and out of Level 3. They are also exempt from the range and weighted average of Level 3 inputs, but must still give quantitative information about significant unobservable inputs. Source: [Deloitte Heads Up on ASU 2018-13](https://dart.deloitte.com/USDART/home/publications/archive/deloitte-publications/heads-up/2018/fasb-issues-standard-amend-required-fair)
 
 ### Recurring vs. Nonrecurring
 
@@ -213,11 +220,11 @@ Entities may elect to measure certain financial assets and liabilities at fair v
 ### Specific Disclosures
 
 1. **Fair value hierarchy table** — Assets/liabilities by level
-2. **Transfers** — Between Level 1, 2, and 3
+2. **Transfers** — Into and out of Level 3
 3. **Valuation techniques** — Methods used and changes
 4. **Significant inputs** — Observable and unobservable
-5. **Level 3 reconciliation** — Opening balance, gains/losses, purchases, sales, transfers
-6. **Sensitivity** — Effect of reasonably possible alternative assumptions (Level 3)
+5. **Level 3 reconciliation** — Opening balance, gains/losses, purchases, sales, transfers (public entities)
+6. **Sensitivity** — Narrative on how changes in unobservable inputs could change the measurement (public entities). US GAAP does not require the quantitative sensitivity table that IFRS 13 does
 
 ---
 
@@ -227,7 +234,7 @@ Entities may elect to measure certain financial assets and liabilities at fair v
 
 **Facts:**
 - Company holds 10,000 shares of Apple Inc. (AAPL)
-- NYSE closing price at measurement date: $175
+- Nasdaq closing price at measurement date: $175 (illustrative)
 
 **Fair Value:**
 10,000 × $175 = $1,750,000
@@ -255,7 +262,7 @@ Present value of fixed cash flows minus present value of variable cash flows, us
 ### Example 3: Level 3 — Private Company Investment
 
 **Facts:**
-- Company holds 20% of private company
+- Company holds 10% of private company, has no significant influence (so not equity method), and does not use the measurement alternative in ASC 321
 - No recent transactions
 - Using DCF model
 
@@ -268,9 +275,9 @@ Present value of fixed cash flows minus present value of variable cash flows, us
 **Level:** 3 (significant unobservable inputs)
 
 **Required Disclosures:**
-- Reconciliation of beginning to ending balance
+- Reconciliation of beginning to ending balance (nonpublic holder: purchases, issues, and transfers only)
 - Quantitative information about each unobservable input
-- Sensitivity analysis for significant changes in assumptions
+- Narrative on sensitivity to changes in unobservable inputs (public entities)
 
 ---
 
@@ -312,9 +319,9 @@ Replacement cost new minus depreciation (physical, functional, economic)
 1. **Level classification** — Incorrectly placing measurements in higher level
 2. **Unit of account** — Measuring at wrong unit (individual asset vs. group)
 3. **Highest and best use** — Using entity-specific use instead of market participant view
-4. **Blockage factors** — Applying discount for large holdings (generally not permitted for Level 1)
+4. **Blockage factors** — Applying discount because the holding is larger than normal daily trading volume (not permitted)
 5. **Own credit risk** — Failing to include in liability fair value
-6. **Disclosure completeness** — Missing Level 3 reconciliation or sensitivity analysis
+6. **Disclosure completeness** — Missing Level 3 information, or giving disclosures ASU 2018-13 removed
 
 ---
 
@@ -324,7 +331,7 @@ Replacement cost new minus depreciation (physical, functional, economic)
 |---------|------------|
 | **Fair value** | Exit price in orderly transaction |
 | **Fair value less costs to sell** | Fair value minus incremental direct selling costs |
-| **Value in use** | Present value of cash flows from continuing use |
+| **Value in use** | Present value of cash flows from continuing use (an IFRS impairment measure, not used in US GAAP) |
 | **Net realizable value** | Estimated selling price minus completion/selling costs |
 | **Transaction price** | Price paid or received |
 
@@ -332,24 +339,30 @@ Replacement cost new minus depreciation (physical, functional, economic)
 
 ## Recent Developments
 
-### ASU 2024-02: Crypto Assets
+### ASU 2023-08: Crypto Assets (ASC 350-60)
 
-Certain crypto assets now measured at fair value with changes in earnings.
+Certain crypto assets are measured at fair value with changes in net income. Effective for all entities for fiscal years beginning after December 15, 2024. [ASU 2023-08](https://storage.fasb.org/ASU%202023-08.pdf)
 
 ### ASU 2022-03: Fair Value of Equity Securities with Contractual Sale Restrictions
 
-Clarifies that restrictions on sale are not considered when measuring fair value.
+A contractual restriction that prohibits the sale of an equity security (such as a lock-up) is **not** part of the unit of account and is not considered in measuring fair value. Effective for fiscal years beginning after December 15, 2023 (PBEs) and December 15, 2024 (all others). [ASU 2022-03](https://storage.fasb.org/ASU%202022-03.pdf)
+
+### ASU 2026-03: Exception for Investment Companies
+
+**Investment companies (ASC 946) must do the opposite:** reflect a contractual sale restriction in the fair value of an equity security and disclose the discount. All other entities stay under ASU 2022-03. Effective for all investment companies for fiscal years beginning after December 15, 2027, applied prospectively; early adoption is permitted. [Forvis Mazars summary](https://www.forvismazars.us/forsights/2026/11/asu-2026-03-guidance-on-contractual-sale-restrictions)
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 820](https://asc.fasb.org/)
-- [FASB Fair Value Measurement Implementation Guidance](https://www.fasb.org/)
-- [KPMG: Handbook—Fair Value Measurement](https://frv.kpmg.us/)
-- [PwC: Fair Value Measurements Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Fair Value Measurements](https://www.iasplus.com/en-us)
-- [EY: Fair Value Measurement Guide](https://www.ey.com/)
+- [FASB](https://www.fasb.org/) — search for: Fair Value Measurement Implementation Guidance
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Fair Value Measurement
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Fair Value Measurements Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Fair Value Measurements
+- [EY](https://www.ey.com/) — search for: Fair Value Measurement Guide
 
 ---
 

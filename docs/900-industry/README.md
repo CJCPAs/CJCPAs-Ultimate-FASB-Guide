@@ -1,5 +1,7 @@
 # ASC 900-999: Industry-Specific Standards
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Specialized accounting guidance for specific industries.
 
 ## Topic Overview
@@ -30,7 +32,7 @@ The 900 series provides industry-specific accounting guidance that supplements t
 | [ASC 954](asc-954-healthcare-entities.md) | **Health Care Entities** | Charity care, malpractice |
 | [ASC 958](asc-958-not-for-profit.md) | **Not-for-Profit Entities** | Contributions, functional expenses |
 | ASC 960-965 | Plan Accounting | Pension and benefit plan reporting |
-| [ASC 970](asc-970-real-estate.md) | **Real Estate—General** | Operating properties, time-shares |
+| [ASC 970](asc-970-real-estate.md) | **Real Estate—General** | Operating properties, project costs |
 | ASC 972 | Real Estate—Common Interest | HOAs, condominiums |
 | ASC 974 | Real Estate—REITs | REIT-specific guidance |
 | ASC 976 | Real Estate—Retail Land | Retail land sales |
@@ -53,12 +55,10 @@ The 900 series provides industry-specific accounting guidance that supplements t
 |------|----------|
 | **Charity Care** | Disclose policy, level, cost; not reported as revenue or receivable |
 | **Third-Party Settlements** | Estimate amounts due to/from payors |
-| **Malpractice Claims** | Accrue when probable and estimable |
+| **Malpractice Claims** | Accrue when probable and estimable, including incidents incurred but not reported; show insurance recoveries gross |
 | **Contributions** | Apply ASC 958 guidance |
 
-**Plain English:** Healthcare organizations don't record charity care as revenue—they simply don't bill for it. They need to estimate and accrue settlements with Medicare, Medicaid, and insurers.
-
-**Recent Focus:** Provider Relief Funds and COVID-related considerations
+**Plain English:** Healthcare organizations don't record charity care as revenue, because they do not expect to collect it. They need to estimate and accrue settlements with Medicare, Medicaid, and insurers.
 
 ---
 
@@ -77,7 +77,7 @@ The 900 series provides industry-specific accounting guidance that supplements t
 
 **Contribution Revenue:**
 - Recognize when unconditional promise is received
-- Conditional promises: Recognize when conditions are substantially met
+- Conditional promises (a barrier to overcome **and** a right of return or release): Recognize when conditions are substantially met
 
 **Distinguishing Contributions from Exchange Transactions:**
 - **Contribution:** Donor receives no commensurate value (charitable intent)
@@ -101,7 +101,7 @@ The 900 series provides industry-specific accounting guidance that supplements t
 **Recent Update: ASU 2018-12 (LDTI)**
 - Long-duration targeted improvements
 - Changes to liability measurement, market risk benefits, DAC
-- Effective: 2025 for SEC filers (other than SRCs), 2027 for others
+- Effective: fiscal years beginning after December 15, 2022 (calendar 2023) for SEC filers other than smaller reporting companies; fiscal years beginning after December 15, 2024 (calendar 2025) for **all others**, with interim periods in fiscal years beginning after December 15, 2025. [Deloitte](https://dart.deloitte.com/USDART/home/publications/deloitte/heads-up/2022/insurance-derecognized-contracts)
 
 ---
 
@@ -114,6 +114,8 @@ The 900 series provides industry-specific accounting guidance that supplements t
 
 **Scope:** Entities meeting investment company criteria in ASC 946-10-15
 
+**Coming: ASU 2026-03.** Investment companies must reflect contractual sale restrictions in the fair value of equity securities (fiscal years beginning after December 15, 2027). See [ASC 946](asc-946-investment-companies.md) and [ASC 820](../800-broad-transactions/asc-820-fair-value.md).
+
 ---
 
 ### ASC 970: Real Estate—General
@@ -121,9 +123,9 @@ The 900 series provides industry-specific accounting guidance that supplements t
 **Key Topics:**
 
 **Revenue Recognition for Real Estate Sales:**
-- Apply ASC 606 unless within ASC 610-20 scope
-- Full accrual method when control transfers
-- Consider collectibility of sales price
+- Sales to customers: ASC 606. Sales to noncustomers (such as a company selling its own building): ASC 610-20
+- Recognize when control transfers. The old full accrual, installment, and cost recovery methods (ASC 360-20) no longer apply to these sales
+- Collection must be probable for a contract to exist
 
 **Capitalization of Costs:**
 - Interest during development (ASC 835-20)
@@ -145,11 +147,13 @@ The 900 series provides industry-specific accounting guidance that supplements t
 | After general release | Expense (maintenance) |
 
 **Technological Feasibility Established When:**
-- Working model completed (coding and testing), OR
-- Detail program design completed
+- Detail program design completed, OR
+- If there is no detail program design, a product design and working model completed and tested
 
 **Amortization:**
 - Greater of: Straight-line over useful life OR ratio of current revenues to anticipated total revenues
+
+**Software hosted for customers (SaaS)** generally follows the internal-use rules in ASC 350-40, not ASC 985-20. [ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf) replaces the project-stage model there for annual periods beginning after December 15, 2027 (all entities; early adoption permitted).
 
 ---
 
@@ -172,14 +176,21 @@ The 900 series provides industry-specific accounting guidance that supplements t
 
 ---
 
-## Recent Updates (2024-2025)
+## Recent Updates (2018-2026)
+
+All ASUs since 2022 are in the [ASU Effective Date Tracker](../asu-effective-dates.md).
 
 | ASU | Topic | Effective Date | Summary |
 |-----|-------|----------------|---------|
-| ASU 2020-07 | Not-for-Profit: Contributed Nonfinancial Assets | 2022 | Enhanced presentation and disclosure |
-| ASU 2018-12 | Insurance—LDTI | 2025/2027 | Long-duration contract measurement |
-| ASU 2021-02 | Franchisors | 2022 | Practical expedient for pre-opening services |
-| ASU 2016-02 | Leases | Industry-specific | Various industry application guidance |
+| [ASU 2026-03](https://www.forvismazars.us/forsights/2026/11/asu-2026-03-guidance-on-contractual-sale-restrictions) | Investment Companies (820/946) | Beginning after 12/15/2027, all | Reflect contractual sale restrictions in fair value |
+| [ASU 2025-08](https://www.cohnreznick.com/insights/inside-fasbs-latest-accounting-updates) | Purchased Loans (326) | Beginning after 12/15/2026, all | Gross-up method extended to purchased seasoned loans; relevant to lenders |
+| [ASU 2025-06](https://storage.fasb.org/ASU%202025-06.pdf) | Internal-Use Software (350-40) | Beginning after 12/15/2027, all | Removes project stages; relevant to SaaS companies |
+| [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf) | Credit Losses (326) | Beginning after 12/15/2025, all | Optional expedient for current receivables and contract assets; relevant to contractors |
+| ASU 2021-02 | Franchisors (952) | With ASC 606 for private franchisors | Practical expedient for pre-opening services (non-public franchisors only) |
+| ASU 2020-07 | Not-for-Profit: Contributed Nonfinancial Assets | Annual periods beginning after 6/15/2021 | Enhanced presentation and disclosure |
+| ASU 2018-12 | Insurance—LDTI | Beginning after 12/15/2022 (SEC filers other than SRCs); 12/15/2024 (all others) | Long-duration contract measurement |
+
+Source for dates not individually linked: [FASB effective dates table](https://www.fasb.org/standards/accounting-standard-updated-effective-date).
 
 ---
 
@@ -208,11 +219,11 @@ Dr. Net Assets With Donor
 
 **Scenario:** Hospital provides $500,000 of services (at gross charges) as charity care.
 
-**Journal Entry:** None for revenue recognition (charity care is never billed)
+**Journal Entry:** None for revenue recognition (collection is not expected, so there is no revenue)
 
 **Disclosure Required:**
 - Policy for providing charity care
-- Level of charity care provided (preferably at cost)
+- Level of charity care provided, measured at **cost** (direct and indirect), not gross charges, and how cost was determined
 
 ### Software Development
 
@@ -251,7 +262,7 @@ Dr. Software Development Costs   $300,000
 
 ### Software
 1. Technological feasibility determination
-2. Revenue recognition for multiple-element arrangements
+2. Revenue recognition for contracts with multiple performance obligations
 3. Impairment of capitalized software costs
 
 ---
@@ -275,15 +286,17 @@ Dr. Software Development Costs   $300,000
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 900 Topics](https://asc.fasb.org/)
-- [AICPA Audit and Accounting Guides](https://www.aicpa.org/):
+- [AICPA](https://www.aicpa.org/) — search for: Audit and Accounting Guides:
   - Healthcare Entities
   - Not-for-Profit Entities
   - Investment Companies
   - Property and Liability Insurance Entities
-- [KPMG: Industry Handbooks](https://frv.kpmg.us/)
-- [PwC: Industry Guides](https://viewpoint.pwc.com/)
-- [Deloitte: Industry Accounting Guidance](https://www.iasplus.com/en-us)
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Industry Handbooks
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Industry Guides
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Industry Accounting Guidance
 
 ---
 

@@ -1,12 +1,14 @@
 # ASC 326: Credit Losses (CECL)
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > The Current Expected Credit Loss model for measuring expected credit losses on financial assets.
 
 ## Overview
 
 ASC 326 introduced the Current Expected Credit Loss (CECL) model, fundamentally changing how entities measure credit losses. Unlike the previous "incurred loss" model (which required a probable loss before recognition), CECL requires immediate recognition of lifetime expected credit losses.
 
-**Core Principle:**
+**Core Principle (paraphrased):**
 Financial assets measured at amortized cost should be presented at the net amount expected to be collected, reflecting management's current estimate of expected credit losses.
 
 ---
@@ -15,7 +17,8 @@ Financial assets measured at amortized cost should be presented at the net amoun
 
 ### Applies To:
 - Financial assets measured at amortized cost (loans, trade receivables, held-to-maturity debt securities)
-- Net investments in leases (lessor)
+- Contract assets from ASC 606 revenue
+- Net investments in sales-type and direct financing leases (lessor)
 - Off-balance-sheet credit exposures (loan commitments, standby letters of credit, financial guarantees)
 - Reinsurance receivables
 - Receivables from repurchase agreements and securities lending
@@ -23,7 +26,8 @@ Financial assets measured at amortized cost should be presented at the net amoun
 ### Does NOT Apply To:
 - Available-for-sale debt securities (separate model under ASC 326-30)
 - Loans measured at fair value through earnings
-- Receivables between entities under common control
+- Loans and receivables between entities under **common control** (326-20-15-3). Other related-party balances, such as an unsecured loan to a minority owner, stay in scope
+- Operating lease receivables (ASC 842)
 - Policy loan receivables of insurance entities
 
 ---
@@ -33,10 +37,9 @@ Financial assets measured at amortized cost should be presented at the net amoun
 | Entity Type | Effective Date |
 |-------------|----------------|
 | SEC filers (excluding SRCs) | Fiscal years beginning after 12/15/2019 |
-| Public business entities (SRCs, other) | Fiscal years beginning after 12/15/2020 |
-| Private companies, nonprofits, and other | Fiscal years beginning after 12/15/2022 |
+| All other entities: SRCs, other public, private, nonprofit | Fiscal years beginning after 12/15/2022 |
 
-**SRC** = Smaller Reporting Company
+**SRC** = Smaller Reporting Company. ASU 2019-10 moved every entity other than larger SEC filers to the later date, so there is no separate "other public" date. Every entity is now past adoption.
 
 ---
 
@@ -93,6 +96,8 @@ The allowance for credit losses reflects management's estimate of:
 
 ## Trade Receivables Practical Expedient
 
+An aging schedule is a permitted *method*, not an exemption from forecasting. The actual codified expedient, new for 2026, is described after the example.
+
 ### Aging Schedule Method
 
 Entities with trade receivables may use a simplified approach based on aging categories.
@@ -109,6 +114,20 @@ Entities with trade receivables may use a simplified approach based on aging cat
 | **Total** | **$685,000** | | | | **$17,325** |
 
 **Adjustment Factor:** Reflects current conditions and reasonable forecasts (e.g., economic downturn increases losses)
+
+### ASU 2025-05: Relief for Current Receivables and Contract Assets
+
+| Item | Rule |
+|------|------|
+| **Which assets** | *Current* accounts receivable and *current* contract assets from ASC 606 transactions. Long-term receivables (including long-term retainage), loans, and debt securities do not qualify |
+| **Practical expedient (all entities)** | Assume conditions at the balance sheet date do not change over the asset's remaining life. No economic forecast adjustment needed. Historical loss rates must still be adjusted for current conditions |
+| **Accounting policy election (entities other than public business entities, only with the expedient)** | Consider cash collected after the balance sheet date. Amounts already collected by the evaluation date need no allowance |
+| **Disclosure** | That the expedient (and election, if any) is used, and the date through which later collections were evaluated |
+| **Effective** | Annual periods beginning after December 15, 2025, and interim periods within them, for all entities; applied prospectively. Early adoption is allowed for statements not yet issued (or available to be issued) |
+
+**Example:** A private company with a calendar year has $685,000 of current receivables at December 31, 2026. By March 1, 2027, it has collected $600,000. With both elections, only the uncollected $85,000 needs an allowance estimate.
+
+Sources: [ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf); [Eide Bailly](https://www.eidebailly.com/insights/articles/2025/10/simplified-credit-loss-guidance).
 
 ---
 
@@ -178,7 +197,7 @@ Present at amortized cost, net of allowance for credit losses.
 
 ### Measurement
 
-Estimate expected credit losses over the contractual period (unless entity expects earlier termination).
+Estimate expected credit losses over the contractual period in which the entity is exposed to credit risk, considering the likelihood of funding. No liability is recorded for commitments the issuer can **unconditionally cancel** (326-20-30-11).
 
 ### Presentation
 
@@ -197,7 +216,7 @@ Dr. Credit Loss Expense          $XXX
 
 ### Definition
 
-Financial assets that at acquisition have experienced more-than-insignificant credit deterioration since origination.
+Purchased financial assets that at acquisition have experienced more-than-insignificant credit deterioration since origination.
 
 ### Initial Recognition
 
@@ -208,6 +227,8 @@ Financial assets that at acquisition have experienced more-than-insignificant cr
 | **Amortized cost basis** | Purchase price + allowance |
 
 **Key:** No credit loss expense recognized at acquisition for PCD assets (allowance is "grossed up").
+
+**Expanding soon:** ASU 2025-08 extends this gross-up method to **purchased seasoned loans** without credit deterioration (not credit cards or debt securities), prospectively for annual periods beginning after December 15, 2026, all entities; early adoption allowed. Until adopted, record a day-one credit loss expense for purchased loans that are not PCD. See [Deloitte](https://dart.deloitte.com/USDART/home/publications/deloitte/heads-up/2025/fasb-asu-2025-08-accounting-purchased-loans).
 
 ### Subsequent Measurement
 
@@ -220,22 +241,26 @@ Financial assets that at acquisition have experienced more-than-insignificant cr
 
 ### Definition
 
-Assets where repayment is expected to be provided substantially through the sale or operation of collateral.
+Assets where the borrower is experiencing financial difficulty and repayment is expected to be provided substantially through the sale or operation of collateral.
 
-### Measurement Options
+### Measurement
 
-| Method | Description |
+| Situation | Measurement |
 |--------|-------------|
-| **Fair value of collateral** | If expect to sell collateral |
-| **Fair value of collateral less costs to sell** | If foreclosure probable |
+| **Foreclosure is probable** | **Required:** fair value of collateral (326-20-35-4) |
+| **Foreclosure not probable, but asset is collateral-dependent** | **Optional** practical expedient: fair value of collateral (326-20-35-5) |
+
+In both cases, subtract costs to sell if repayment depends on **selling** the collateral, not if it depends only on operating it.
 
 ### Practical Expedient
 
-For collateral-dependent assets, may measure expected credit losses based on fair value of collateral less costs to sell (if applicable).
+The allowance is the amortized cost basis minus the collateral's fair value (less costs to sell, if applicable), measured at the reporting date.
 
 ---
 
 ## Transition
+
+*Historical reference: all entities have now adopted ASC 326.*
 
 ### Transition Method
 
@@ -265,8 +290,9 @@ Dr. Financial Asset (gross up)   $XXX
 
 1. **Roll-forward of allowance** — Beginning balance, provisions, write-offs, recoveries, ending balance
 2. **Credit quality indicators** — Risk ratings, past-due status
-3. **Amortized cost by vintage** — Year of origination
-4. **Collateral-dependent loans** — Information about significant changes in collateral
+3. **Amortized cost by vintage** — Year of origination (**public business entities only**; so are gross write-offs by vintage under ASU 2022-02)
+4. **Collateral-dependent loans** — Type of collateral and significant changes in collateral coverage
+5. **Loan modifications** — Certain modifications to borrowers in financial difficulty (ASU 2022-02, all creditors)
 
 ### Qualitative Disclosures
 
@@ -290,7 +316,7 @@ Dr. Financial Asset (gross up)   $XXX
 
 | Bucket | Balance | Historical Rate | Adjusted Rate | Allowance |
 |--------|--------:|----------------:|--------------:|----------:|
-| Current | $700,000 | 1.0% | 1.2% | $8,400 |
+| 0-30 | $700,000 | 1.0% | 1.2% | $8,400 |
 | 31-60 | $150,000 | 3.0% | 3.6% | $5,400 |
 | 61-90 | $100,000 | 8.0% | 9.6% | $9,600 |
 | 91+ | $50,000 | 25.0% | 30.0% | $15,000 |
@@ -346,9 +372,11 @@ Allowance = $10,000,000 × 0.9% = $90,000
 ### Practical Expedients
 
 Private companies may find these approaches helpful:
-- **Trade receivables:** Use simplified aging schedule approach
-- **Reversion:** Immediate reversion to historical loss rates acceptable if forecast period is supportable
-- **Collateral-dependent:** Use fair value of collateral when substantially dependent
+- **Trade receivables and contract assets:** Consider the [ASU 2025-05 expedient and subsequent-collections election](#asu-2025-05-relief-for-current-receivables-and-contract-assets), applied to an aging schedule
+- **Reversion:** Immediate reversion to historical loss rates beyond the supportable forecast period is acceptable
+- **Collateral-dependent:** Use the fair value of collateral expedient when it applies
+
+CECL still applies to private companies with only trade receivables. A zero allowance needs support.
 
 ### Common Challenges
 
@@ -371,7 +399,7 @@ Private companies may find these approaches helpful:
 3. **Reversion method** — Straight-line vs. immediate; be consistent
 4. **Pooling decisions** — Document risk characteristics used for pooling
 5. **Collateral values** — Keep current; document appraisal methodology
-6. **Disclosure completeness** — Vintage disclosures commonly missed
+6. **Disclosure completeness** — Allowance roll-forward and policy disclosures; vintage disclosures (public business entities)
 
 ---
 
@@ -385,15 +413,30 @@ Private companies may find these approaches helpful:
 
 ---
 
+## Recent Updates
+
+| ASU | Topic | Effective (annual periods beginning after) |
+|-----|-------|-------|
+| **ASU 2025-08** | Purchased seasoned loans: gross-up method | 12/15/2026, all entities |
+| **[ASU 2025-05](https://storage.fasb.org/ASU%202025-05.pdf)** | Current receivables and contract assets: expedient and election | 12/15/2025, all entities |
+| **[ASU 2022-02](https://storage.fasb.org/ASU%202022-02.pdf)** | Ends troubled debt restructuring accounting for creditors; adds modification disclosures | 12/15/2022 (with or after CECL adoption) |
+| **ASU 2019-10** | Deferred CECL for entities other than larger SEC filers | n/a |
+
+Source for dates: [FASB effective dates](https://www.fasb.org/standards/accounting-standard-updated-effective-date).
+
+---
+
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 326](https://asc.fasb.org/)
-- [FASB CECL Transition Resource Group](https://www.fasb.org/)
-- [AICPA CECL Practice Aid](https://www.aicpa.org/)
-- [KPMG: Handbook—Credit Impairment](https://frv.kpmg.us/)
-- [PwC: Loans and Investments Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Accounting for Credit Losses](https://www.iasplus.com/en-us)
-- [EY: CECL Implementation Guide](https://www.ey.com/)
+- [FASB](https://www.fasb.org/) — search for: CECL Transition Resource Group
+- [AICPA](https://www.aicpa.org/) — search for: Credit losses
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Credit Impairment
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Loans and Investments
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Credit Losses
+- [EY](https://www.ey.com/) — search for: CECL Implementation
 
 ---
 

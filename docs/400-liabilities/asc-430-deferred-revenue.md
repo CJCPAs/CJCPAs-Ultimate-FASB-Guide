@@ -1,13 +1,15 @@
 # ASC 430: Deferred Revenue
 
+*Educational only, provided "as is." Not professional advice. See the [full disclaimer](../../README.md#%EF%B8%8F-important-disclaimer).*
+
 > Accounting for contract liabilities and unearned revenue received before performance.
 
 ## Overview
 
 ASC 430 addresses deferred revenue (also called unearned revenue or contract liabilities)—amounts received from customers before the entity satisfies its performance obligations. While ASC 430 provides general guidance, most deferred revenue accounting now follows ASC 606 (Revenue from Contracts with Customers) which provides comprehensive guidance on when to recognize revenue.
 
-**Core Principle:**
-> "Deferred revenue represents an entity's obligation to transfer goods or services to a customer for which consideration has already been received. Revenue is recognized when (or as) the performance obligation is satisfied."
+**Core Principle (paraphrased):**
+> Deferred revenue represents an entity's obligation to transfer goods or services to a customer for which consideration has already been received. Revenue is recognized when (or as) the performance obligation is satisfied.
 
 ---
 
@@ -128,7 +130,7 @@ Dr. Gift Card Liability               $3,000
 |--------|-------------|-------------|
 | **Proportional** | Recognize in proportion to redemptions | Expected redemption pattern known |
 | **Remote** | Recognize when likelihood of redemption is remote | Cannot estimate pattern |
-| **Escheatment** | Remit to state as unclaimed property | State law requires |
+| **Escheatment** | Not breakage revenue: keep the liability until remitted to the state as unclaimed property | State law requires |
 
 ---
 
@@ -365,7 +367,7 @@ Dr. Gift Card Liability               $2,000
 |------|----------------|
 | **Immaterial amounts** | May not require extensive analysis |
 | **Standard terms** | Apply consistent policies |
-| **Short-term contracts** | Often recognized at point in time |
+| **Short-term contracts** | Contract length does not decide timing; apply the over-time criteria in ASC 606-10-25-27 |
 
 ---
 
@@ -380,6 +382,8 @@ Dr. Gift Card Liability               $2,000
 | **Significant changes** | Explanations for material changes |
 | **Performance obligations** | Description and timing |
 | **Remaining obligations** | For contracts > 1 year |
+
+**Nonpublic entity relief:** Private companies must still give opening and closing balances of receivables, contract assets, and contract liabilities, but may elect to omit most of the other contract balance detail (ASC 606-10-50-11) and may omit remaining performance obligations entirely (ASC 606-10-50-16). Source: [Deloitte Roadmap 16.2](https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-16-nonpublic-entity-elections/16-2-disclosure-elections).
 
 ### Example Disclosure
 
@@ -437,20 +441,23 @@ liabilities at January 1, 20X1 was $380,000.
 
 | ASU | Topic | Impact |
 |-----|-------|--------|
-| **ASU 2021-08** | Business Combinations—Contract Liabilities | Acquiring contract liabilities |
-| **ASU 2016-10** | Revenue—Principal vs. Agent | Gift card handling |
+| **ASU 2021-08** | Business Combinations—Contract Liabilities | Acquirer measures acquired contract assets and liabilities under ASC 606, not fair value. Fiscal years beginning after 12/15/2022 (public) or 12/15/2023 (private) |
+| **ASU 2016-10** | Revenue—Identifying Performance Obligations and Licensing | Shipping and handling election, license timing |
+| **ASU 2016-08** | Revenue—Principal vs. Agent | Gross vs. net revenue |
 | **ASU 2014-09** | Revenue Recognition (ASC 606) | Foundational guidance |
 
 ---
 
 ## External Resources
 
+> Most links below open a publisher's home page, not a specific document. Search there for the topic named. Some content needs a free or paid login.
+
 - [FASB ASC 430](https://asc.fasb.org/)
 - [FASB ASC 606](https://asc.fasb.org/)
-- [AICPA Revenue Recognition Guide](https://www.aicpa.org/)
-- [KPMG: Handbook—Revenue Recognition](https://frv.kpmg.us/)
-- [PwC: Revenue from Contracts with Customers Guide](https://viewpoint.pwc.com/)
-- [Deloitte: A Roadmap to Revenue Recognition](https://www.iasplus.com/en-us)
+- [AICPA](https://www.aicpa.org/) — search for: Revenue Recognition Guide
+- [KPMG Financial Reporting View](https://frv.kpmg.us/) — search for: Revenue Recognition
+- [PwC Viewpoint](https://viewpoint.pwc.com/) — search for: Revenue from Contracts with Customers Guide
+- [Deloitte Accounting Research Tool (DART)](https://dart.deloitte.com/USDART/home) — search for: Revenue Recognition
 
 ---
 
